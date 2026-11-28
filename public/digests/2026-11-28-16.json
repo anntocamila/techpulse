@@ -1,0 +1,464 @@
+{
+  "id": "2026-11-28-16",
+  "generatedAt": "2026-11-28T16:30:58.202Z",
+  "periodStart": "2026-11-26T16:30:58.202Z",
+  "periodEnd": "2026-11-28T16:30:58.202Z",
+  "title": "Titulares del 28 de noviembre",
+  "subtitle": "182 titulares de las últimas 48 horas, agrupados por categoría y sin resumen editorial.",
+  "sections": [
+    {
+      "topic": "IA",
+      "emoji": "🤖",
+      "category": "ai",
+      "summary": "Titulares recientes de ia. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "thinkingmachines/Inkling-2-Mini",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "text": "Cambridge University study finds AI no match for maths teachers",
+          "sources": [
+            2
+          ]
+        },
+        {
+          "text": "Android’s DIY widgets are a bit of vibe-coding fun",
+          "sources": [
+            27
+          ]
+        },
+        {
+          "text": "The Download: Innovators Under 35 nominations are open, and a bionic window into the mind",
+          "sources": [
+            28
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Labs IA",
+      "emoji": "🧪",
+      "category": "labs",
+      "summary": "Titulares recientes de labs ia. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "Inside Anthropic's culture clash: True believers, Effective Altruists, and IPO hopefuls",
+          "sources": [
+            10
+          ]
+        },
+        {
+          "text": "Perplexity Launches Time Machine to Help AI Predict Events Without Future Information",
+          "sources": [
+            18
+          ]
+        },
+        {
+          "text": "Microsoft CEO Satya Nadella Offers Companies $7,500 in Credits to Put Copilot to Work",
+          "sources": [
+            25
+          ]
+        },
+        {
+          "text": "Ex-Cohere founders' AI law firm Blackletter raises $6M seed",
+          "sources": [
+            26
+          ]
+        },
+        {
+          "text": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+          "sources": [
+            30
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Startups",
+      "emoji": "🚀",
+      "category": "startups",
+      "summary": "Titulares recientes de startups. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "Sakana AI&#8217;s CEO says its homegrown models are about more than Japan&#8217;s national security",
+          "sources": [
+            14
+          ]
+        },
+        {
+          "text": "Embo says it raised $110M to put robot brains through imaginary boot camp",
+          "sources": [
+            19
+          ]
+        },
+        {
+          "text": "OpenCrawl",
+          "sources": [
+            24
+          ]
+        },
+        {
+          "text": "Welcome to venture feudalism",
+          "sources": [
+            29
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Negocios",
+      "emoji": "💼",
+      "category": "business",
+      "summary": "Titulares recientes de negocios. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "Japón acaba de realizar 10 disparos consecutivos que ponen en jaque a la pólvora y lo acercan más que nunca a la ciencia ficción",
+          "sources": [
+            7
+          ]
+        },
+        {
+          "text": "&#8216;Ahora los suegros son ellos&#8217; (★★★☆☆) es otra secuela sin humor e innecesaria",
+          "sources": [
+            8
+          ]
+        },
+        {
+          "text": "AI data center boom strains construction labor across the U.S.",
+          "sources": [
+            13
+          ]
+        },
+        {
+          "text": "Beware these 3 holiday shopping scams",
+          "sources": [
+            17
+          ]
+        },
+        {
+          "text": "Una avalancha de robots humanoides chinos en busca de empleo para hacer la colada, planchar o cocinar un filete",
+          "sources": [
+            20
+          ]
+        },
+        {
+          "text": "Bruna, startup de IA industrial, escala con SONDA a 5 países",
+          "sources": [
+            22
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Eventos",
+      "emoji": "📅",
+      "category": "events",
+      "summary": "Titulares recientes de eventos. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "Texas Tech officially announces 2027 non-conference matchup against USC",
+          "sources": [
+            9
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Tech",
+      "emoji": "💻",
+      "category": "tech",
+      "summary": "Titulares recientes de tech. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "Here’s what other Verge readers bought during Black Friday",
+          "sources": [
+            4
+          ]
+        },
+        {
+          "text": "The US aerospace and defense sector is struggling to secure memory chips, labor, land, power, and factory infrastructure amid the AI data center boom (Christian Davies/Financial Times)",
+          "sources": [
+            5
+          ]
+        },
+        {
+          "text": "Should you repair or replace your PC's motherboard?",
+          "sources": [
+            6
+          ]
+        },
+        {
+          "text": "17 Best Buy Black Friday Deals on Hot Tech (2026): Up to 65% Off",
+          "sources": [
+            12
+          ]
+        },
+        {
+          "text": "2026 Kindle Paperwhite review: Page-turn buttons are back, for a price",
+          "sources": [
+            15
+          ]
+        },
+        {
+          "text": "Farewell",
+          "sources": [
+            16
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Comunidad",
+      "emoji": "💬",
+      "category": "community",
+      "summary": "Titulares recientes de comunidad. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "Cheap, practical gifts (and subscriptions) won over pricey ones during Black Friday. www.theverge.com/gadgets/1045...",
+          "sources": [
+            3
+          ]
+        },
+        {
+          "text": "I put a ghost on Kiro's Approve button",
+          "sources": [
+            11
+          ]
+        },
+        {
+          "text": "[AINews] Inside the exploding Coding Data Market",
+          "sources": [
+            21
+          ]
+        },
+        {
+          "text": "datasette-charts 0.4a0",
+          "sources": [
+            23
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "thinkingmachines/Inkling-2-Mini",
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+      "source": "Hugging Face · Modelos",
+      "date": "2026-11-28T16:30:59.142Z"
+    },
+    {
+      "id": 2,
+      "title": "Cambridge University study finds AI no match for maths teachers",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1zRXExTVdIVm9sWDR3aHVZUUs0emw2QXMwa1YtV0VTODdHczViV1RLT1MtcGJLeUljamNPZk1sd2VlYXhrbWhfUFlhUGhQZHZzbzN1dWxTOG45OTg?oc=5",
+      "source": "Google News · IA · via BBC",
+      "date": "2026-11-28T16:23:52.000Z"
+    },
+    {
+      "id": 3,
+      "title": "Cheap, practical gifts (and subscriptions) won over pricey ones during Black Friday. www.theverge.com/gadgets/1045...",
+      "url": "https://bsky.app/profile/theverge.com/post/3n3f4dutgre2v",
+      "source": "The Verge en Bluesky · via The Verge",
+      "date": "2026-11-28T16:22:01.062Z"
+    },
+    {
+      "id": 4,
+      "title": "Here’s what other Verge readers bought during Black Friday",
+      "url": "https://www.theverge.com/gadgets/1045251/what-verge-readers-bought-black-friday",
+      "source": "The Verge",
+      "date": "2026-11-28T16:17:05.000Z"
+    },
+    {
+      "id": 5,
+      "title": "The US aerospace and defense sector is struggling to secure memory chips, labor, land, power, and factory infrastructure amid the AI data center boom (Christian Davies/Financial Times)",
+      "url": "https://www.techmeme.com/261128/p7#a261128p7",
+      "source": "Techmeme",
+      "date": "2026-11-28T16:15:03.000Z"
+    },
+    {
+      "id": 6,
+      "title": "Should you repair or replace your PC's motherboard?",
+      "url": "https://www.engadget.com/2325993/pc-motherboard-repair-or-replace/",
+      "source": "Engadget",
+      "date": "2026-11-28T16:15:00.000Z"
+    },
+    {
+      "id": 7,
+      "title": "Japón acaba de realizar 10 disparos consecutivos que ponen en jaque a la pólvora y lo acercan más que nunca a la ciencia ficción",
+      "url": "https://www.xataka.com/magnet/japon-acaba-realizar-10-disparos-consecutivos-que-ponen-jaque-a-polvora-acercan-que-nunca-a-ciencia-ficcion",
+      "source": "Xataka",
+      "date": "2026-11-28T16:00:24.000Z"
+    },
+    {
+      "id": 8,
+      "title": "&#8216;Ahora los suegros son ellos&#8217; (★★★☆☆) es otra secuela sin humor e innecesaria",
+      "url": "https://hipertextual.com/cine-television/ahora-los-suegros-son-ellos-%e2%98%85%e2%98%85%e2%98%85%e2%98%86%e2%98%86-es-otra-secuela-sin-humor-e-innecesaria/",
+      "source": "Hipertextual",
+      "date": "2026-11-28T16:00:00.000Z"
+    },
+    {
+      "id": 9,
+      "title": "Texas Tech officially announces 2027 non-conference matchup against USC",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNDR4bWlPa1Btc1hjLTd0WE5NN2o0Wl83dWRXRzNtYnNmNHd2Z2xJSUg5TlFJLXF1Mm5tMWhhakNUQ1N0VWVZSkY3RnhPZEktOTUxMjE4bm9tZktwVEhzdXA3c25YaDg3bUZxNWR0RVc5SnNTSFFOaUFabE5TMVZhaHpNQ3V1QzNBcjJQTUhReGFRa1p1akdra3FfZzlvZ3ZKSXUtOGRsNXRVVGVxLS1va0laTE5FNGtld3ZwSGh3?oc=5",
+      "source": "Google News · Eventos tech · via On3",
+      "date": "2026-11-28T15:46:38.000Z"
+    },
+    {
+      "id": 10,
+      "title": "Inside Anthropic's culture clash: True believers, Effective Altruists, and IPO hopefuls",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWXhBYnBEVUY4cXdmOWtsSXlUbktvN1dkYUJkU1dRc2Mya0JFakRzMDZMVnpyTHJ2amxfdHF4S0w3VUFwdFl4YjRFaXhXZ3h2WXFOODdLTFRZUEREOEVfXy1BT2ZMTXpEXzhsb19hakpSbG9Oc1VQejY0Rlg3ckZHS29zNWxhQThiZ0Fjem1xRGdldw?oc=5",
+      "source": "Anthropic · via Fortune",
+      "date": "2026-11-28T15:00:00.000Z"
+    },
+    {
+      "id": 11,
+      "title": "I put a ghost on Kiro's Approve button",
+      "url": "https://dev.to/aws-builders/i-put-a-ghost-on-kiros-approve-button-50l0",
+      "source": "dev.to · IA · via Yuki Ogawa",
+      "date": "2026-11-28T14:41:02.000Z"
+    },
+    {
+      "id": 12,
+      "title": "17 Best Buy Black Friday Deals on Hot Tech (2026): Up to 65% Off",
+      "url": "https://www.wired.com/story/black-friday-best-buy-deals-11-28-2026/",
+      "source": "Wired",
+      "date": "2026-11-28T14:03:30.000Z"
+    },
+    {
+      "id": 13,
+      "title": "AI data center boom strains construction labor across the U.S.",
+      "url": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
+      "source": "CNBC Tech",
+      "date": "2026-11-28T14:00:01.000Z"
+    },
+    {
+      "id": 14,
+      "title": "Sakana AI&#8217;s CEO says its homegrown models are about more than Japan&#8217;s national security",
+      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "source": "TechCrunch Startups",
+      "date": "2026-11-28T14:00:00.000Z"
+    },
+    {
+      "id": 15,
+      "title": "2026 Kindle Paperwhite review: Page-turn buttons are back, for a price",
+      "url": "https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price/",
+      "source": "Ars Technica",
+      "date": "2026-11-28T12:00:20.000Z"
+    },
+    {
+      "id": 16,
+      "title": "Farewell",
+      "url": "https://github.com/p-e-w/heretic/issues/601",
+      "source": "Hacker News",
+      "date": "2026-11-28T11:42:26.000Z"
+    },
+    {
+      "id": 17,
+      "title": "Beware these 3 holiday shopping scams",
+      "url": "https://www.fastcompany.com/91638331/beware-these-3-holiday-shopping-scams-gift-card-drain-social-media-fake-website-fedex-ups-dhl-shipping?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
+      "source": "Fast Company Tech",
+      "date": "2026-11-28T10:00:00.000Z"
+    },
+    {
+      "id": 18,
+      "title": "Perplexity Launches Time Machine to Help AI Predict Events Without Future Information",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYm1kb3BJeTdkZktTRjVfWTZNc0VreTBaU1pYcHZzQWswY2NzUEtLS3NmQi1IOVVtenVBV3Q0bWVlbTdtS3c0dmdwNXpWM0tPcTl2X01CRzdXYXFwdDJzUnh1SHphcnlzLTB2cEdTY2NtU0FqSDI4UFV4UmxGQUt5ZWlQSktHbVdNdzR5OGNKb0V4MWVHdXVsZTlJVjI1U2hobThxVUxhY2ZXU1l1c2xLSS1KMHJNQdIBwwFBVV95cUxQbXpFdFg4QUgyM0pFQXZJaW5UR2JWMkkwUlM0VnV3RDV4dTQ4bi1keC0yeHZMSi0zOWlqdjB1Z1Q5blNsMWZNNlExX1ZHZ0xiblBNWEhEdGhiX3pYSVBoRGxOeTJOeURVS05CM1pSQUI5LS04bm0xcTFaYnVmNEZ3QnFHaW5JRHoyaEw3Z1dnSVdCaEg1Vm9JRjN5NWkxdmxadGVPMWE5ZERnX0J2YjVHZ3VjTFZySTlROGVSZzlTX1Q1V28?oc=5",
+      "source": "Perplexity · via digital terminal",
+      "date": "2026-11-28T06:33:34.000Z"
+    },
+    {
+      "id": 19,
+      "title": "Embo says it raised $110M to put robot brains through imaginary boot camp",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE50aExpbGZHMF85ek04UlZUTE5vdDJ6bkZCMHRVbTE1YTdXMnZiUWZaRE1hMXMwdFhmalVfcXBaWmJQTXYy?oc=5",
+      "source": "a16z · via Digg",
+      "date": "2026-11-28T06:27:32.000Z"
+    },
+    {
+      "id": 20,
+      "title": "Una avalancha de robots humanoides chinos en busca de empleo para hacer la colada, planchar o cocinar un filete",
+      "url": "https://elpais.com/tecnologia/2026-11-28/una-avalancha-de-robots-humanoides-chinos-en-busca-de-empleo-para-hacer-la-colada-planchar-o-cocinar-un-filete.html",
+      "source": "El País Tecnología",
+      "date": "2026-11-28T04:30:01.000Z"
+    },
+    {
+      "id": 21,
+      "title": "[AINews] Inside the exploding Coding Data Market",
+      "url": "https://latent.space/p/ainews-inside-the-exploding-coding-data-market/",
+      "source": "Latent Space",
+      "date": "2026-11-28T03:45:59.000Z"
+    },
+    {
+      "id": 22,
+      "title": "Bruna, startup de IA industrial, escala con SONDA a 5 países",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdS1WaDdBWEZiRVJySHJXaF9wTlY2RllkaXJWRXY2TlpLR1p2amFOS095NE5VbWdmZUMxM20yQ01kRzJoMG1wT2VpWi1PSnZ1RVc3LWhtZ1NzVURIQjZzQi00bWROSGc1bGdvUV9RWjcxLUpsT3lUQzVhbmhjdERiOGtrT3h4dHEzOVZvX2VkYlVYcTQ?oc=5",
+      "source": "Google News · Tecnología (ES) · via El Ecosistema Startup",
+      "date": "2026-11-28T03:21:42.000Z"
+    },
+    {
+      "id": 23,
+      "title": "datasette-charts 0.4a0",
+      "url": "https://simonwillison.net/2026/Nov/27/datasette-charts/",
+      "source": "Simon Willison",
+      "date": "2026-11-27T23:57:17.000Z"
+    },
+    {
+      "id": 24,
+      "title": "OpenCrawl",
+      "url": "https://www.producthunt.com/products/opencrawl",
+      "source": "Product Hunt",
+      "date": "2026-11-27T22:38:08.000Z"
+    },
+    {
+      "id": 25,
+      "title": "Microsoft CEO Satya Nadella Offers Companies $7,500 in Credits to Put Copilot to Work",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPOTF6ZEZOb3RieDktaTh0WE42Qy1TSl9aQUljeERsS0hwRnp5RjVpcmdEOFd1MGlOY19kVlVZZ2FhT1Q3TzZRamFqbDlqOGN5RUtXczVxNzZDQTR4clhNODhqVnJydHhJNnBjVUt4ckY2WHA5ajE2WGlHR29qT0QwY0JtU1VObVU?oc=5",
+      "source": "Microsoft AI · via Observer",
+      "date": "2026-11-27T20:58:35.000Z"
+    },
+    {
+      "id": 26,
+      "title": "Ex-Cohere founders' AI law firm Blackletter raises $6M seed",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYnlSQ2p6VnlPd3hLNDVRWkd4QzAzcmJXc0NFUWtNU1pKUDlxQjdSai1zSkxjcXEwa3NCUGxFN2YydlI4TW05RFBUb1l4UjVXenVmRWQzN3NRaGlpRkl1akl1RVo3ck0yZnpJQml5V2dJZ0FHQTNFYWUyTGRYNF9qRVJ4Vi1QSG5wRjlDTlNiRDVfLVZJSlE?oc=5",
+      "source": "Cohere · via Dealroom",
+      "date": "2026-11-27T18:13:48.000Z"
+    },
+    {
+      "id": 27,
+      "title": "Android’s DIY widgets are a bit of vibe-coding fun",
+      "url": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
+      "source": "The Verge AI",
+      "date": "2026-11-27T14:00:00.000Z"
+    },
+    {
+      "id": 28,
+      "title": "The Download: Innovators Under 35 nominations are open, and a bionic window into the mind",
+      "url": "https://www.technologyreview.com/2026/11/27/1149960/the-download-the-download-innovators-under-35-nominations-bionic-hand/",
+      "source": "MIT Technology Review",
+      "date": "2026-11-27T13:00:00.000Z"
+    },
+    {
+      "id": 29,
+      "title": "Welcome to venture feudalism",
+      "url": "https://sifted.eu/articles/welcome-to-venture-feudalism/",
+      "source": "Sifted",
+      "date": "2026-11-27T10:58:25.000Z"
+    },
+    {
+      "id": 30,
+      "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+      "url": "https://huggingface.co/blog/video-trainium3",
+      "source": "Hugging Face Blog",
+      "date": "2026-11-27T00:00:00.000Z"
+    }
+  ],
+  "stats": {
+    "posts": 182,
+    "sourcesOk": 60,
+    "sourcesFailed": 3
+  },
+  "generator": "headlines"
+}

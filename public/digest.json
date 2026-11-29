@@ -1,10 +1,10 @@
 {
-  "id": "2026-11-29-00",
-  "generatedAt": "2026-11-29T00:58:35.133Z",
-  "periodStart": "2026-11-27T00:58:35.133Z",
-  "periodEnd": "2026-11-29T00:58:35.133Z",
+  "id": "2026-11-29-16",
+  "generatedAt": "2026-11-29T16:38:37.657Z",
+  "periodStart": "2026-11-27T16:38:37.657Z",
+  "periodEnd": "2026-11-29T16:38:37.657Z",
   "title": "Titulares del 29 de noviembre",
-  "subtitle": "186 titulares de las últimas 48 horas, agrupados por categoría y sin resumen editorial.",
+  "subtitle": "162 titulares de las últimas 48 horas, agrupados por categoría y sin resumen editorial.",
   "sections": [
     {
       "topic": "IA",
@@ -19,21 +19,15 @@
           ]
         },
         {
-          "text": "Trump Says SEC Plans to Mandate Use of ‘Super Intelligence’ Term",
+          "text": "Tears and defiance: mathematicians grapple to find meaning after flurry of AI solutions",
           "sources": [
-            15
+            14
           ]
         },
         {
           "text": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
           "sources": [
-            20
-          ]
-        },
-        {
-          "text": "The Download: Innovators Under 35 nominations are open, and a bionic window into the mind",
-          "sources": [
-            30
+            24
           ]
         }
       ]
@@ -45,33 +39,33 @@
       "summary": "Titulares recientes de labs ia. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
       "items": [
         {
-          "text": "As Anthropic Raises $81 Billion In IPO, Rev. Al Sharpton Wants To Ensure AI Economic Inclusion",
+          "text": "Alibaba’s Qwen overtakes Meta’s Llama as developers’ go-to open AI model",
           "sources": [
-            5
+            7
           ]
         },
         {
-          "text": "Muslim Girl founder sues X and xAI over Grok AI deepfakes",
+          "text": "Anthropic’s Claude Output Can Be Installed as Software",
           "sources": [
-            8
+            9
           ]
         },
         {
-          "text": "Perplexity faces lawsuit claiming its browser tracked users who opted out",
-          "sources": [
-            11
-          ]
-        },
-        {
-          "text": "How Google, OpenAI and Microsoft, all, triggered ‘Code Red’ for employees, but for completely different r",
+          "text": "Samsung Galaxy A18 Launched in Australia at A$399 With AI Features and Six Years of Updates",
           "sources": [
             13
           ]
         },
         {
-          "text": "Deutsche Telekom Broadens Cyber Shield to Smaller Firms While Rheinmetall Venture and Mistral Bet Ta",
+          "text": "Copilot vs Gemini: $18 Business Offer Ends Dec. 31",
           "sources": [
-            18
+            16
+          ]
+        },
+        {
+          "text": "Muslim Girl founder sues X and xAI over Grok AI deepfakes",
+          "sources": [
+            23
           ]
         },
         {
@@ -89,27 +83,21 @@
       "summary": "Titulares recientes de startups. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
       "items": [
         {
-          "text": "Anthropic denies that Claude is ‘trained to sabotage work’",
+          "text": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
           "sources": [
-            14
+            10
+          ]
+        },
+        {
+          "text": "Scholar Search by Context.dev",
+          "sources": [
+            22
           ]
         },
         {
           "text": "Embo says it raised $110M to put robot brains through imaginary boot camp",
           "sources": [
-            25
-          ]
-        },
-        {
-          "text": "OpenCrawl",
-          "sources": [
-            28
-          ]
-        },
-        {
-          "text": "Welcome to venture feudalism",
-          "sources": [
-            31
+            26
           ]
         }
       ]
@@ -121,39 +109,39 @@
       "summary": "Titulares recientes de negocios. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
       "items": [
         {
-          "text": "Iran reportedly used Starlink in military operations against U.S.",
+          "text": "Hisense quiere llevar sus televisores RGB MiniLED más allá del RGB: \"En el futuro podríamos trabajar con cinco o seis colores\"",
           "sources": [
-            7
+            3
           ]
         },
         {
-          "text": "No es tu imaginación, las turbulencias en los aviones son cada día más habituales",
+          "text": "¿Qué viene ahora para ‘Los Juegos del Hambre’? 3 formas en las que la franquicia puede ampliarse aún más",
           "sources": [
-            17
+            8
           ]
         },
         {
-          "text": "Las 10 estrellas de cine más grandes de todos los tiempos según &#8216;Variety&#8217;",
+          "text": "The best gadgets to gift the readers in your life this holiday season",
           "sources": [
-            19
+            12
           ]
         },
         {
-          "text": "AI data center boom strains construction labor across the U.S.",
+          "text": "AI’s next great opportunity is in the physical world",
           "sources": [
-            22
+            15
           ]
         },
         {
-          "text": "Beware these 3 holiday shopping scams",
+          "text": "AI is tackling one of healthcare’s least glamorous problems: The staff rota",
           "sources": [
-            24
+            20
           ]
         },
         {
           "text": "Una avalancha de robots humanoides chinos en busca de empleo para hacer la colada, planchar o cocinar un filete",
           "sources": [
-            26
+            27
           ]
         }
       ]
@@ -165,9 +153,9 @@
       "summary": "Titulares recientes de eventos. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
       "items": [
         {
-          "text": "Consumer AI Hackathon: Ship an App People Love in a Day",
+          "text": "24-Hour Hackathon Sprint at LPU Ignites AI, Web, and Open-Source Engineering Behind HACK-1OVA 2026 + Video",
           "sources": [
-            12
+            21
           ]
         }
       ]
@@ -179,39 +167,39 @@
       "summary": "Titulares recientes de tech. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
       "items": [
         {
-          "text": "How long is a new smart TV actually supposed to last?",
-          "sources": [
-            2
-          ]
-        },
-        {
-          "text": "Almost every great Black Friday deal is still available",
-          "sources": [
-            3
-          ]
-        },
-        {
-          "text": "2026’s Best Black Friday Deals: We’ve Been Tracking Since 4 AM",
+          "text": "The Shokz OpenRun Pro 2 are nearly $60 off ahead of Cyber Monday",
           "sources": [
             4
           ]
         },
         {
-          "text": "Sources: Iran used Starlink to help wage attacks on US forces early in the war; SpaceX later imposed new restrictions and paused its Indirect Reselling Program (Washington Post)",
+          "text": "You don't have to let TSA scan your face  — here's what happens if you refuse",
           "sources": [
-            9
+            5
           ]
         },
         {
-          "text": "Show HN: I made a tiny live replica of SFO",
+          "text": "The 31+ Very Best Amazon Black Friday Deals (2026): Up to 50% Off",
           "sources": [
-            16
+            6
           ]
         },
         {
-          "text": "2026 Kindle Paperwhite review: Page-turn buttons are back, for a price",
+          "text": "The oil and gas industry's AI adoption is accelerating automation, helping companies reduce team sizes and replace workers in some of the most dangerous jobs (Stephanie Findlay/Financial Times)",
           "sources": [
-            23
+            17
+          ]
+        },
+        {
+          "text": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+          "sources": [
+            18
+          ]
+        },
+        {
+          "text": "Bus display knows its name, but not when any services are arriving",
+          "sources": [
+            19
           ]
         }
       ]
@@ -223,27 +211,27 @@
       "summary": "Titulares recientes de comunidad. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
       "items": [
         {
-          "text": "I'm an AI engineer in Egypt. Here's what I've actually built.",
+          "text": "These are my go-to recommendation for outdoors enthusiasts looking for open-ear headphones. www.theverge.com/gadgets/1045...",
           "sources": [
-            6
+            2
           ]
         },
         {
-          "text": "The color-changing strings offer 100 preset scenes and a slew of customizable lighting effects. www.theverge.com/gadgets/1044...",
+          "text": "AI product video for e-commerce: what a 10-second clip really costs",
           "sources": [
-            10
+            11
           ]
         },
         {
           "text": "Code-driven AI illustrations are more useful than images from dedicated image models",
           "sources": [
-            21
+            25
           ]
         },
         {
           "text": "[AINews] Inside the exploding Coding Data Market",
           "sources": [
-            27
+            28
           ]
         }
       ]
@@ -255,221 +243,207 @@
       "title": "thinkingmachines/Inkling-2-Mini",
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
       "source": "Hugging Face · Modelos",
-      "date": "2026-11-29T00:58:35.946Z"
+      "date": "2026-11-29T16:38:38.530Z"
     },
     {
       "id": 2,
-      "title": "How long is a new smart TV actually supposed to last?",
-      "url": "https://www.engadget.com/2326070/how-long-new-smart-tv-last-lifespan/",
-      "source": "Engadget",
-      "date": "2026-11-29T00:45:00.000Z"
+      "title": "These are my go-to recommendation for outdoors enthusiasts looking for open-ear headphones. www.theverge.com/gadgets/1045...",
+      "url": "https://bsky.app/profile/theverge.com/post/3n3hncunuuu24",
+      "source": "The Verge en Bluesky · via The Verge",
+      "date": "2026-11-29T16:31:00.648Z"
     },
     {
       "id": 3,
-      "title": "Almost every great Black Friday deal is still available",
-      "url": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
-      "source": "The Verge",
-      "date": "2026-11-29T00:29:18.000Z"
+      "title": "Hisense quiere llevar sus televisores RGB MiniLED más allá del RGB: \"En el futuro podríamos trabajar con cinco o seis colores\"",
+      "url": "https://www.xataka.com/televisores/hisense-quiere-llevar-sus-televisores-rgb-miniled-alla-rgb-futuro-podriamos-trabajar-cinco-seis-colores",
+      "source": "Xataka",
+      "date": "2026-11-29T16:30:26.000Z"
     },
     {
       "id": 4,
-      "title": "2026’s Best Black Friday Deals: We’ve Been Tracking Since 4 AM",
-      "url": "https://www.wired.com/story/best-black-friday-deals-11-28-2026/",
-      "source": "Wired",
-      "date": "2026-11-28T23:47:11.000Z"
+      "title": "The Shokz OpenRun Pro 2 are nearly $60 off ahead of Cyber Monday",
+      "url": "https://www.theverge.com/gadgets/1045395/shokz-openrun-pro-2-earbuds-cyber-monday-2026-deal-sale",
+      "source": "The Verge",
+      "date": "2026-11-29T16:30:00.000Z"
     },
     {
       "id": 5,
-      "title": "As Anthropic Raises $81 Billion In IPO, Rev. Al Sharpton Wants To Ensure AI Economic Inclusion",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQYmZyRHN4OGd2MXRVQnh6cVFwOFdaTzU0aG5PdXhzY1k3bVJQT0NGbTVQYkhJb08zUW5IRXgtSnhSUTBGdVFJYkM3ZEdxcnUzNlRDZ2N5SkR6b3BMT0dZLVA5am4xMjFOUmVaYlhvbjIxSFlxZkNFVlkwQTZCcTdFek1JcFBVd0hVTWx3OUlpc28wd2Zac2x6OC0xNi01TmFQdEJLbHpwZzlIX2g3aGVpZWlTNU41YjExWlZyaERrc2FWQ2RhVWJyTUx1bEFYQWJiTDdUTU1OYk1ndEQxRVE?oc=5",
-      "source": "Anthropic · via Forbes",
-      "date": "2026-11-28T23:44:20.000Z"
+      "title": "You don't have to let TSA scan your face  — here's what happens if you refuse",
+      "url": "https://www.engadget.com/2326222/tsa-facial-recognition-scan-opt-out-what-happens/",
+      "source": "Engadget",
+      "date": "2026-11-29T16:30:00.000Z"
     },
     {
       "id": 6,
-      "title": "I'm an AI engineer in Egypt. Here's what I've actually built.",
-      "url": "https://dev.to/ahmed_talaat/im-an-ai-engineer-in-egypt-heres-what-ive-actually-built-5cf",
-      "source": "dev.to · IA · via Ahmed Talaat",
-      "date": "2026-11-28T22:39:04.000Z"
+      "title": "The 31+ Very Best Amazon Black Friday Deals (2026): Up to 50% Off",
+      "url": "https://www.wired.com/story/amazon-black-friday-deals-11-28-2026/",
+      "source": "Wired",
+      "date": "2026-11-29T16:12:57.000Z"
     },
     {
       "id": 7,
-      "title": "Iran reportedly used Starlink in military operations against U.S.",
-      "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
-      "source": "TechCrunch",
-      "date": "2026-11-28T22:28:01.000Z"
+      "title": "Alibaba’s Qwen overtakes Meta’s Llama as developers’ go-to open AI model",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5kbTZLNzVvejVTTEdiTkRMQ3U1S0ZJQ2treHpGRjV2SGxBSmNsZEttd1RYOXhaYzRCSFBfUlIzQ1VMcTlrbHItLVZIdDlXTjlTWEN6WWNaeVc4bkJRbUVyM0czanI1S0kzeG9FQ1Vod1ZBUDZmUHlXZWRR?oc=5",
+      "source": "Meta AI · via Crypto Briefing",
+      "date": "2026-11-29T16:05:46.000Z"
     },
     {
       "id": 8,
+      "title": "¿Qué viene ahora para ‘Los Juegos del Hambre’? 3 formas en las que la franquicia puede ampliarse aún más",
+      "url": "https://hipertextual.com/cine-television/que-viene-ahora-para-los-juegos-del-hambre-3-formas-en-las-que-la-franquicia-puede-ampliarse-aun-mas/",
+      "source": "Hipertextual",
+      "date": "2026-11-29T16:00:00.000Z"
+    },
+    {
+      "id": 9,
+      "title": "Anthropic’s Claude Output Can Be Installed as Software",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNLUJxLW9ZUWtVc0pTOVo1N3NOOExIUU5SQXJmQ2tsMEJOek4zdmFjWHFLM25FWW1scWRSaThpYkFhSjBaYVRYUmFzWFUwcW8tck1hellEMDRvTGN4TFlLemFCZ1FLellGRDZhSlFHWU1zUXQtdmw5SWI5UmlEcTJRVUpISENrMHVZZExSalJSLVBMMTdONk9yeGtB?oc=5",
+      "source": "Anthropic · via WSJ",
+      "date": "2026-11-29T15:58:03.000Z"
+    },
+    {
+      "id": 10,
+      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "source": "TechCrunch Startups",
+      "date": "2026-11-29T15:36:00.000Z"
+    },
+    {
+      "id": 11,
+      "title": "AI product video for e-commerce: what a 10-second clip really costs",
+      "url": "https://dev.to/chet103cc/ai-product-video-for-e-commerce-what-a-10-second-clip-really-costs-4kgn",
+      "source": "dev.to · IA · via chet100",
+      "date": "2026-11-29T15:10:45.000Z"
+    },
+    {
+      "id": 12,
+      "title": "The best gadgets to gift the readers in your life this holiday season",
+      "url": "https://techcrunch.com/2026/11/29/the-6-best-gifts-for-book-lovers-this-holiday-season/",
+      "source": "TechCrunch",
+      "date": "2026-11-29T15:04:15.000Z"
+    },
+    {
+      "id": 13,
+      "title": "Samsung Galaxy A18 Launched in Australia at A$399 With AI Features and Six Years of Updates",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNHF0aEtacmhJeGg3bGszOGJBNlVEcFpMYUdpcmtZRXotVEppSzFFUmR3enBKc3B1aEYyM3RuY25WNkhFdTY5ZjUtOFlydmhGcU03UC1NZGxCR3cwSlR0RUNrYlctZlRUVmd6djktNmlxSEJnaDg0Yk1PUlhTOHhZQjQwcVNtTW0tZGg0NDRmcGw5V1Q0MkFmTnpRQ1FzbUVaRmNSOGQxQkZYYUxGRnhKdF9oU091a0hDaDZ3NVBB?oc=5",
+      "source": "Perplexity · via My Mobile India",
+      "date": "2026-11-29T14:56:45.000Z"
+    },
+    {
+      "id": 14,
+      "title": "Tears and defiance: mathematicians grapple to find meaning after flurry of AI solutions",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZUU5cGE3MUZiN29oWXNmVlVxVzJqOVpMNGxHNzVIZGdfSUdZTHNsTmluMDR0WmJ4bnlyaTcya19nRDJqQjgzcTJlb29VV1JpU3VqNGVELUNQWG9kSHZRVk1SMnR4S2Z2cTBwTEdFYk56d2lOeGNIQ0Vjd0dBRXRnakNVV0IxUWpIZTZRSlNXR2JzdTRMTlNNMmtFdFk?oc=5",
+      "source": "Google News · IA · via The Guardian",
+      "date": "2026-11-29T14:56:00.000Z"
+    },
+    {
+      "id": 15,
+      "title": "AI’s next great opportunity is in the physical world",
+      "url": "https://www.fastcompany.com/91645929/ais-next-great-opportunity-is-in-the-physical-world?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
+      "source": "Fast Company Tech",
+      "date": "2026-11-29T14:00:00.000Z"
+    },
+    {
+      "id": 16,
+      "title": "Copilot vs Gemini: $18 Business Offer Ends Dec. 31",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPaWprS2VIQTVTcE5TTFNFVktIYWFoMFpTanZjY1lxVVhTaU45RzBwN3c1TndURGNmdjRiNG9zWUJZd2M0T1llUVJ0bUVaOXAxNVFnYjNpNEtvZmN3eXVSMTFqZXN4cGpjd0prLWJ6V3BCNnJJYW5hby12dkdkcmRZUksybjc2NGVlUVE?oc=5",
+      "source": "Microsoft AI · via shattered.io",
+      "date": "2026-11-29T13:00:09.000Z"
+    },
+    {
+      "id": 17,
+      "title": "The oil and gas industry's AI adoption is accelerating automation, helping companies reduce team sizes and replace workers in some of the most dangerous jobs (Stephanie Findlay/Financial Times)",
+      "url": "https://www.techmeme.com/261129/p8#a261129p8",
+      "source": "Techmeme",
+      "date": "2026-11-29T12:01:38.000Z"
+    },
+    {
+      "id": 18,
+      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+      "source": "Hacker News",
+      "date": "2026-11-29T10:46:31.000Z"
+    },
+    {
+      "id": 19,
+      "title": "Bus display knows its name, but not when any services are arriving",
+      "url": "https://www.theregister.com/offbeat/2026/11/29/bus-display-knows-its-name-but-not-when-any-services-are-arriving/5312337",
+      "source": "The Register",
+      "date": "2026-11-29T10:13:00.000Z"
+    },
+    {
+      "id": 20,
+      "title": "AI is tackling one of healthcare’s least glamorous problems: The staff rota",
+      "url": "https://www.cnbc.com/2026/11/29/ai-hospital-staff-scheduling-paperwork.html",
+      "source": "CNBC Tech",
+      "date": "2026-11-29T06:00:02.000Z"
+    },
+    {
+      "id": 21,
+      "title": "24-Hour Hackathon Sprint at LPU Ignites AI, Web, and Open-Source Engineering Behind HACK-1OVA 2026 + Video",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE0tWTFPRnJwWHY4eWFXR1dSNW5hWHpvWkFhUWdBMGJVUnRyZ0lNTFdObExQOHlrNFlUS21v?oc=5",
+      "source": "Google News · Eventos tech · via Howl.Link",
+      "date": "2026-11-29T05:49:58.000Z"
+    },
+    {
+      "id": 22,
+      "title": "Scholar Search by Context.dev",
+      "url": "https://www.producthunt.com/products/context-dev",
+      "source": "Product Hunt",
+      "date": "2026-11-29T03:57:43.000Z"
+    },
+    {
+      "id": 23,
       "title": "Muslim Girl founder sues X and xAI over Grok AI deepfakes",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE43OWh4V3FxRnZiRUNJUkE3U0JxdXJjdVdsTmpISkFvVGVrMjcwOHpGbHFuY0RwOEVWeWd4NmhjN05IYlhGN2habVBzNGszTjJ5TjRCWUUxY2dkcjRtSXlmZHBGSTJ5R1XSAVxBVV95cUxPTU1kOTdWX295OFNLVkpXNFNwdWdoVEE3VUstSzZJNHE1NGVXM3ZESXVLdlI4emxUck51M3dhUDhtQmdhODA4bGl3X09SLWNENnlIazVRR09hS2diWA?oc=5",
       "source": "xAI · via Modern Ghana",
       "date": "2026-11-28T21:30:00.000Z"
     },
     {
-      "id": 9,
-      "title": "Sources: Iran used Starlink to help wage attacks on US forces early in the war; SpaceX later imposed new restrictions and paused its Indirect Reselling Program (Washington Post)",
-      "url": "https://www.techmeme.com/261128/p10#a261128p10",
-      "source": "Techmeme",
-      "date": "2026-11-28T21:20:01.000Z"
-    },
-    {
-      "id": 10,
-      "title": "The color-changing strings offer 100 preset scenes and a slew of customizable lighting effects. www.theverge.com/gadgets/1044...",
-      "url": "https://bsky.app/profile/theverge.com/post/3n3fmtekgok2n",
-      "source": "The Verge en Bluesky · via The Verge",
-      "date": "2026-11-28T21:17:00.832Z"
-    },
-    {
-      "id": 11,
-      "title": "Perplexity faces lawsuit claiming its browser tracked users who opted out",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObUVtbTctU1lXTm53N1dLcHpQdmx0RFB0YjRLMjY3YzJTNFNsaFdNYzA0UlpMRzhfRkxXVnlSNUs4bXQ5Qjc0NE5ORVh6eFRvVzBRZlFfQVZlamVYWTU4TUlReFlyX0owdjQydmphbDlYZkxteG9wSlU3RDBidVlpYV9ZS05hN2xlNDNoS2dlUzZOYzdHblE?oc=5",
-      "source": "Perplexity · via PPC Land",
-      "date": "2026-11-28T21:10:45.000Z"
-    },
-    {
-      "id": 12,
-      "title": "Consumer AI Hackathon: Ship an App People Love in a Day",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZklhMVk3RVE2VVpOQVM1TWZMWTZNRFJfUHlUZFhQb1MzaW5HZC0xNTdvN2EyaFU0c3RkUmVWd1c2YUN3Q3ZjRGVnSWVMa2NTYjRxbnpYOTE0ZV9vNW1TcTJ1Wk1nUVhwa3JyRHFFbHZNUjN1bGdjWXJIb3hIZDdvZEVvX1g0ekY0TGdLQmdzd2F0am9tNDd2dldYZXhXWWt0VUVFLTZ1amxlMTdHRk1od2JJZHdMSkRSY0RkeHFnZnBzWXdY?oc=5",
-      "source": "Google News · Eventos tech · via Superpower Daily",
-      "date": "2026-11-28T21:02:28.000Z"
-    },
-    {
-      "id": 13,
-      "title": "How Google, OpenAI and Microsoft, all, triggered ‘Code Red’ for employees, but for completely different r",
-      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPYy1ZdEl0dkdqUi1qTTVELTRZYXp0ejl1OGpJU0FKaDd2RVNTZEttcWxTUE5BWm9PbjB6djNuamsxc2M4Y1NjVXgwcUx1Ty1BY3NwREFBWkZNRG5hU2dycHB1ZVF6OFFOd3I4djlKSThVU1dKc2ZRVDhqN0VoVEREVWVNZ0ZQV1dITGhCcnh6YmpCQVdyTjkxTzdPcHQ1bWtVUGRIN0tQLUxzT2k2aWZwZFM2YTcwMUlBcm9DYVBUOENvZnlpSWhKRkRUVjB4aVpkTkt0SkdnYzR1NU5fN1NiWm1FTkVzVzJBODNybkw3aUNmZFY3Zm95bjloZnNmV1BXZmhmb0JGenMzb3RtOHRIOVAtVER0d0HSAZwCQVVfeXFMTm4yWjItTFpyRWM0QTJic1Q1SUUxVzQxeHFYeHhqSk5DdVhqWDI5VlNlZkFFcWVTeERBZFFCeHFuVmFsTVFwMnIxQ3JleUJxQm5XbWFnUnBONnhQdnFsQmU5a0s1cllXaVo4bFNPdTdFa09FRmw2aEZwTTdSd19zSmV5VmctV0kxRHVNN2o4cnV0a2stOWFBMXJSTWUwNkJ3VXFsb01XRnRCd01XdTI4Y3g4X2s0OGZ5czJ6dklvempSeGZ2V0U3cHdITEpuQUVjUU9zeUZiVmlsemJfbW5NaVNobW5iQmhkcUg5RHM4cDBfR1Y4YmpwT0JpX0dNV1EwWHFlU0Q0WDZUNFBLd0JiNWJLN0xmUUUxd2U4WEU?oc=5",
-      "source": "Microsoft AI · via The Times of India",
-      "date": "2026-11-28T20:46:00.000Z"
-    },
-    {
-      "id": 14,
-      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-      "source": "TechCrunch Startups",
-      "date": "2026-11-28T20:45:00.000Z"
-    },
-    {
-      "id": 15,
-      "title": "Trump Says SEC Plans to Mandate Use of ‘Super Intelligence’ Term",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMTJ4bkdSRVFtRVdlWTA2WU5zYWJNeFZXZERTeFdNNGtPWW84RFRoQll4T3lCa2JOUEVfbWRueXp6QUQ5VV9qS2I1anlhRk83UXZYZkNiamEtRU55LUdoUlVFemtfYWI1a2xlekxLT0Nkdl9uc25sRXNlNzl0dmxVdG9jLWlIc3kyNllEUkVIeFhnNS12NXl0enlmaUdTN3ZGZEF0ZVpsQWctbVFjZTMxR1dycw?oc=5",
-      "source": "Google News · IA · via Bloomberg.com",
-      "date": "2026-11-28T20:38:25.000Z"
-    },
-    {
-      "id": 16,
-      "title": "Show HN: I made a tiny live replica of SFO",
-      "url": "https://tinysfo.com/",
-      "source": "Hacker News",
-      "date": "2026-11-28T20:19:37.000Z"
-    },
-    {
-      "id": 17,
-      "title": "No es tu imaginación, las turbulencias en los aviones son cada día más habituales",
-      "url": "https://www.xataka.com/movilidad/no-tu-imaginacion-turbulencias-aviones-cada-dia-habituales",
-      "source": "Xataka",
-      "date": "2026-11-28T20:00:23.000Z"
-    },
-    {
-      "id": 18,
-      "title": "Deutsche Telekom Broadens Cyber Shield to Smaller Firms While Rheinmetall Venture and Mistral Bet Ta",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNT0JKcnE3NUxpaktaODBPWkRzaUpreVVCSDRJbmhzNW1XaXBicUJOaWU2eUt1RDJXYUZtc2RDMWtOaDdXNzc4Z0NXTnhvcFRsSDh5cndGczdfbmdSamVjTDBrNHdUQ1lTeDlxdnBheWdSZmZvQVpfY2E2QTk1NTdrUWR3ZGxxMGFyUG9BcjdINmtncHNidXlES2hoSXBIejdUQVFtc3h1SFFmc0pmeEFmOFpaTkthbFRpeWVweGxHOWtxNTcwMC1zaDVxUW1VZnY1eVZzNXhYX3dGa29uTVRsRnZ3UURUNUtLRkVQeDZDMU5Wc1ZDRmlBVGJMbG9ydw?oc=5",
-      "source": "Mistral AI · via ad-hoc-news.de",
-      "date": "2026-11-28T19:33:23.000Z"
-    },
-    {
-      "id": 19,
-      "title": "Las 10 estrellas de cine más grandes de todos los tiempos según &#8216;Variety&#8217;",
-      "url": "https://hipertextual.com/cine-television/las-10-estrellas-de-cine-mas-grandes-de-todos-los-tiempos-segun-variety/",
-      "source": "Hipertextual",
-      "date": "2026-11-28T19:00:00.000Z"
-    },
-    {
-      "id": 20,
+      "id": 24,
       "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
       "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
       "source": "The Verge AI",
       "date": "2026-11-28T18:54:58.000Z"
     },
     {
-      "id": 21,
+      "id": 25,
       "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
       "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
       "source": "Simon Willison",
       "date": "2026-11-28T17:45:40.000Z"
     },
     {
-      "id": 22,
-      "title": "AI data center boom strains construction labor across the U.S.",
-      "url": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
-      "source": "CNBC Tech",
-      "date": "2026-11-28T14:00:01.000Z"
-    },
-    {
-      "id": 23,
-      "title": "2026 Kindle Paperwhite review: Page-turn buttons are back, for a price",
-      "url": "https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price/",
-      "source": "Ars Technica",
-      "date": "2026-11-28T12:00:20.000Z"
-    },
-    {
-      "id": 24,
-      "title": "Beware these 3 holiday shopping scams",
-      "url": "https://www.fastcompany.com/91638331/beware-these-3-holiday-shopping-scams-gift-card-drain-social-media-fake-website-fedex-ups-dhl-shipping?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
-      "source": "Fast Company Tech",
-      "date": "2026-11-28T10:00:00.000Z"
-    },
-    {
-      "id": 25,
+      "id": 26,
       "title": "Embo says it raised $110M to put robot brains through imaginary boot camp",
       "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE50aExpbGZHMF85ek04UlZUTE5vdDJ6bkZCMHRVbTE1YTdXMnZiUWZaRE1hMXMwdFhmalVfcXBaWmJQTXYy?oc=5",
       "source": "a16z · via Digg",
       "date": "2026-11-28T06:27:32.000Z"
     },
     {
-      "id": 26,
+      "id": 27,
       "title": "Una avalancha de robots humanoides chinos en busca de empleo para hacer la colada, planchar o cocinar un filete",
       "url": "https://elpais.com/tecnologia/2026-11-28/una-avalancha-de-robots-humanoides-chinos-en-busca-de-empleo-para-hacer-la-colada-planchar-o-cocinar-un-filete.html",
       "source": "El País Tecnología",
       "date": "2026-11-28T04:30:01.000Z"
     },
     {
-      "id": 27,
+      "id": 28,
       "title": "[AINews] Inside the exploding Coding Data Market",
       "url": "https://latent.space/p/ainews-inside-the-exploding-coding-data-market/",
       "source": "Latent Space",
       "date": "2026-11-28T03:45:59.000Z"
     },
     {
-      "id": 28,
-      "title": "OpenCrawl",
-      "url": "https://www.producthunt.com/products/opencrawl",
-      "source": "Product Hunt",
-      "date": "2026-11-27T22:38:08.000Z"
-    },
-    {
       "id": 29,
       "title": "Ex-Cohere founders' AI law firm Blackletter raises $6M seed",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYnlSQ2p6VnlPd3hLNDVRWkd4QzAzcmJXc0NFUWtNU1pKUDlxQjdSai1zSkxjcXEwa3NCUGxFN2YydlI4TW05RFBUb1l4UjVXenVmRWQzN3NRaGlpRkl1akl1RVo3ck0yZnpJQml5V2dJZ0FHQTNFYWUyTGRYNF9qRVJ4Vi1QSG5wRjlDTlNiRDVfLVZJSlE?oc=5",
       "source": "Cohere · via Dealroom",
-      "date": "2026-11-27T18:13:48.000Z"
-    },
-    {
-      "id": 30,
-      "title": "The Download: Innovators Under 35 nominations are open, and a bionic window into the mind",
-      "url": "https://www.technologyreview.com/2026/11/27/1149960/the-download-the-download-innovators-under-35-nominations-bionic-hand/",
-      "source": "MIT Technology Review",
-      "date": "2026-11-27T13:00:00.000Z"
-    },
-    {
-      "id": 31,
-      "title": "Welcome to venture feudalism",
-      "url": "https://sifted.eu/articles/welcome-to-venture-feudalism/",
-      "source": "Sifted",
-      "date": "2026-11-27T10:58:25.000Z"
+      "date": "2026-11-27T18:16:48.000Z"
     }
   ],
   "stats": {
-    "posts": 186,
+    "posts": 162,
     "sourcesOk": 61,
     "sourcesFailed": 2
   },

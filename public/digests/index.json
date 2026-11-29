@@ -1,5 +1,11 @@
 [
   {
+    "id": "2026-11-29-00",
+    "generatedAt": "2026-11-29T00:58:35.133Z",
+    "title": "Titulares del 29 de noviembre",
+    "generator": "headlines"
+  },
+  {
     "id": "2026-11-28-16",
     "generatedAt": "2026-11-28T16:30:58.202Z",
     "title": "Titulares del 28 de noviembre",
@@ -351,12 +357,6 @@
     "id": "2026-10-30-14",
     "generatedAt": "2026-10-30T14:43:57.218Z",
     "title": "Titulares del 30 de octubre",
-    "generator": "headlines"
-  },
-  {
-    "id": "2026-10-29-23",
-    "generatedAt": "2026-10-29T23:43:31.325Z",
-    "title": "Titulares del 29 de octubre",
     "generator": "headlines"
   }
 ]

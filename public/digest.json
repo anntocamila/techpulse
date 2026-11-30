@@ -1,10 +1,10 @@
 {
-  "id": "2026-11-30-01",
-  "generatedAt": "2026-11-30T01:43:59.186Z",
-  "periodStart": "2026-11-28T01:43:59.186Z",
-  "periodEnd": "2026-11-30T01:43:59.186Z",
+  "id": "2026-11-30-20",
+  "generatedAt": "2026-11-30T20:40:36.942Z",
+  "periodStart": "2026-11-28T20:40:36.942Z",
+  "periodEnd": "2026-11-30T20:40:36.942Z",
   "title": "Titulares del 30 de noviembre",
-  "subtitle": "158 titulares de las últimas 48 horas, agrupados por categoría y sin resumen editorial.",
+  "subtitle": "220 titulares de las últimas 48 horas, agrupados por categoría y sin resumen editorial.",
   "sections": [
     {
       "topic": "IA",
@@ -19,15 +19,33 @@
           ]
         },
         {
-          "text": "Amazon Angles to Take On Nvidia With Its Own AI Chip Business",
+          "text": "The College Board says SAT test taker data was breached with help from AI",
           "sources": [
-            14
+            5
           ]
         },
         {
-          "text": "Jensen Huang scheduled to testify before Congress this week",
+          "text": "What lawmakers want to ask Jensen Huang : Here & Now Anytime",
           "sources": [
-            17
+            10
+          ]
+        },
+        {
+          "text": "AI has helped crack the No. 1 problem in math. What now?",
+          "sources": [
+            24
+          ]
+        },
+        {
+          "text": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
+          "sources": [
+            33
+          ]
+        },
+        {
+          "text": "Explanations from ChatGPT: Targeted Task Improvements but No Generalized Gains in Metacognitive Abilities for Intermediate Language Learners",
+          "sources": [
+            34
           ]
         }
       ]
@@ -39,33 +57,39 @@
       "summary": "Titulares recientes de labs ia. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
       "items": [
         {
-          "text": "Claude users claim the AI chatbot is sabotaging their work",
+          "text": "Toward sample-efficient agentic post-training",
           "sources": [
-            7
+            8
           ]
         },
         {
-          "text": "Alibaba’s Qwen overtakes Meta’s Llama as developers’ go-to open AI model",
+          "text": "Perplexity's Comet browser accused in class action of tracking users who switched privacy toggle off",
           "sources": [
-            21
+            15
           ]
         },
         {
-          "text": "Copilot vs Gemini: $18 Business Offer Ends Dec. 31",
+          "text": "Bringing climate risk into focus with GenFocal",
+          "sources": [
+            17
+          ]
+        },
+        {
+          "text": "Anthropic to announce it has cracked advanced data protection encryption",
+          "sources": [
+            19
+          ]
+        },
+        {
+          "text": "Mistral releases Clipstral open multimodal embedding model",
           "sources": [
             23
           ]
         },
         {
-          "text": "Muslim Girl founder sues X and xAI over Grok AI deepfakes",
+          "text": "xAI Adds Dark Mode to Grok API Docs in January 2025 - BASENOR",
           "sources": [
             25
-          ]
-        },
-        {
-          "text": "Perplexity faces lawsuit claiming its browser tracked users who opted out",
-          "sources": [
-            26
           ]
         }
       ]
@@ -77,21 +101,33 @@
       "summary": "Titulares recientes de startups. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
       "items": [
         {
-          "text": "India&#8217;s Astrobase raises $75M to build SpaceX-style reusable rockets",
-          "sources": [
-            8
-          ]
-        },
-        {
-          "text": "Scholar Search by Context.dev",
-          "sources": [
-            24
-          ]
-        },
-        {
-          "text": "Embo says it raised $110M to put robot brains through imaginary boot camp",
+          "text": "This startup uses AI to predict building and bridge collapses from space",
           "sources": [
             27
+          ]
+        },
+        {
+          "text": "A16z backs startup with $5.5M to help AI agents coordinate better",
+          "sources": [
+            30
+          ]
+        },
+        {
+          "text": "A Venture Investor On What It Takes For AI To Earn More Enterprise Spending",
+          "sources": [
+            31
+          ]
+        },
+        {
+          "text": "Exclusive: ARIA contractor in court over 24,000 downloaded files",
+          "sources": [
+            32
+          ]
+        },
+        {
+          "text": "Parallel AI for Google Ads",
+          "sources": [
+            35
           ]
         }
       ]
@@ -103,37 +139,37 @@
       "summary": "Titulares recientes de negocios. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
       "items": [
         {
-          "text": "AI teams need to prove their privacy protections still work as models and permissions change",
+          "text": "Las ambiciones de Amazon con sus chips de IA la ponen rumbo a competir con Nvidia",
           "sources": [
-            4
+            6
           ]
         },
         {
-          "text": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
+          "text": "House intelligence panel leadership dropped from Huang interview",
           "sources": [
-            11
+            7
           ]
         },
         {
-          "text": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+          "text": "El Motorola Razr Flex se deja ver en fotos reales: así es el próximo rival del iPhone Duo y el Galaxy Z Fold 8",
           "sources": [
-            15
+            9
           ]
         },
         {
-          "text": "España y Francia avanzan en la ingeniería de un gasoducto submarino de 380 kilómetros para transportar hidrógeno",
+          "text": "OpenAI&#8217;s latest model cracked a  historical mystery. That&#8217;s a warning for the future.",
           "sources": [
-            18
+            12
           ]
         },
         {
-          "text": "Las 5 mejores sagas del cine contemporáneo (sin contar a Star Wars)",
+          "text": "Anthropic CEO says next major AI model will be delayed for 6 weeks to improve safety: what does it mean for customers?",
           "sources": [
-            19
+            20
           ]
         },
         {
-          "text": "AI’s next great opportunity is in the physical world",
+          "text": "AI agents want to cut out the middleman, but they still need one",
           "sources": [
             22
           ]
@@ -147,9 +183,9 @@
       "summary": "Titulares recientes de eventos. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
       "items": [
         {
-          "text": "Samsung to unveil AI-powered medical imaging solutions at U.S. conference",
+          "text": "[Webinar] eDiscovery Day Keynote: In a New AI World, Who Does the Work Now?",
           "sources": [
-            2
+            18
           ]
         }
       ]
@@ -161,39 +197,39 @@
       "summary": "Titulares recientes de tech. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
       "items": [
         {
-          "text": "How to find your Roku remote using its built-in finder",
+          "text": "Sources: GPU server sellers offer faster delivery and discounts, and some multiyear Nvidia GPU rental rates fell 20%+, amid US curbs on Chinese remote access (The Information)",
+          "sources": [
+            2
+          ]
+        },
+        {
+          "text": "These gaming laptop Cyber Monday deals offer much better prices for the latest Nvidia GPUs",
           "sources": [
             3
           ]
         },
         {
-          "text": "Apple Cyber Monday Deals (2026): AirPods, iPads, MacBooks, and More",
+          "text": "Amazon takes another shot at productivity software, this time with AI agents",
           "sources": [
-            5
+            11
           ]
         },
         {
-          "text": "Indian vibe-coding startup Rocket.new will shut down on Dec. 31, saying its CEO's illness led investors to cancel a round; a report cites revenue discrepancies (Jagmeet Singh/TechCrunch)",
-          "sources": [
-            6
-          ]
-        },
-        {
-          "text": "Banned from Google?",
-          "sources": [
-            12
-          ]
-        },
-        {
-          "text": "The best Cyber Monday deals you can already shop",
+          "text": "Our favorite headphones are down $112 for Cyber Monday",
           "sources": [
             13
           ]
         },
         {
-          "text": "Review: VisionQuest is a satisfying end to WandaVision trilogy",
+          "text": "Nvidia cracks down on Chinese chip smuggling with new GPU tracking mandate",
           "sources": [
-            20
+            14
+          ]
+        },
+        {
+          "text": "193 Best Cyber Monday Deals (2026) to Shop Before They Disappear",
+          "sources": [
+            16
           ]
         }
       ]
@@ -205,27 +241,39 @@
       "summary": "Titulares recientes de comunidad. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
       "items": [
         {
-          "text": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+          "text": "A hacker may have accessed College Board’s systems with ‘sophisticated AI tools.’ www.theverge.com/ai-artificia...",
           "sources": [
-            9
+            4
           ]
         },
         {
-          "text": "A Minimal WebMCP Demo in Chrome: Typed, Tested Headless, and Driven by an Agent",
+          "text": "🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research",
           "sources": [
-            10
+            21
           ]
         },
         {
-          "text": "Huang will testify behind closed doors Tuesday before facing a public Senate hearing on Thursday www.theverge.com/ai-artificia...",
+          "text": "I Built a Jury for Pull Requests: What Fly.io Sprites Taught Me About \"Tests Pass\"",
           "sources": [
-            16
+            26
           ]
         },
         {
-          "text": "[AINews] Inside the exploding Coding Data Market",
+          "text": "My recent talks on the state of post-training & open models",
           "sources": [
             28
+          ]
+        },
+        {
+          "text": "Import AI 483: Google&#8217;s self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
+          "sources": [
+            29
+          ]
+        },
+        {
+          "text": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+          "sources": [
+            36
           ]
         }
       ]
@@ -237,202 +285,258 @@
       "title": "thinkingmachines/Inkling-2-Mini",
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
       "source": "Hugging Face · Modelos",
-      "date": "2026-11-30T01:44:00.133Z"
+      "date": "2026-11-30T20:40:37.825Z"
     },
     {
       "id": 2,
-      "title": "Samsung to unveil AI-powered medical imaging solutions at U.S. conference",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9yZkJ6SGtMeWVQeVFwT2VaTlBsZ3VMN0Y0ZkJsUmM5NlJ3UXJlOWtCLWtsYkFxY2NKNk9wYlFXVmhzQUVtNmtyODU4U2dzRXZ3dDVYU3ZBX1ppUQ?oc=5",
-      "source": "Google News · Eventos tech · via Yonhap News Agency",
-      "date": "2026-11-30T01:39:50.000Z"
+      "title": "Sources: GPU server sellers offer faster delivery and discounts, and some multiyear Nvidia GPU rental rates fell 20%+, amid US curbs on Chinese remote access (The Information)",
+      "url": "https://www.techmeme.com/261130/p43#a261130p43",
+      "source": "Techmeme",
+      "date": "2026-11-30T20:40:00.000Z"
     },
     {
       "id": 3,
-      "title": "How to find your Roku remote using its built-in finder",
-      "url": "https://www.engadget.com/2328800/how-to-find-roku-remote/",
-      "source": "Engadget",
-      "date": "2026-11-30T01:30:00.000Z"
+      "title": "These gaming laptop Cyber Monday deals offer much better prices for the latest Nvidia GPUs",
+      "url": "https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer",
+      "source": "The Verge",
+      "date": "2026-11-30T20:38:00.000Z"
     },
     {
       "id": 4,
-      "title": "AI teams need to prove their privacy protections still work as models and permissions change",
-      "url": "https://venturebeat.com/orchestration/ai-teams-need-to-prove-their-privacy-protections-still-work-as-models-and-permissions-change",
-      "source": "VentureBeat",
-      "date": "2026-11-30T01:00:00.000Z"
+      "title": "A hacker may have accessed College Board’s systems with ‘sophisticated AI tools.’ www.theverge.com/ai-artificia...",
+      "url": "https://bsky.app/profile/theverge.com/post/3n3klg4arfv2x",
+      "source": "The Verge en Bluesky · via The Verge",
+      "date": "2026-11-30T20:35:00.941Z"
     },
     {
       "id": 5,
-      "title": "Apple Cyber Monday Deals (2026): AirPods, iPads, MacBooks, and More",
-      "url": "https://www.wired.com/story/cyber-monday-apple-deals-11-29-2026/",
-      "source": "Wired",
-      "date": "2026-11-30T00:58:10.000Z"
+      "title": "The College Board says SAT test taker data was breached with help from AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+      "source": "The Verge AI",
+      "date": "2026-11-30T20:32:52.000Z"
     },
     {
       "id": 6,
-      "title": "Indian vibe-coding startup Rocket.new will shut down on Dec. 31, saying its CEO's illness led investors to cancel a round; a report cites revenue discrepancies (Jagmeet Singh/TechCrunch)",
-      "url": "https://www.techmeme.com/261129/p16#a261129p16",
-      "source": "Techmeme",
-      "date": "2026-11-30T00:50:15.000Z"
+      "title": "Las ambiciones de Amazon con sus chips de IA la ponen rumbo a competir con Nvidia",
+      "url": "https://www.xataka.com/empresas-y-economia/ambiciones-amazon-sus-chips-ia-ponen-rumbo-a-competir-nvidia",
+      "source": "Xataka",
+      "date": "2026-11-30T20:30:23.000Z"
     },
     {
       "id": 7,
-      "title": "Claude users claim the AI chatbot is sabotaging their work",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQjN2Q2U0ZmdQa3B2d3VJS2lNSTJTQ0VJWmYyWXMwM0c5SldfX0lwYzRSQ0M1QUFuSTB1QllMd3JmV1VCRVB0V1VfbmZKV0U2SXdSZWRwNVRaVThFdUdDbjE5ZXpfQWFrMTkxSDJ1cXN4cUhoQWI2eFhaRWZtUFZ3SWlnVWg0aFFFc0E4TUp3QU92WWRncmpaWGtB?oc=5",
-      "source": "Anthropic · via Mashable",
-      "date": "2026-11-30T00:05:21.000Z"
+      "title": "House intelligence panel leadership dropped from Huang interview",
+      "url": "https://www.cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html",
+      "source": "CNBC Tech",
+      "date": "2026-11-30T20:27:54.000Z"
     },
     {
       "id": 8,
-      "title": "India&#8217;s Astrobase raises $75M to build SpaceX-style reusable rockets",
-      "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
-      "source": "TechCrunch Startups",
-      "date": "2026-11-30T00:00:00.000Z"
+      "title": "Toward sample-efficient agentic post-training",
+      "url": "https://www.amazon.science/blog/toward-sample-efficient-agentic-post-training",
+      "source": "Amazon Science",
+      "date": "2026-11-30T20:27:35.000Z"
     },
     {
       "id": 9,
+      "title": "El Motorola Razr Flex se deja ver en fotos reales: así es el próximo rival del iPhone Duo y el Galaxy Z Fold 8",
+      "url": "https://hipertextual.com/mobile/fotos-reales-motorola-razr-flex/",
+      "source": "Hipertextual",
+      "date": "2026-11-30T20:24:25.000Z"
+    },
+    {
+      "id": 10,
+      "title": "What lawmakers want to ask Jensen Huang : Here & Now Anytime",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdl9yTm9EcUlmRVpUNEcyc1A3elpIM0FaN2plbU91clktTXlSSUh0ZXhuOXl6UDlCQ1VFMVhBaWJVNlB2ZElWUjYxZlpMZkVhcnB2YTdMMnlLMnFJRjFfcXNRU3d1QkdIZmNxZjJuVF9pYmVTdVBYWG1NT3pscFRRTmdMeVBsSEZCYVZCcQ?oc=5",
+      "source": "Google News · IA · via NPR",
+      "date": "2026-11-30T20:18:11.000Z"
+    },
+    {
+      "id": 11,
+      "title": "Amazon takes another shot at productivity software, this time with AI agents",
+      "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+      "source": "Ars Technica",
+      "date": "2026-11-30T20:13:36.000Z"
+    },
+    {
+      "id": 12,
+      "title": "OpenAI&#8217;s latest model cracked a  historical mystery. That&#8217;s a warning for the future.",
+      "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+      "source": "TechCrunch",
+      "date": "2026-11-30T20:09:28.000Z"
+    },
+    {
+      "id": 13,
+      "title": "Our favorite headphones are down $112 for Cyber Monday",
+      "url": "https://www.engadget.com/2331420/sony-wh-1000xm6-cyber-monday-headphone-deal/",
+      "source": "Engadget",
+      "date": "2026-11-30T20:08:08.000Z"
+    },
+    {
+      "id": 14,
+      "title": "Nvidia cracks down on Chinese chip smuggling with new GPU tracking mandate",
+      "url": "https://www.theregister.com/public-sector/2026/11/30/nvidia-cracks-down-on-chinese-chip-smuggling-with-new-gpu-tracking-mandate/5313464",
+      "source": "The Register",
+      "date": "2026-11-30T19:58:00.000Z"
+    },
+    {
+      "id": 15,
+      "title": "Perplexity's Comet browser accused in class action of tracking users who switched privacy toggle off",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5iYUhJQVJRV01EdXdMenV4MVg2ZXdHZXdWaGxvb0J3TldodVJNZUNMc2dKT09CcU1GRmdYQWY5Q1ZjRlUwR1ZDcTJpV1NrRWliUHQ0WjFCd2hDQXVNZXJteTRFdTducWJmbmtmdEx6MVplZUlHRXc?oc=5",
+      "source": "Perplexity · via BigGo Finance",
+      "date": "2026-11-30T19:55:00.000Z"
+    },
+    {
+      "id": 16,
+      "title": "193 Best Cyber Monday Deals (2026) to Shop Before They Disappear",
+      "url": "https://www.wired.com/story/best-cyber-monday-deals-11-30-2026/",
+      "source": "Wired",
+      "date": "2026-11-30T19:51:31.000Z"
+    },
+    {
+      "id": 17,
+      "title": "Bringing climate risk into focus with GenFocal",
+      "url": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/",
+      "source": "Google Research",
+      "date": "2026-11-30T19:25:53.000Z"
+    },
+    {
+      "id": 18,
+      "title": "[Webinar] eDiscovery Day Keynote: In a New AI World, Who Does the Work Now?",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZGk0WE8xRkRYWVhsX3BpeVNPMWhoVk94bUlZbHNOOXJ6azhjeDljT1ZtQkFnQi12bEVJeVYxR18xaFcyX0tjS1FSeEpLNC1vY01rNG45RTdFak9YZ1RYcTdPc2M1cDU4OGtfcjBNQ0tNd0FtS2E0UkNibjBaZTZod25LLVlUSmdOb2c?oc=5",
+      "source": "Google News · Eventos tech · via JD Supra",
+      "date": "2026-11-30T19:18:45.000Z"
+    },
+    {
+      "id": 19,
+      "title": "Anthropic to announce it has cracked advanced data protection encryption",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZ1I2a3FEWXdoX0NNdFZuMk0xWi1KU0o3QTM4NGJZTGNDZWZfdHpMb2hqZGJpRTZGdmcycHFPakwyTUxzSmxyaEhQQWdiOHllLWN4SEVxQjF5cVhYQTVRWjBwSXpiNjNCSF9YQ3RncjFPQlFOOEtKTk03dWdBU0g5Ul9fLVBJSi0zNjJ1M29BS2VEQnUtYnkwTU83RF9yTGdkY1Z2ZWphNFhnNEpQQzBFRjYyMzJYZG1aVlB0WS1IVmYtZFUtTVhINFpROG4tZ0NPb0l6X0xkRjliaDRw?oc=5",
+      "source": "Anthropic · via The Guardian",
+      "date": "2026-11-30T19:18:00.000Z"
+    },
+    {
+      "id": 20,
+      "title": "Anthropic CEO says next major AI model will be delayed for 6 weeks to improve safety: what does it mean for customers?",
+      "url": "https://venturebeat.com/security/anthropic-ceo-says-next-major-ai-model-will-be-delayed-for-6-weeks-to-improve-safety-what-does-it-mean-for-customers",
+      "source": "VentureBeat",
+      "date": "2026-11-30T19:13:34.000Z"
+    },
+    {
+      "id": 21,
+      "title": "🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research",
+      "url": "https://latent.space/p/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research/",
+      "source": "Latent Space",
+      "date": "2026-11-30T18:51:36.000Z"
+    },
+    {
+      "id": 22,
+      "title": "AI agents want to cut out the middleman, but they still need one",
+      "url": "https://www.fastcompany.com/91647480/ai-agents-cut-out-the-middleman-but-they-still-need-one?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
+      "source": "Fast Company Tech",
+      "date": "2026-11-30T18:40:50.000Z"
+    },
+    {
+      "id": 23,
+      "title": "Mistral releases Clipstral open multimodal embedding model",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORWszZ1c3YXRYTk9Ec0owTURoRXBzaE5VWHB0VkpXa3E2aks0NEpyOTdYQkR5cWkybmI3d1g0czRKb3FBRkVqLW50V3dxY2k1bWlUdUFRVWttUWwtRWZfV1UwNF9ycmRoX1B0cEF1M0lUSG16WmFRaVJRdjRNVkJRMExZNFc3bFo3WXkwV2dDRlh6RWRN?oc=5",
+      "source": "Mistral AI · via TestingCatalog AI News",
+      "date": "2026-11-30T18:31:33.000Z"
+    },
+    {
+      "id": 24,
+      "title": "AI has helped crack the No. 1 problem in math. What now?",
+      "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+      "source": "MIT Technology Review",
+      "date": "2026-11-30T18:19:07.000Z"
+    },
+    {
+      "id": 25,
+      "title": "xAI Adds Dark Mode to Grok API Docs in January 2025 - BASENOR",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOV24yV3diOGFKOHVlUk1STGhhNGpHNW5MeHluMk1DcjJ2NE1HWEw5bEl3cTh3bm5TeW9uOTJxTWxEcXhfWm4tbkJlSFlCMFkyUW9MQVdZdW1ValBjSU5MblozWFRUVXVwX0tjRGRGOVAzRUdsR0t3N3Bxc0RQMlF5aG8tUmdSV1B1WlBRSUs1RQ?oc=5",
+      "source": "xAI · via BASENOR - Tesla Accessories",
+      "date": "2026-11-30T18:13:23.000Z"
+    },
+    {
+      "id": 26,
+      "title": "I Built a Jury for Pull Requests: What Fly.io Sprites Taught Me About \"Tests Pass\"",
+      "url": "https://dev.to/singhamandeep007/i-built-a-jury-for-pull-requests-what-flyio-sprites-taught-me-about-tests-pass-103p",
+      "source": "dev.to · IA · via Amandeep Singh",
+      "date": "2026-11-30T15:18:37.000Z"
+    },
+    {
+      "id": 27,
+      "title": "This startup uses AI to predict building and bridge collapses from space",
+      "url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
+      "source": "TechCrunch Startups",
+      "date": "2026-11-30T14:23:06.000Z"
+    },
+    {
+      "id": 28,
+      "title": "My recent talks on the state of post-training & open models",
+      "url": "https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post",
+      "source": "Interconnects",
+      "date": "2026-11-30T14:15:28.000Z"
+    },
+    {
+      "id": 29,
+      "title": "Import AI 483: Google&#8217;s self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
+      "url": "https://jack-clark.net/2026/11/30/import-ai-483-googles-self-healing-datacenter-autonomous-electrical-engineering-ai-and-the-scientific-method/",
+      "source": "Import AI",
+      "date": "2026-11-30T13:31:36.000Z"
+    },
+    {
+      "id": 30,
+      "title": "A16z backs startup with $5.5M to help AI agents coordinate better",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNHEtSEQydHVfalo0ZTc3OVNuRUNBY1NRYU1RU3VCUGo1SHI5N29qT0FXRHRwT1BPaU0wWHcwM2NiODdXcHV0OVJlNXB0cHRvc01WRm1ab295M0J1YXlFLUh6dFh5cUs4cUFTaUE5R1ppakQ2c212blhscVBoOWVRQXJfTHhlZTU0RkRkbGlVc0J3bmV6?oc=5",
+      "source": "a16z · via FlipItMoney",
+      "date": "2026-11-30T12:56:52.000Z"
+    },
+    {
+      "id": 31,
+      "title": "A Venture Investor On What It Takes For AI To Earn More Enterprise Spending",
+      "url": "https://news.crunchbase.com/ai/enterprise-ai-roi-pilots-spending-predictions-madrona-matt-mcilwain/",
+      "source": "Crunchbase News",
+      "date": "2026-11-30T12:00:05.000Z"
+    },
+    {
+      "id": 32,
+      "title": "Exclusive: ARIA contractor in court over 24,000 downloaded files",
+      "url": "https://sifted.eu/articles/exclusive-aria-legal-battle/",
+      "source": "Sifted",
+      "date": "2026-11-30T11:53:15.000Z"
+    },
+    {
+      "id": 33,
+      "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
+      "url": "https://arxiv.org/abs/2611.35062",
+      "source": "arXiv cs.AI",
+      "date": "2026-11-30T05:00:00.000Z"
+    },
+    {
+      "id": 34,
+      "title": "Explanations from ChatGPT: Targeted Task Improvements but No Generalized Gains in Metacognitive Abilities for Intermediate Language Learners",
+      "url": "https://arxiv.org/abs/2611.34956",
+      "source": "arXiv cs.CL",
+      "date": "2026-11-30T05:00:00.000Z"
+    },
+    {
+      "id": 35,
+      "title": "Parallel AI for Google Ads",
+      "url": "https://www.producthunt.com/products/parallel-4",
+      "source": "Product Hunt",
+      "date": "2026-11-30T02:55:07.000Z"
+    },
+    {
+      "id": 36,
       "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
       "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
       "source": "Simon Willison",
       "date": "2026-11-29T23:58:09.000Z"
-    },
-    {
-      "id": 10,
-      "title": "A Minimal WebMCP Demo in Chrome: Typed, Tested Headless, and Driven by an Agent",
-      "url": "https://dev.to/gde/a-minimal-webmcp-demo-in-chrome-typed-tested-headless-and-driven-by-an-agent-109e",
-      "source": "dev.to · IA · via xbill",
-      "date": "2026-11-29T23:45:29.000Z"
-    },
-    {
-      "id": 11,
-      "title": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
-      "url": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
-      "source": "CNBC Tech",
-      "date": "2026-11-29T23:43:42.000Z"
-    },
-    {
-      "id": 12,
-      "title": "Banned from Google?",
-      "url": "https://bannedfromgoogle.com/",
-      "source": "Hacker News",
-      "date": "2026-11-29T23:02:27.000Z"
-    },
-    {
-      "id": 13,
-      "title": "The best Cyber Monday deals you can already shop",
-      "url": "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas",
-      "source": "The Verge",
-      "date": "2026-11-29T22:21:43.000Z"
-    },
-    {
-      "id": 14,
-      "title": "Amazon Angles to Take On Nvidia With Its Own AI Chip Business",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTjB1TUFSQXdkZkNpMTJNR1Vpb1ptYk52WkpSVTlvVkloRVJoeDdrNHZkaHN4ak1UbXZRcUJRWUl4eEJWTlFRVlVIdDNMX0MzaEFqYmhGRWxjakpocW54LWM2QUdVSFMtWVMyX0wwWW1pRENjaUQ3NXNRRnBkc2IyT0liNnZpN2tvTDE5ZW9wVUt5Q0w2a3dRTDFZaGFud2J6c0g3X0RYOWdERTdLY1FMOE5kN0Z3N3hIRzgw?oc=5",
-      "source": "Google News · IA · via Bloomberg.com",
-      "date": "2026-11-29T22:00:05.000Z"
-    },
-    {
-      "id": 15,
-      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
-      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
-      "source": "TechCrunch",
-      "date": "2026-11-29T21:54:57.000Z"
-    },
-    {
-      "id": 16,
-      "title": "Huang will testify behind closed doors Tuesday before facing a public Senate hearing on Thursday www.theverge.com/ai-artificia...",
-      "url": "https://bsky.app/profile/theverge.com/post/3n3i73hzux42z",
-      "source": "The Verge en Bluesky · via The Verge",
-      "date": "2026-11-29T21:49:00.783Z"
-    },
-    {
-      "id": 17,
-      "title": "Jensen Huang scheduled to testify before Congress this week",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
-      "source": "The Verge AI",
-      "date": "2026-11-29T21:43:48.000Z"
-    },
-    {
-      "id": 18,
-      "title": "España y Francia avanzan en la ingeniería de un gasoducto submarino de 380 kilómetros para transportar hidrógeno",
-      "url": "https://www.xataka.com/energia/espana-francia-avanzan-ingenieria-gasoducto-submarino-380-kilometros-para-transportar-hidrogeno",
-      "source": "Xataka",
-      "date": "2026-11-29T20:00:29.000Z"
-    },
-    {
-      "id": 19,
-      "title": "Las 5 mejores sagas del cine contemporáneo (sin contar a Star Wars)",
-      "url": "https://hipertextual.com/cine-television/las-5-mejores-sagas-del-cine-contemporaneo-sin-contar-a-star-wars/",
-      "source": "Hipertextual",
-      "date": "2026-11-29T19:00:00.000Z"
-    },
-    {
-      "id": 20,
-      "title": "Review: VisionQuest is a satisfying end to WandaVision trilogy",
-      "url": "https://arstechnica.com/culture/2026/11/review-visionquest-is-a-satisfying-end-to-wandavision-trilogy/",
-      "source": "Ars Technica",
-      "date": "2026-11-29T18:23:27.000Z"
-    },
-    {
-      "id": 21,
-      "title": "Alibaba’s Qwen overtakes Meta’s Llama as developers’ go-to open AI model",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5kbTZLNzVvejVTTEdiTkRMQ3U1S0ZJQ2treHpGRjV2SGxBSmNsZEttd1RYOXhaYzRCSFBfUlIzQ1VMcTlrbHItLVZIdDlXTjlTWEN6WWNaeVc4bkJRbUVyM0czanI1S0kzeG9FQ1Vod1ZBUDZmUHlXZWRR?oc=5",
-      "source": "Meta AI · via Crypto Briefing",
-      "date": "2026-11-29T16:05:46.000Z"
-    },
-    {
-      "id": 22,
-      "title": "AI’s next great opportunity is in the physical world",
-      "url": "https://www.fastcompany.com/91645929/ais-next-great-opportunity-is-in-the-physical-world?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
-      "source": "Fast Company Tech",
-      "date": "2026-11-29T14:00:00.000Z"
-    },
-    {
-      "id": 23,
-      "title": "Copilot vs Gemini: $18 Business Offer Ends Dec. 31",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPaWprS2VIQTVTcE5TTFNFVktIYWFoMFpTanZjY1lxVVhTaU45RzBwN3c1TndURGNmdjRiNG9zWUJZd2M0T1llUVJ0bUVaOXAxNVFnYjNpNEtvZmN3eXVSMTFqZXN4cGpjd0prLWJ6V3BCNnJJYW5hby12dkdkcmRZUksybjc2NGVlUVE?oc=5",
-      "source": "Microsoft AI · via shattered.io",
-      "date": "2026-11-29T13:00:09.000Z"
-    },
-    {
-      "id": 24,
-      "title": "Scholar Search by Context.dev",
-      "url": "https://www.producthunt.com/products/context-dev",
-      "source": "Product Hunt",
-      "date": "2026-11-29T03:57:43.000Z"
-    },
-    {
-      "id": 25,
-      "title": "Muslim Girl founder sues X and xAI over Grok AI deepfakes",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE43OWh4V3FxRnZiRUNJUkE3U0JxdXJjdVdsTmpISkFvVGVrMjcwOHpGbHFuY0RwOEVWeWd4NmhjN05IYlhGN2habVBzNGszTjJ5TjRCWUUxY2dkcjRtSXlmZHBGSTJ5R1XSAVxBVV95cUxPTU1kOTdWX295OFNLVkpXNFNwdWdoVEE3VUstSzZJNHE1NGVXM3ZESXVLdlI4emxUck51M3dhUDhtQmdhODA4bGl3X09SLWNENnlIazVRR09hS2diWA?oc=5",
-      "source": "xAI · via Modern Ghana",
-      "date": "2026-11-28T21:30:00.000Z"
-    },
-    {
-      "id": 26,
-      "title": "Perplexity faces lawsuit claiming its browser tracked users who opted out",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObUVtbTctU1lXTm53N1dLcHpQdmx0RFB0YjRLMjY3YzJTNFNsaFdNYzA0UlpMRzhfRkxXVnlSNUs4bXQ5Qjc0NE5ORVh6eFRvVzBRZlFfQVZlamVYWTU4TUlReFlyX0owdjQydmphbDlYZkxteG9wSlU3RDBidVlpYV9ZS05hN2xlNDNoS2dlUzZOYzdHblE?oc=5",
-      "source": "Perplexity · via PPC Land",
-      "date": "2026-11-28T21:10:45.000Z"
-    },
-    {
-      "id": 27,
-      "title": "Embo says it raised $110M to put robot brains through imaginary boot camp",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE50aExpbGZHMF85ek04UlZUTE5vdDJ6bkZCMHRVbTE1YTdXMnZiUWZaRE1hMXMwdFhmalVfcXBaWmJQTXYy?oc=5",
-      "source": "a16z · via Digg",
-      "date": "2026-11-28T06:27:32.000Z"
-    },
-    {
-      "id": 28,
-      "title": "[AINews] Inside the exploding Coding Data Market",
-      "url": "https://latent.space/p/ainews-inside-the-exploding-coding-data-market/",
-      "source": "Latent Space",
-      "date": "2026-11-28T03:45:59.000Z"
     }
   ],
   "stats": {
-    "posts": 158,
-    "sourcesOk": 61,
-    "sourcesFailed": 2
+    "posts": 220,
+    "sourcesOk": 63,
+    "sourcesFailed": 0
   },
   "generator": "headlines"
 }

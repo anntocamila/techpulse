@@ -1,9 +1,9 @@
 {
-  "id": "2026-12-03-09",
-  "generatedAt": "2026-12-03T09:39:38.031Z",
-  "periodStart": "2026-12-01T09:39:38.031Z",
-  "periodEnd": "2026-12-03T09:39:38.031Z",
-  "title": "Titulares del 3 de diciembre",
+  "id": "2026-12-04-10",
+  "generatedAt": "2026-12-04T10:03:36.458Z",
+  "periodStart": "2026-12-02T10:03:36.458Z",
+  "periodEnd": "2026-12-04T10:03:36.458Z",
+  "title": "Titulares del 4 de diciembre",
   "subtitle": "220 titulares de las últimas 48 horas, agrupados por categoría y sin resumen editorial.",
   "sections": [
     {
@@ -13,39 +13,39 @@
       "summary": "Titulares recientes de ia. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
       "items": [
         {
-          "text": "Amazon-FMR/Ergo",
+          "text": "Qwen/Qwen4-35B-A3B",
           "sources": [
             1
           ]
         },
         {
-          "text": "Tech companies issue urgent call for advanced security over AI threat",
+          "text": "President Trump's Investment Team Buys 2 Ultra-Popular Artificial Intelligence (AI) Stocks",
           "sources": [
-            12
+            2
           ]
         },
         {
-          "text": "Language Models Under False Lean 4 Reports: Initial Decisions and Final Proofs",
+          "text": "Knowledge compression and reuse in AI and human contributions to mathematics",
+          "sources": [
+            19
+          ]
+        },
+        {
+          "text": "Lead into Gold: The Surprising Effect of Symbolically Generated Deduction Data on LLMs",
           "sources": [
             20
           ]
         },
         {
-          "text": "Dissociating word retrieval from semantic control in lesioned language models",
-          "sources": [
-            21
-          ]
-        },
-        {
-          "text": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+          "text": "Silicon Valley, is this your king?",
           "sources": [
             33
           ]
         },
         {
-          "text": "How renewables can work together for cheaper power",
+          "text": "Rethinking governance for AI at scale",
           "sources": [
-            34
+            35
           ]
         }
       ]
@@ -57,37 +57,37 @@
       "summary": "Titulares recientes de labs ia. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
       "items": [
         {
-          "text": "Mistral Adds AI Watermarks and a Public File Checker",
+          "text": "Anthropic’s AI bug tests uncover previously undisclosed flaws in macOS, Linux and Rust",
           "sources": [
-            5
+            7
           ]
         },
         {
-          "text": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
+          "text": "Microsoft now sells Copilot on its own, no 365 subscription needed",
           "sources": [
-            10
+            11
           ]
         },
         {
-          "text": "Amazon, Apple, OpenAI, Anthropic and other top AI, tech companies urge moving to stronger encryption",
+          "text": "Ottawa has promised one AI company up to 2.5 times the budget of its long-running AI strategy",
           "sources": [
-            13
+            16
           ]
         },
         {
-          "text": "Microsoft introduces standalone Copilot subscription",
+          "text": "Perplexity says it blocked an AI hacker—and found the attacker’s exposed server",
           "sources": [
-            14
+            24
           ]
         },
         {
-          "text": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+          "text": "New Mexico sues Musk and xAI over Grok child abuse images",
           "sources": [
-            19
+            26
           ]
         },
         {
-          "text": "Carney’s $1.6B Cohere deal sparks Liberal insider controversy",
+          "text": "AWS Trainium4 delivers the full value of 4-bit AI, with almost nothing wasted",
           "sources": [
             30
           ]
@@ -101,27 +101,39 @@
       "summary": "Titulares recientes de startups. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
       "items": [
         {
-          "text": "Blueprint for growth: A CFO’s lessons on scaling",
+          "text": "A former textile factory in Lithuania aims to become Europe&#8217;s largest tech campus",
           "sources": [
-            3
+            8
           ]
         },
         {
-          "text": "CLIPZO",
+          "text": "Can the market sustain the neolabs? Benevolent Capital’s Chris Corbishley on Europe’s billion-dollar AI seed rounds",
+          "sources": [
+            9
+          ]
+        },
+        {
+          "text": "Peso, fintech boliviana, levanta US$3M con Tether",
+          "sources": [
+            10
+          ]
+        },
+        {
+          "text": "Doodle 1.0 for Windows",
           "sources": [
             15
           ]
         },
         {
-          "text": "Tiger Global in talks to back India&#8217;s BharatPe at a steep valuation cut",
+          "text": "a16z: Why Medical Robots Might Be a Better Business Than Humanoid Robots?",
           "sources": [
-            22
+            17
           ]
         },
         {
-          "text": "Pure Raises $12.5M Series A Led by a16z",
+          "text": "T. Rowe Price raises $880M for late-stage startups",
           "sources": [
-            26
+            27
           ]
         }
       ]
@@ -133,39 +145,39 @@
       "summary": "Titulares recientes de negocios. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
       "items": [
         {
-          "text": "La Universidad Nacional de Vietnam en Hanói lanza una startup de inteligencia artificial basada en un modelo de incubación tecnológica.",
+          "text": "Warren Buffett ha muerto dejando una fortuna y una tarjeta dorada insólita que lo unía a Bill Gates: la que te permite comer gratis en un McDonald’s",
           "sources": [
-            2
+            3
           ]
         },
         {
-          "text": "Borja de Nicolás, Movistar: \"Vamos a empezar a pasar de 1 a 2 Gbps a nuestros clientes\"",
+          "text": "Neocloud stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
           "sources": [
-            6
+            4
           ]
         },
         {
-          "text": "Salesforce stock sinks 10% on weak earnings and revenue forecast",
+          "text": "Cómo afecta a tu vida la amenaza de la IA a la criptografía tal y como la conocemos",
           "sources": [
-            8
+            22
           ]
         },
         {
-          "text": "Estados Unidos y las grandes tecnológicas urgen a cambiar el encriptado de Internet por un avance de la IA que amenaza a la seguridad",
+          "text": "We tested 9 frontier AI models on real-world debugging: Gemini 4 Neon leads, Amazon Ergo undercuts Qwen by 6.5x, and every model missed the same trap",
           "sources": [
-            9
+            23
           ]
         },
         {
-          "text": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+          "text": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
           "sources": [
             28
           ]
         },
         {
-          "text": "NSA cites AI discoveries in encryption warning — and a cryptographer says the threat may not require quantum computers",
+          "text": "Mysterious statements from the internet security community show the race to rethink cryptography needs to accelerate",
           "sources": [
-            29
+            34
           ]
         }
       ]
@@ -177,9 +189,9 @@
       "summary": "Titulares recientes de eventos. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
       "items": [
         {
-          "text": "Fontel Mines Press Conference (12/2/26)",
+          "text": "AI Summit New York: Côte d'Azur AI - Invest in Côte d'Azur",
           "sources": [
-            31
+            12
           ]
         }
       ]
@@ -191,39 +203,39 @@
       "summary": "Titulares recientes de tech. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
       "items": [
         {
-          "text": "Anthropic details methods for using LLMs to identify logic bugs, saying agentic code reviews work best and LLMs can find bugs without human guidance or tools (Anthropic)",
+          "text": "HPE Hybrid Cloud biz burns through quarterly AI budget in a month",
           "sources": [
-            4
+            5
           ]
         },
         {
-          "text": "XNU Linux: macOS running under Arm64 Linux",
+          "text": "DoorDash confirms user data was lost in AI-enabled data breach",
           "sources": [
-            7
+            6
           ]
         },
         {
-          "text": "Tech giants advise shift to new encryption methods over impending AI threat",
+          "text": "Filing: Elon Musk was the 2026 midterms' top donor at $486M, up from his 2024 total of $288M+, after giving another $41M in the final days before the election (Bloomberg)",
           "sources": [
-            11
+            14
           ]
         },
         {
-          "text": "Bose Promo Code: 40% Off for December 2026",
+          "text": "Disney Plus Discount Codes: 52% Off December 2026",
           "sources": [
-            17
+            18
           ]
         },
         {
-          "text": "Joint statement on transition to post-quantum cryptography",
+          "text": "I quit big tech to build with AI",
           "sources": [
-            24
+            25
           ]
         },
         {
-          "text": "Nvidia’s head lawyer just made Jensen Huang look even worse",
+          "text": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
           "sources": [
-            27
+            31
           ]
         }
       ]
@@ -235,31 +247,25 @@
       "summary": "Titulares recientes de comunidad. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
       "items": [
         {
-          "text": "[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
+          "text": "Make Claude Code Lean: Spend Less, Move Faster, Get More Done",
           "sources": [
-            16
+            13
           ]
         },
         {
-          "text": "Quoting Matthew Prince",
+          "text": "[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!",
           "sources": [
-            18
+            21
           ]
         },
         {
-          "text": "Blunt Instrument, On Purpose: CodeNewbie's Podcast Has Me Thinking!",
+          "text": "“After a while, I began to wonder if Huang had prepared for this testimony at all. Nearly everything he said seemed to give lawmakers amm…",
           "sources": [
-            23
+            29
           ]
         },
         {
-          "text": "Lawmakers described Tim Teter as “forthright” but said his testimony contradicted Huang’s. www.theverge.com/policy/10492...",
-          "sources": [
-            25
-          ]
-        },
-        {
-          "text": "Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions",
+          "text": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
           "sources": [
             32
           ]
@@ -270,241 +276,248 @@
   "sources": [
     {
       "id": 1,
-      "title": "Amazon-FMR/Ergo",
-      "url": "https://huggingface.co/Amazon-FMR/Ergo",
+      "title": "Qwen/Qwen4-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "source": "Hugging Face · Modelos",
-      "date": "2026-12-03T09:39:38.854Z"
+      "date": "2026-12-04T10:03:37.370Z"
     },
     {
       "id": 2,
-      "title": "La Universidad Nacional de Vietnam en Hanói lanza una startup de inteligencia artificial basada en un modelo de incubación tecnológica.",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMkpzelJHVmNBUUtxU3ZYUC1uNzNxWDB2YTdPUUFHNERtQUROb2NFYnMzUWRQYWg4S1lQcjFxczNGbllZV3hCRzJ1Z1B5U1hOcUVQcW41eW5NbEJPOUtZSV96UUo0aFQzbFNNejB4aEVRMldrNXdWYlJoUVo1d3l6NTdkZEwycVFtZGlTdkhjcFl4U1dwdXY0U0NHS0I?oc=5",
-      "source": "Google News · Tecnología (ES) · via Vietnam.vn",
-      "date": "2026-12-03T09:36:36.000Z"
+      "title": "President Trump's Investment Team Buys 2 Ultra-Popular Artificial Intelligence (AI) Stocks",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQnZkQ2tGMG1QMFR5R1UwWXhsTnQ2NnpjbFhGYWhCcHAyN0dUWF9WVTJVTnlYeEVaWUtQbEU0RkpXbTA4RFJ5cFJ2SVFQUndWMVE5clB2NmNweUFMNHJoWTFLR3RUSW5na2x3U1BKSy01dnBNaGNjRzJSMm96ZEZCOTQ4Q1puNFhWTmdsWFQySloyZw?oc=5",
+      "source": "Google News · IA · via The Motley Fool",
+      "date": "2026-12-04T09:57:01.000Z"
     },
     {
       "id": 3,
-      "title": "Blueprint for growth: A CFO’s lessons on scaling",
-      "url": "https://sifted.eu/articles/blueprint-for-growth-a-cfos-lessons-on-scaling-brnd/",
-      "source": "Sifted",
-      "date": "2026-12-03T09:36:27.000Z"
+      "title": "Warren Buffett ha muerto dejando una fortuna y una tarjeta dorada insólita que lo unía a Bill Gates: la que te permite comer gratis en un McDonald’s",
+      "url": "https://www.xataka.com/magnet/warren-buffett-ha-muerto-dejando-fortuna-tarjeta-dorada-insolita-que-unia-a-bill-gates-que-te-permite-comer-gratis-mcdonald-s",
+      "source": "Xataka",
+      "date": "2026-12-04T09:41:00.000Z"
     },
     {
       "id": 4,
-      "title": "Anthropic details methods for using LLMs to identify logic bugs, saying agentic code reviews work best and LLMs can find bugs without human guidance or tools (Anthropic)",
-      "url": "https://www.techmeme.com/261203/p10#a261203p10",
-      "source": "Techmeme",
-      "date": "2026-12-03T09:35:58.000Z"
+      "title": "Neocloud stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
+      "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+      "source": "CNBC Tech",
+      "date": "2026-12-04T09:32:06.000Z"
     },
     {
       "id": 5,
-      "title": "Mistral Adds AI Watermarks and a Public File Checker",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNN1FUS2tQUWRraHIzb2R3eFkzbGE0VzBNS2d5WWNBeEwtUG8tT3h4d1NSY1FJV0s0b2c2d2dLX3NYYW1jcEVWaDB0T0dUVjg2QW14U1htSVh4OFhkZ3NzdmVlXzBwV0c3TUU4cWhsQWZwQ1lvZmM5UUdHeUtzTjY3UXNya3NoQmlZRHpsbDR1RQ?oc=5",
-      "source": "Mistral AI · via The Defiant",
-      "date": "2026-12-03T09:34:41.000Z"
+      "title": "HPE Hybrid Cloud biz burns through quarterly AI budget in a month",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/04/hpe-hybrid-cloud-biz-burns-through-quarterly-ai-budget-in-a-month/5314206",
+      "source": "The Register",
+      "date": "2026-12-04T09:30:00.000Z"
     },
     {
       "id": 6,
-      "title": "Borja de Nicolás, Movistar: \"Vamos a empezar a pasar de 1 a 2 Gbps a nuestros clientes\"",
-      "url": "https://www.xataka.com/entrevistas/borja-nicolas-movistar-vamos-a-empezar-a-pasar-1-a-2-gbps-a-nuestros-clientes",
-      "source": "Xataka",
-      "date": "2026-12-03T09:30:24.000Z"
+      "title": "DoorDash confirms user data was lost in AI-enabled data breach",
+      "url": "https://www.engadget.com/2335781/doordash-confirms-user-data-was-lost-in-ai-enabled-data-breach/",
+      "source": "Engadget",
+      "date": "2026-12-04T09:20:18.000Z"
     },
     {
       "id": 7,
-      "title": "XNU Linux: macOS running under Arm64 Linux",
-      "url": "https://www.theregister.com/applications/2026/12/03/xnu-linux-macos-running-under-arm64-linux/5313707",
-      "source": "The Register",
-      "date": "2026-12-03T09:29:00.000Z"
+      "title": "Anthropic’s AI bug tests uncover previously undisclosed flaws in macOS, Linux and Rust",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSlRfb2NmQVRfZVc2VEM5VGhoalBGd3ljaTdnVzBMb0pqY0JVdWhab01wV3VCbFUxa0xZUDl6RjctQmhENFZfWjU2eHJlcGlXak5kZUQ2TTFHUlF2T0UtUWZ2VU8zZXpWZ1lIZVZDSVBudjhkSkJpQzJwdnN6UkNYOHJfcTdDejNYSlE?oc=5",
+      "source": "Anthropic · via Help Net Security",
+      "date": "2026-12-04T09:17:04.000Z"
     },
     {
       "id": 8,
-      "title": "Salesforce stock sinks 10% on weak earnings and revenue forecast",
-      "url": "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html",
-      "source": "CNBC Tech",
-      "date": "2026-12-03T09:16:06.000Z"
+      "title": "A former textile factory in Lithuania aims to become Europe&#8217;s largest tech campus",
+      "url": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
+      "source": "TechCrunch Startups",
+      "date": "2026-12-04T08:50:43.000Z"
     },
     {
       "id": 9,
-      "title": "Estados Unidos y las grandes tecnológicas urgen a cambiar el encriptado de Internet por un avance de la IA que amenaza a la seguridad",
-      "url": "https://elpais.com/tecnologia/2026-12-03/la-nsa-y-ocho-grandes-companias-de-silicon-valley-urgen-pasar-a-la-criptografia-postcuantica-tras-avances-misteriosos-de-la-ia.html",
-      "source": "El País Tecnología",
-      "date": "2026-12-03T09:11:16.000Z"
+      "title": "Can the market sustain the neolabs? Benevolent Capital’s Chris Corbishley on Europe’s billion-dollar AI seed rounds",
+      "url": "https://sifted.eu/articles/ai-neolabs-benevolent-capital-podcast/",
+      "source": "Sifted",
+      "date": "2026-12-04T08:45:57.000Z"
     },
     {
       "id": 10,
-      "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0wSWVaREVvcHcwblp4VkE2YnZJbUU3MXNHTUxqTEJDN3Q2MHdTZEt2WlNiRzl4QjJsMVhLazhNNUR3ajF2eHBCY3RCOEhxTGhuS1JzeGdzOGdDNl9NcjVxRzhGTmhzb3RZQU9IY2ZBTnpzUERXT0ZKcjUzMGk?oc=5",
-      "source": "Perplexity · via The Hacker News",
-      "date": "2026-12-03T08:56:00.000Z"
+      "title": "Peso, fintech boliviana, levanta US$3M con Tether",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdDlieXN4aTR5aFVuTXRUNlVEa2pDTWFOQTI3cHFfYnVULU5mMFV4Y19oSVhfZVJjRzZ0bnliVDhjbkE5SmUxQTFsdWY1aHF1cF84akM1LTF3amVRYmVsRjVmVTlnbWVMQVlJcHhJb1BMYTd1WGVzY09QdDF6cnR4TnRNbw?oc=5",
+      "source": "Startups LatAm · via El Ecosistema Startup",
+      "date": "2026-12-04T08:36:29.000Z"
     },
     {
       "id": 11,
-      "title": "Tech giants advise shift to new encryption methods over impending AI threat",
-      "url": "https://www.engadget.com/2334508/tech-giants-advise-shift-to-new-encryption-methods-over-impending-ai-threat/",
-      "source": "Engadget",
-      "date": "2026-12-03T08:32:47.000Z"
+      "title": "Microsoft now sells Copilot on its own, no 365 subscription needed",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNODBQVklkelRjeGV4MXVMcWlmU1JMaWdNQ3ZnLTBES1BIM0p4R1BUc2FSdGdCV0NZNWFGS1Z4d3RLYVdveXBlcWtkenMxZFgxNVNkeDNPX0x2LWVFX05uRE1DTXIzdEN6NTNzS0xqcEZZamlHeXNrOC1lRE9QOGVHWG0wb2dSTF9McWc?oc=5",
+      "source": "Microsoft AI · via Korben",
+      "date": "2026-12-04T08:29:00.000Z"
     },
     {
       "id": 12,
-      "title": "Tech companies issue urgent call for advanced security over AI threat",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE14LURyVGRyUHdHNlEtM3BzNlVCVjFLMDd2YWN0emxVcUFGSy00Skp3b2FqcFh1Y3N4c2EwYlpod1dfZFdPaGpPODZOTGVuVG9WQ3EtUHJIZmNTcDA?oc=5",
-      "source": "Google News · IA · via BBC",
-      "date": "2026-12-03T08:15:21.000Z"
+      "title": "AI Summit New York: Côte d'Azur AI - Invest in Côte d'Azur",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRG1id3JkdEV4Z29tQkJRNFNJc1Y2VkRfSjROTGNOYUdsaFphaW03cGtPbVRtLXpHRWFPcXdmNFlTZV94cUlVcUdMdFRfZlAxRnJ3c3ZJTHhPLXlJUnBUSnA4TFNnc1E5QXBiNGdib0FNOXBxemxhSkw5a3dnREZpTHVndzNWUW5MRmptT0QtSUJHbWZG?oc=5",
+      "source": "Google News · Eventos tech · via Team Nice Côte d'Azur",
+      "date": "2026-12-04T08:26:15.000Z"
     },
     {
       "id": 13,
-      "title": "Amazon, Apple, OpenAI, Anthropic and other top AI, tech companies urge moving to stronger encryption",
-      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOejlJVmYtSVcycm5yNWt4QjRaNTJ5UWdBTWZZd2hsY3ZtWVc0d1JwZk1TQWFYR3Jzd3VBMFRVaWxCOTROVks1UkJpR3FLdTJYdGw3bXNWRFpXZnJRTW5GbVJpaXNHRlpySWwwcFZIM2I4ZmVwRkNEYXBFaGNLRmZrdGJqc2NDbjFMOGFEaHZ4c2NiTXBEUlR3aUg2cWdZQm9fNHNiRENTaGpUZ2dTbjZYS2gxbktSZnpIcW1wVklkOGhyUFFZb2xIWl94MDJTb005TWZaay1mMUVVNGgxelJhRWdpQTRmN0xkdHZJX1dDYkU3SV9WUGh5cnp1RzVtS3hyYWRpVjhQZw?oc=5",
-      "source": "Anthropic · via Fortune",
-      "date": "2026-12-03T07:48:00.000Z"
+      "title": "Make Claude Code Lean: Spend Less, Move Faster, Get More Done",
+      "url": "https://dev.to/necoz/make-claude-code-lean-spend-less-move-faster-get-more-done-e1h",
+      "source": "dev.to · IA · via Manly Beach Labs",
+      "date": "2026-12-04T07:35:33.000Z"
     },
     {
       "id": 14,
-      "title": "Microsoft introduces standalone Copilot subscription",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMVR0dmU5U1BNdE5TLUdIdWdKdVZGaUdmWnpJUkkzMjlycGNPQTdoUEdfNEE0Ull4R3BzNXFlMVZINkk5U2NWX0x2ZHozZFhyYU12R2N1U1RHU3B5cUp0VGMtS2Y4d2Q1Z1ZLdmxqTE42S3RPcnduMnpsdUJnb2ltaGdlMENJWWlsTWNQWlB5U0ZoTC1uYVFQT1RzUQ?oc=5",
-      "source": "Microsoft AI · via Telecompaper",
-      "date": "2026-12-03T07:41:06.000Z"
+      "title": "Filing: Elon Musk was the 2026 midterms' top donor at $486M, up from his 2024 total of $288M+, after giving another $41M in the final days before the election (Bloomberg)",
+      "url": "https://www.techmeme.com/261204/p5#a261204p5",
+      "source": "Techmeme",
+      "date": "2026-12-04T07:30:01.000Z"
     },
     {
       "id": 15,
-      "title": "CLIPZO",
-      "url": "https://www.producthunt.com/products/clipzo",
+      "title": "Doodle 1.0 for Windows",
+      "url": "https://www.producthunt.com/products/doodle-5",
       "source": "Product Hunt",
-      "date": "2026-12-03T06:56:55.000Z"
+      "date": "2026-12-04T06:58:20.000Z"
     },
     {
       "id": 16,
-      "title": "[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
-      "url": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
-      "source": "Latent Space",
-      "date": "2026-12-03T06:03:43.000Z"
+      "title": "Ottawa has promised one AI company up to 2.5 times the budget of its long-running AI strategy",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYnJZbkROQ2diNjJDcGdjUG1FOUpJTXppY1hnSklRSWt6cUczd2xsSVVnR0x1LXdaVTRfMExWYWxsOHcyZnItQXVrZi1wa3JZVENPWE1HR3hZUFlVMWh4RG8wNk5ObG9MTGhha0lSaUpaaUEyb3FFNzRvMnU0SS1FaGs5MWUzSDZWVVE?oc=5",
+      "source": "Cohere · via opendatacanada.ca",
+      "date": "2026-12-04T06:26:24.000Z"
     },
     {
       "id": 17,
-      "title": "Bose Promo Code: 40% Off for December 2026",
-      "url": "https://www.wired.com/story/bose-coupon-code/",
-      "source": "Wired",
-      "date": "2026-12-03T06:00:00.000Z"
+      "title": "a16z: Why Medical Robots Might Be a Better Business Than Humanoid Robots?",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUnJqdi1xVUtIRnpPNXRYcUplM2RSckpEeXNRUlpkRHVpbUNtdTNPWmI3NnI4bFV1TVpqaUF6eGxIQVRxb2tJczZRTW9GZi1iaVZtbGR2bjI0T055bm9WZUpVOEJYY3MyZUphWUFqa1h3TkdnT1pjdzNmWDY3WXNoU0JZR2piSFE2ZW4xVEExQWhCZk43WGh5MndfUjk5X0JteU5NS195TnJsNDVPY0kxWjJXeW0tMzJYc2FLbA?oc=5",
+      "source": "a16z · via 深潮TechFlow",
+      "date": "2026-12-04T06:16:39.000Z"
     },
     {
       "id": 18,
-      "title": "Quoting Matthew Prince",
-      "url": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
-      "source": "Simon Willison",
-      "date": "2026-12-03T05:06:41.000Z"
+      "title": "Disney Plus Discount Codes: 52% Off December 2026",
+      "url": "https://www.wired.com/story/disney-plus-discounts/",
+      "source": "Wired",
+      "date": "2026-12-04T06:00:00.000Z"
     },
     {
       "id": 19,
-      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-      "source": "Hugging Face Blog",
-      "date": "2026-12-03T05:01:31.000Z"
+      "title": "Knowledge compression and reuse in AI and human contributions to mathematics",
+      "url": "https://arxiv.org/abs/2612.04372",
+      "source": "arXiv cs.AI",
+      "date": "2026-12-04T05:00:00.000Z"
     },
     {
       "id": 20,
-      "title": "Language Models Under False Lean 4 Reports: Initial Decisions and Final Proofs",
-      "url": "https://arxiv.org/abs/2612.02471",
-      "source": "arXiv cs.AI",
-      "date": "2026-12-03T05:00:00.000Z"
+      "title": "Lead into Gold: The Surprising Effect of Symbolically Generated Deduction Data on LLMs",
+      "url": "https://arxiv.org/abs/2612.04365",
+      "source": "arXiv cs.CL",
+      "date": "2026-12-04T05:00:00.000Z"
     },
     {
       "id": 21,
-      "title": "Dissociating word retrieval from semantic control in lesioned language models",
-      "url": "https://arxiv.org/abs/2612.02466",
-      "source": "arXiv cs.CL",
-      "date": "2026-12-03T05:00:00.000Z"
+      "title": "[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!",
+      "url": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/",
+      "source": "Latent Space",
+      "date": "2026-12-04T04:47:10.000Z"
     },
     {
       "id": 22,
-      "title": "Tiger Global in talks to back India&#8217;s BharatPe at a steep valuation cut",
-      "url": "https://techcrunch.com/2026/12/02/tiger-global-in-talks-to-back-indias-bharatpe-at-a-steep-valuation-cut/",
-      "source": "TechCrunch Startups",
-      "date": "2026-12-03T05:00:00.000Z"
+      "title": "Cómo afecta a tu vida la amenaza de la IA a la criptografía tal y como la conocemos",
+      "url": "https://elpais.com/tecnologia/2026-12-04/como-afecta-a-tu-vida-la-amenaza-de-la-ia-a-la-criptografia-tal-y-como-la-conocemos.html",
+      "source": "El País Tecnología",
+      "date": "2026-12-04T04:30:01.000Z"
     },
     {
       "id": 23,
-      "title": "Blunt Instrument, On Purpose: CodeNewbie's Podcast Has Me Thinking!",
-      "url": "https://dev.to/earlgreyhot1701d/blunt-instrument-on-purpose-codenewbies-podcast-has-me-thinking-1p1d",
-      "source": "dev.to · IA · via Earl Grey",
-      "date": "2026-12-03T04:20:58.000Z"
+      "title": "We tested 9 frontier AI models on real-world debugging: Gemini 4 Neon leads, Amazon Ergo undercuts Qwen by 6.5x, and every model missed the same trap",
+      "url": "https://venturebeat.com/technology/we-tested-9-frontier-ai-models-on-real-world-debugging-gemini-4-neon-leads-amazon-ergo-undercuts-qwen-by-6-5x-and-every-model-missed-the-same-trap",
+      "source": "VentureBeat",
+      "date": "2026-12-04T01:51:30.000Z"
     },
     {
       "id": 24,
-      "title": "Joint statement on transition to post-quantum cryptography",
-      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
-      "source": "Hacker News",
-      "date": "2026-12-03T03:58:00.000Z"
+      "title": "Perplexity says it blocked an AI hacker—and found the attacker’s exposed server",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE4xbTNIdzh2ZFBLZXF1aTE2WTdLU2N4LVRTdWEzNG00RHFlYkE3alZILTdTWHExQzEwa3I0ODFLTEg5Zl9j?oc=5",
+      "source": "Perplexity · via Digg",
+      "date": "2026-12-04T01:30:25.000Z"
     },
     {
       "id": 25,
-      "title": "Lawmakers described Tim Teter as “forthright” but said his testimony contradicted Huang’s. www.theverge.com/policy/10492...",
-      "url": "https://bsky.app/profile/theverge.com/post/3n3qae45b2g25",
-      "source": "The Verge en Bluesky · via The Verge",
-      "date": "2026-12-03T02:33:00.935Z"
+      "title": "I quit big tech to build with AI",
+      "url": "https://drawsolve.com/blog/building-with-ai",
+      "source": "Hacker News",
+      "date": "2026-12-04T00:55:48.000Z"
     },
     {
       "id": 26,
-      "title": "Pure Raises $12.5M Series A Led by a16z",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRjkxYVNHYXZUMldWdVNwTXZjbEdEV2pUalpxRWMzWnR6OVdLQnNRWG5sdGlNYWQ3OUZFMVdlQ0t6LXNhNWlvT2haYWsyWGdnMFFrbjFXNk43ZjRFSUFaSTU2ZGZ6cVZZa09EcDVKMnJKNHZmaktLeEV0cXRIV0t2cTVDZWVQOWJBekNCUg?oc=5",
-      "source": "a16z · via Wisevoter",
-      "date": "2026-12-03T02:29:13.000Z"
+      "title": "New Mexico sues Musk and xAI over Grok child abuse images",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9XS0xwbTFRbE9JUXBSRkV4WWM0Q2NLcGVvTlJNRHNBVnZ5N2pjV0FxVEI1YWJiSE8zS3EwTXZkLWtzc0RCbXVieUVwZVpBT0RrT3BldWRPUVZJVC1ZTjg1Tk96QWpSLXJ4WUlNclNMUWNNWXc2VDFpU3hESVk?oc=5",
+      "source": "xAI · via Digital Watch Observatory",
+      "date": "2026-12-04T00:44:32.000Z"
     },
     {
       "id": 27,
-      "title": "Nvidia’s head lawyer just made Jensen Huang look even worse",
-      "url": "https://www.theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview",
-      "source": "The Verge",
-      "date": "2026-12-03T02:27:25.000Z"
+      "title": "T. Rowe Price raises $880M for late-stage startups",
+      "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
+      "source": "TechCrunch Venture",
+      "date": "2026-12-04T00:38:56.000Z"
     },
     {
       "id": 28,
-      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-      "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
       "source": "TechCrunch",
-      "date": "2026-12-03T02:10:36.000Z"
+      "date": "2026-12-04T00:35:52.000Z"
     },
     {
       "id": 29,
-      "title": "NSA cites AI discoveries in encryption warning — and a cryptographer says the threat may not require quantum computers",
-      "url": "https://venturebeat.com/security/nsa-cites-ai-discoveries-in-encryption-warning-as-a-cryptographer-says-the-threat-may-not-require-quantum-computers",
-      "source": "VentureBeat",
-      "date": "2026-12-03T00:25:23.000Z"
+      "title": "“After a while, I began to wonder if Huang had prepared for this testimony at all. Nearly everything he said seemed to give lawmakers amm…",
+      "url": "https://bsky.app/profile/mims.bsky.social/post/3n3sjv3japs2p",
+      "source": "The Verge en Bluesky · via Christopher Mims",
+      "date": "2026-12-04T00:28:55.522Z"
     },
     {
       "id": 30,
-      "title": "Carney’s $1.6B Cohere deal sparks Liberal insider controversy",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYzdxYkcxTXNXYjc1clI0V0Zua1JZNHVkeGpGVXU2Zk44SE12bzEzbGpzNTlyUFdFOVY0aG95bTRmVWhVLUZmX0s2MWtzbWdYREJkODJ1RElTTjVkVHlQTTgzTW5GNFdweUtZMHpkMUdKbUdVby1wOHJ2RkxDYnVMcXg3c0lfOTNsTTd1Vk5n?oc=5",
-      "source": "Cohere · via Juno News",
-      "date": "2026-12-02T22:54:44.000Z"
+      "title": "AWS Trainium4 delivers the full value of 4-bit AI, with almost nothing wasted",
+      "url": "https://www.amazon.science/blog/aws-trainium4-delivers-the-full-value-of-4-bit-ai-with-almost-nothing-wasted",
+      "source": "Amazon Science",
+      "date": "2026-12-04T00:13:54.000Z"
     },
     {
       "id": 31,
-      "title": "Fontel Mines Press Conference (12/2/26)",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZW1zREVmYXU5ZlNqZERTaXgwa241cG5XX2VFSW05bFRlUFpyTUU0XzBfdjNJcWRoYVhjUC1qaHVBVG9odnBDckJJajJjcW1lS0NOVE9SMUI5UjlKS1NnR0lDNjNNdWR3VWgwYUtZODJsUmV2S2hBdGJtQzNleTBmUQ?oc=5",
-      "source": "Google News · Eventos tech · via Virginia Tech Athletics",
-      "date": "2026-12-02T21:49:11.000Z"
+      "title": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
+      "url": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence",
+      "source": "The Verge",
+      "date": "2026-12-04T00:06:25.000Z"
     },
     {
       "id": 32,
-      "title": "Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions",
-      "url": "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model",
-      "source": "Interconnects",
-      "date": "2026-12-02T19:56:47.000Z"
+      "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
+      "url": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
+      "source": "Simon Willison",
+      "date": "2026-12-03T23:59:21.000Z"
     },
     {
       "id": 33,
-      "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
-      "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+      "title": "Silicon Valley, is this your king?",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
       "source": "The Verge AI",
-      "date": "2026-12-02T19:01:43.000Z"
+      "date": "2026-12-03T23:15:00.000Z"
     },
     {
       "id": 34,
-      "title": "How renewables can work together for cheaper power",
-      "url": "https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/",
+      "title": "Mysterious statements from the internet security community show the race to rethink cryptography needs to accelerate",
+      "url": "https://www.fastcompany.com/91651898/mysterious-statements-from-the-internet-security-community-show-the-race-to-re-think-cryptography-needs-to-accelerate?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
+      "source": "Fast Company Tech",
+      "date": "2026-12-03T22:00:00.000Z"
+    },
+    {
+      "id": 35,
+      "title": "Rethinking governance for AI at scale",
+      "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
       "source": "MIT Technology Review",
-      "date": "2026-12-02T17:01:00.000Z"
+      "date": "2026-12-03T14:00:00.000Z"
     }
   ],
   "stats": {

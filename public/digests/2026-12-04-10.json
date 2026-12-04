@@ -1,0 +1,529 @@
+{
+  "id": "2026-12-04-10",
+  "generatedAt": "2026-12-04T10:03:36.458Z",
+  "periodStart": "2026-12-02T10:03:36.458Z",
+  "periodEnd": "2026-12-04T10:03:36.458Z",
+  "title": "Titulares del 4 de diciembre",
+  "subtitle": "220 titulares de las últimas 48 horas, agrupados por categoría y sin resumen editorial.",
+  "sections": [
+    {
+      "topic": "IA",
+      "emoji": "🤖",
+      "category": "ai",
+      "summary": "Titulares recientes de ia. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "Qwen/Qwen4-35B-A3B",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "text": "President Trump's Investment Team Buys 2 Ultra-Popular Artificial Intelligence (AI) Stocks",
+          "sources": [
+            2
+          ]
+        },
+        {
+          "text": "Knowledge compression and reuse in AI and human contributions to mathematics",
+          "sources": [
+            19
+          ]
+        },
+        {
+          "text": "Lead into Gold: The Surprising Effect of Symbolically Generated Deduction Data on LLMs",
+          "sources": [
+            20
+          ]
+        },
+        {
+          "text": "Silicon Valley, is this your king?",
+          "sources": [
+            33
+          ]
+        },
+        {
+          "text": "Rethinking governance for AI at scale",
+          "sources": [
+            35
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Labs IA",
+      "emoji": "🧪",
+      "category": "labs",
+      "summary": "Titulares recientes de labs ia. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "Anthropic’s AI bug tests uncover previously undisclosed flaws in macOS, Linux and Rust",
+          "sources": [
+            7
+          ]
+        },
+        {
+          "text": "Microsoft now sells Copilot on its own, no 365 subscription needed",
+          "sources": [
+            11
+          ]
+        },
+        {
+          "text": "Ottawa has promised one AI company up to 2.5 times the budget of its long-running AI strategy",
+          "sources": [
+            16
+          ]
+        },
+        {
+          "text": "Perplexity says it blocked an AI hacker—and found the attacker’s exposed server",
+          "sources": [
+            24
+          ]
+        },
+        {
+          "text": "New Mexico sues Musk and xAI over Grok child abuse images",
+          "sources": [
+            26
+          ]
+        },
+        {
+          "text": "AWS Trainium4 delivers the full value of 4-bit AI, with almost nothing wasted",
+          "sources": [
+            30
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Startups",
+      "emoji": "🚀",
+      "category": "startups",
+      "summary": "Titulares recientes de startups. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "A former textile factory in Lithuania aims to become Europe&#8217;s largest tech campus",
+          "sources": [
+            8
+          ]
+        },
+        {
+          "text": "Can the market sustain the neolabs? Benevolent Capital’s Chris Corbishley on Europe’s billion-dollar AI seed rounds",
+          "sources": [
+            9
+          ]
+        },
+        {
+          "text": "Peso, fintech boliviana, levanta US$3M con Tether",
+          "sources": [
+            10
+          ]
+        },
+        {
+          "text": "Doodle 1.0 for Windows",
+          "sources": [
+            15
+          ]
+        },
+        {
+          "text": "a16z: Why Medical Robots Might Be a Better Business Than Humanoid Robots?",
+          "sources": [
+            17
+          ]
+        },
+        {
+          "text": "T. Rowe Price raises $880M for late-stage startups",
+          "sources": [
+            27
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Negocios",
+      "emoji": "💼",
+      "category": "business",
+      "summary": "Titulares recientes de negocios. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "Warren Buffett ha muerto dejando una fortuna y una tarjeta dorada insólita que lo unía a Bill Gates: la que te permite comer gratis en un McDonald’s",
+          "sources": [
+            3
+          ]
+        },
+        {
+          "text": "Neocloud stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
+          "sources": [
+            4
+          ]
+        },
+        {
+          "text": "Cómo afecta a tu vida la amenaza de la IA a la criptografía tal y como la conocemos",
+          "sources": [
+            22
+          ]
+        },
+        {
+          "text": "We tested 9 frontier AI models on real-world debugging: Gemini 4 Neon leads, Amazon Ergo undercuts Qwen by 6.5x, and every model missed the same trap",
+          "sources": [
+            23
+          ]
+        },
+        {
+          "text": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+          "sources": [
+            28
+          ]
+        },
+        {
+          "text": "Mysterious statements from the internet security community show the race to rethink cryptography needs to accelerate",
+          "sources": [
+            34
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Eventos",
+      "emoji": "📅",
+      "category": "events",
+      "summary": "Titulares recientes de eventos. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "AI Summit New York: Côte d'Azur AI - Invest in Côte d'Azur",
+          "sources": [
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Tech",
+      "emoji": "💻",
+      "category": "tech",
+      "summary": "Titulares recientes de tech. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "HPE Hybrid Cloud biz burns through quarterly AI budget in a month",
+          "sources": [
+            5
+          ]
+        },
+        {
+          "text": "DoorDash confirms user data was lost in AI-enabled data breach",
+          "sources": [
+            6
+          ]
+        },
+        {
+          "text": "Filing: Elon Musk was the 2026 midterms' top donor at $486M, up from his 2024 total of $288M+, after giving another $41M in the final days before the election (Bloomberg)",
+          "sources": [
+            14
+          ]
+        },
+        {
+          "text": "Disney Plus Discount Codes: 52% Off December 2026",
+          "sources": [
+            18
+          ]
+        },
+        {
+          "text": "I quit big tech to build with AI",
+          "sources": [
+            25
+          ]
+        },
+        {
+          "text": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
+          "sources": [
+            31
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Comunidad",
+      "emoji": "💬",
+      "category": "community",
+      "summary": "Titulares recientes de comunidad. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "Make Claude Code Lean: Spend Less, Move Faster, Get More Done",
+          "sources": [
+            13
+          ]
+        },
+        {
+          "text": "[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!",
+          "sources": [
+            21
+          ]
+        },
+        {
+          "text": "“After a while, I began to wonder if Huang had prepared for this testimony at all. Nearly everything he said seemed to give lawmakers amm…",
+          "sources": [
+            29
+          ]
+        },
+        {
+          "text": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
+          "sources": [
+            32
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Qwen/Qwen4-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "source": "Hugging Face · Modelos",
+      "date": "2026-12-04T10:03:37.370Z"
+    },
+    {
+      "id": 2,
+      "title": "President Trump's Investment Team Buys 2 Ultra-Popular Artificial Intelligence (AI) Stocks",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQnZkQ2tGMG1QMFR5R1UwWXhsTnQ2NnpjbFhGYWhCcHAyN0dUWF9WVTJVTnlYeEVaWUtQbEU0RkpXbTA4RFJ5cFJ2SVFQUndWMVE5clB2NmNweUFMNHJoWTFLR3RUSW5na2x3U1BKSy01dnBNaGNjRzJSMm96ZEZCOTQ4Q1puNFhWTmdsWFQySloyZw?oc=5",
+      "source": "Google News · IA · via The Motley Fool",
+      "date": "2026-12-04T09:57:01.000Z"
+    },
+    {
+      "id": 3,
+      "title": "Warren Buffett ha muerto dejando una fortuna y una tarjeta dorada insólita que lo unía a Bill Gates: la que te permite comer gratis en un McDonald’s",
+      "url": "https://www.xataka.com/magnet/warren-buffett-ha-muerto-dejando-fortuna-tarjeta-dorada-insolita-que-unia-a-bill-gates-que-te-permite-comer-gratis-mcdonald-s",
+      "source": "Xataka",
+      "date": "2026-12-04T09:41:00.000Z"
+    },
+    {
+      "id": 4,
+      "title": "Neocloud stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
+      "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+      "source": "CNBC Tech",
+      "date": "2026-12-04T09:32:06.000Z"
+    },
+    {
+      "id": 5,
+      "title": "HPE Hybrid Cloud biz burns through quarterly AI budget in a month",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/04/hpe-hybrid-cloud-biz-burns-through-quarterly-ai-budget-in-a-month/5314206",
+      "source": "The Register",
+      "date": "2026-12-04T09:30:00.000Z"
+    },
+    {
+      "id": 6,
+      "title": "DoorDash confirms user data was lost in AI-enabled data breach",
+      "url": "https://www.engadget.com/2335781/doordash-confirms-user-data-was-lost-in-ai-enabled-data-breach/",
+      "source": "Engadget",
+      "date": "2026-12-04T09:20:18.000Z"
+    },
+    {
+      "id": 7,
+      "title": "Anthropic’s AI bug tests uncover previously undisclosed flaws in macOS, Linux and Rust",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSlRfb2NmQVRfZVc2VEM5VGhoalBGd3ljaTdnVzBMb0pqY0JVdWhab01wV3VCbFUxa0xZUDl6RjctQmhENFZfWjU2eHJlcGlXak5kZUQ2TTFHUlF2T0UtUWZ2VU8zZXpWZ1lIZVZDSVBudjhkSkJpQzJwdnN6UkNYOHJfcTdDejNYSlE?oc=5",
+      "source": "Anthropic · via Help Net Security",
+      "date": "2026-12-04T09:17:04.000Z"
+    },
+    {
+      "id": 8,
+      "title": "A former textile factory in Lithuania aims to become Europe&#8217;s largest tech campus",
+      "url": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
+      "source": "TechCrunch Startups",
+      "date": "2026-12-04T08:50:43.000Z"
+    },
+    {
+      "id": 9,
+      "title": "Can the market sustain the neolabs? Benevolent Capital’s Chris Corbishley on Europe’s billion-dollar AI seed rounds",
+      "url": "https://sifted.eu/articles/ai-neolabs-benevolent-capital-podcast/",
+      "source": "Sifted",
+      "date": "2026-12-04T08:45:57.000Z"
+    },
+    {
+      "id": 10,
+      "title": "Peso, fintech boliviana, levanta US$3M con Tether",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdDlieXN4aTR5aFVuTXRUNlVEa2pDTWFOQTI3cHFfYnVULU5mMFV4Y19oSVhfZVJjRzZ0bnliVDhjbkE5SmUxQTFsdWY1aHF1cF84akM1LTF3amVRYmVsRjVmVTlnbWVMQVlJcHhJb1BMYTd1WGVzY09QdDF6cnR4TnRNbw?oc=5",
+      "source": "Startups LatAm · via El Ecosistema Startup",
+      "date": "2026-12-04T08:36:29.000Z"
+    },
+    {
+      "id": 11,
+      "title": "Microsoft now sells Copilot on its own, no 365 subscription needed",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNODBQVklkelRjeGV4MXVMcWlmU1JMaWdNQ3ZnLTBES1BIM0p4R1BUc2FSdGdCV0NZNWFGS1Z4d3RLYVdveXBlcWtkenMxZFgxNVNkeDNPX0x2LWVFX05uRE1DTXIzdEN6NTNzS0xqcEZZamlHeXNrOC1lRE9QOGVHWG0wb2dSTF9McWc?oc=5",
+      "source": "Microsoft AI · via Korben",
+      "date": "2026-12-04T08:29:00.000Z"
+    },
+    {
+      "id": 12,
+      "title": "AI Summit New York: Côte d'Azur AI - Invest in Côte d'Azur",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRG1id3JkdEV4Z29tQkJRNFNJc1Y2VkRfSjROTGNOYUdsaFphaW03cGtPbVRtLXpHRWFPcXdmNFlTZV94cUlVcUdMdFRfZlAxRnJ3c3ZJTHhPLXlJUnBUSnA4TFNnc1E5QXBiNGdib0FNOXBxemxhSkw5a3dnREZpTHVndzNWUW5MRmptT0QtSUJHbWZG?oc=5",
+      "source": "Google News · Eventos tech · via Team Nice Côte d'Azur",
+      "date": "2026-12-04T08:26:15.000Z"
+    },
+    {
+      "id": 13,
+      "title": "Make Claude Code Lean: Spend Less, Move Faster, Get More Done",
+      "url": "https://dev.to/necoz/make-claude-code-lean-spend-less-move-faster-get-more-done-e1h",
+      "source": "dev.to · IA · via Manly Beach Labs",
+      "date": "2026-12-04T07:35:33.000Z"
+    },
+    {
+      "id": 14,
+      "title": "Filing: Elon Musk was the 2026 midterms' top donor at $486M, up from his 2024 total of $288M+, after giving another $41M in the final days before the election (Bloomberg)",
+      "url": "https://www.techmeme.com/261204/p5#a261204p5",
+      "source": "Techmeme",
+      "date": "2026-12-04T07:30:01.000Z"
+    },
+    {
+      "id": 15,
+      "title": "Doodle 1.0 for Windows",
+      "url": "https://www.producthunt.com/products/doodle-5",
+      "source": "Product Hunt",
+      "date": "2026-12-04T06:58:20.000Z"
+    },
+    {
+      "id": 16,
+      "title": "Ottawa has promised one AI company up to 2.5 times the budget of its long-running AI strategy",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYnJZbkROQ2diNjJDcGdjUG1FOUpJTXppY1hnSklRSWt6cUczd2xsSVVnR0x1LXdaVTRfMExWYWxsOHcyZnItQXVrZi1wa3JZVENPWE1HR3hZUFlVMWh4RG8wNk5ObG9MTGhha0lSaUpaaUEyb3FFNzRvMnU0SS1FaGs5MWUzSDZWVVE?oc=5",
+      "source": "Cohere · via opendatacanada.ca",
+      "date": "2026-12-04T06:26:24.000Z"
+    },
+    {
+      "id": 17,
+      "title": "a16z: Why Medical Robots Might Be a Better Business Than Humanoid Robots?",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUnJqdi1xVUtIRnpPNXRYcUplM2RSckpEeXNRUlpkRHVpbUNtdTNPWmI3NnI4bFV1TVpqaUF6eGxIQVRxb2tJczZRTW9GZi1iaVZtbGR2bjI0T055bm9WZUpVOEJYY3MyZUphWUFqa1h3TkdnT1pjdzNmWDY3WXNoU0JZR2piSFE2ZW4xVEExQWhCZk43WGh5MndfUjk5X0JteU5NS195TnJsNDVPY0kxWjJXeW0tMzJYc2FLbA?oc=5",
+      "source": "a16z · via 深潮TechFlow",
+      "date": "2026-12-04T06:16:39.000Z"
+    },
+    {
+      "id": 18,
+      "title": "Disney Plus Discount Codes: 52% Off December 2026",
+      "url": "https://www.wired.com/story/disney-plus-discounts/",
+      "source": "Wired",
+      "date": "2026-12-04T06:00:00.000Z"
+    },
+    {
+      "id": 19,
+      "title": "Knowledge compression and reuse in AI and human contributions to mathematics",
+      "url": "https://arxiv.org/abs/2612.04372",
+      "source": "arXiv cs.AI",
+      "date": "2026-12-04T05:00:00.000Z"
+    },
+    {
+      "id": 20,
+      "title": "Lead into Gold: The Surprising Effect of Symbolically Generated Deduction Data on LLMs",
+      "url": "https://arxiv.org/abs/2612.04365",
+      "source": "arXiv cs.CL",
+      "date": "2026-12-04T05:00:00.000Z"
+    },
+    {
+      "id": 21,
+      "title": "[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!",
+      "url": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/",
+      "source": "Latent Space",
+      "date": "2026-12-04T04:47:10.000Z"
+    },
+    {
+      "id": 22,
+      "title": "Cómo afecta a tu vida la amenaza de la IA a la criptografía tal y como la conocemos",
+      "url": "https://elpais.com/tecnologia/2026-12-04/como-afecta-a-tu-vida-la-amenaza-de-la-ia-a-la-criptografia-tal-y-como-la-conocemos.html",
+      "source": "El País Tecnología",
+      "date": "2026-12-04T04:30:01.000Z"
+    },
+    {
+      "id": 23,
+      "title": "We tested 9 frontier AI models on real-world debugging: Gemini 4 Neon leads, Amazon Ergo undercuts Qwen by 6.5x, and every model missed the same trap",
+      "url": "https://venturebeat.com/technology/we-tested-9-frontier-ai-models-on-real-world-debugging-gemini-4-neon-leads-amazon-ergo-undercuts-qwen-by-6-5x-and-every-model-missed-the-same-trap",
+      "source": "VentureBeat",
+      "date": "2026-12-04T01:51:30.000Z"
+    },
+    {
+      "id": 24,
+      "title": "Perplexity says it blocked an AI hacker—and found the attacker’s exposed server",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE4xbTNIdzh2ZFBLZXF1aTE2WTdLU2N4LVRTdWEzNG00RHFlYkE3alZILTdTWHExQzEwa3I0ODFLTEg5Zl9j?oc=5",
+      "source": "Perplexity · via Digg",
+      "date": "2026-12-04T01:30:25.000Z"
+    },
+    {
+      "id": 25,
+      "title": "I quit big tech to build with AI",
+      "url": "https://drawsolve.com/blog/building-with-ai",
+      "source": "Hacker News",
+      "date": "2026-12-04T00:55:48.000Z"
+    },
+    {
+      "id": 26,
+      "title": "New Mexico sues Musk and xAI over Grok child abuse images",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9XS0xwbTFRbE9JUXBSRkV4WWM0Q2NLcGVvTlJNRHNBVnZ5N2pjV0FxVEI1YWJiSE8zS3EwTXZkLWtzc0RCbXVieUVwZVpBT0RrT3BldWRPUVZJVC1ZTjg1Tk96QWpSLXJ4WUlNclNMUWNNWXc2VDFpU3hESVk?oc=5",
+      "source": "xAI · via Digital Watch Observatory",
+      "date": "2026-12-04T00:44:32.000Z"
+    },
+    {
+      "id": 27,
+      "title": "T. Rowe Price raises $880M for late-stage startups",
+      "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
+      "source": "TechCrunch Venture",
+      "date": "2026-12-04T00:38:56.000Z"
+    },
+    {
+      "id": 28,
+      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+      "source": "TechCrunch",
+      "date": "2026-12-04T00:35:52.000Z"
+    },
+    {
+      "id": 29,
+      "title": "“After a while, I began to wonder if Huang had prepared for this testimony at all. Nearly everything he said seemed to give lawmakers amm…",
+      "url": "https://bsky.app/profile/mims.bsky.social/post/3n3sjv3japs2p",
+      "source": "The Verge en Bluesky · via Christopher Mims",
+      "date": "2026-12-04T00:28:55.522Z"
+    },
+    {
+      "id": 30,
+      "title": "AWS Trainium4 delivers the full value of 4-bit AI, with almost nothing wasted",
+      "url": "https://www.amazon.science/blog/aws-trainium4-delivers-the-full-value-of-4-bit-ai-with-almost-nothing-wasted",
+      "source": "Amazon Science",
+      "date": "2026-12-04T00:13:54.000Z"
+    },
+    {
+      "id": 31,
+      "title": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
+      "url": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence",
+      "source": "The Verge",
+      "date": "2026-12-04T00:06:25.000Z"
+    },
+    {
+      "id": 32,
+      "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
+      "url": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
+      "source": "Simon Willison",
+      "date": "2026-12-03T23:59:21.000Z"
+    },
+    {
+      "id": 33,
+      "title": "Silicon Valley, is this your king?",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+      "source": "The Verge AI",
+      "date": "2026-12-03T23:15:00.000Z"
+    },
+    {
+      "id": 34,
+      "title": "Mysterious statements from the internet security community show the race to rethink cryptography needs to accelerate",
+      "url": "https://www.fastcompany.com/91651898/mysterious-statements-from-the-internet-security-community-show-the-race-to-re-think-cryptography-needs-to-accelerate?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
+      "source": "Fast Company Tech",
+      "date": "2026-12-03T22:00:00.000Z"
+    },
+    {
+      "id": 35,
+      "title": "Rethinking governance for AI at scale",
+      "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+      "source": "MIT Technology Review",
+      "date": "2026-12-03T14:00:00.000Z"
+    }
+  ],
+  "stats": {
+    "posts": 220,
+    "sourcesOk": 62,
+    "sourcesFailed": 1
+  },
+  "generator": "headlines"
+}

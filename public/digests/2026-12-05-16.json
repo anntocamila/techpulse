@@ -1,0 +1,503 @@
+{
+  "id": "2026-12-05-16",
+  "generatedAt": "2026-12-05T16:42:54.512Z",
+  "periodStart": "2026-12-03T16:42:54.512Z",
+  "periodEnd": "2026-12-05T16:42:54.512Z",
+  "title": "Titulares del 5 de diciembre",
+  "subtitle": "220 titulares de las últimas 48 horas, agrupados por categoría y sin resumen editorial.",
+  "sections": [
+    {
+      "topic": "IA",
+      "emoji": "🤖",
+      "category": "ai",
+      "summary": "Titulares recientes de ia. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "Qwen/Qwen4-35B-A3B",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "text": "How to train your robot, with Odyssey CEO Oliver Cameron",
+          "sources": [
+            11
+          ]
+        },
+        {
+          "text": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare",
+          "sources": [
+            19
+          ]
+        },
+        {
+          "text": "The Download: Air-breathing satellites and AI&#8217;s drug industry takeover",
+          "sources": [
+            32
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Labs IA",
+      "emoji": "🧪",
+      "category": "labs",
+      "summary": "Titulares recientes de labs ia. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "How To Get Better Answers From Perplexity",
+          "sources": [
+            8
+          ]
+        },
+        {
+          "text": "Mistral Crash Dynamics (Crashtral): physics foundation model",
+          "sources": [
+            10
+          ]
+        },
+        {
+          "text": "Opinion | The Fake A.I. Freakout We Fall for Every Time",
+          "sources": [
+            17
+          ]
+        },
+        {
+          "text": "Hackers build zero-click attacks in Microsoft Copilot — new ReLeak campaign looks to steal data from victims",
+          "sources": [
+            18
+          ]
+        },
+        {
+          "text": "CoRe: Jointly Learning Contextual Representations for Understanding and Generation",
+          "sources": [
+            25
+          ]
+        },
+        {
+          "text": "Introducing Chronos-3: Steering forecasts with natural language",
+          "sources": [
+            26
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Startups",
+      "emoji": "🚀",
+      "category": "startups",
+      "summary": "Titulares recientes de startups. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "X’s scrolling comeback: a16z reports nearly 40% more time spent per user",
+          "sources": [
+            21
+          ]
+        },
+        {
+          "text": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
+          "sources": [
+            28
+          ]
+        },
+        {
+          "text": "The Week’s 10 Biggest Funding Rounds: Pair Of $3B AI Megadeals Lead Busy Lineup",
+          "sources": [
+            29
+          ]
+        },
+        {
+          "text": "Naksa",
+          "sources": [
+            30
+          ]
+        },
+        {
+          "text": "Exclusive: VC firm Dawn Capital scraps plans for next fund",
+          "sources": [
+            31
+          ]
+        },
+        {
+          "text": "Fondos 2027: el 55% de las primeras rondas LATAM es IA",
+          "sources": [
+            33
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Negocios",
+      "emoji": "💼",
+      "category": "business",
+      "summary": "Titulares recientes de negocios. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "Un ex contratista de la NASA intentó vender en Facebook Marketplace una rueda del rover lunar VIPER por 2.000 dólares. Vale más de 40.000",
+          "sources": [
+            2
+          ]
+        },
+        {
+          "text": "Pebble’s $75 ring puts AI agents at your fingertips",
+          "sources": [
+            4
+          ]
+        },
+        {
+          "text": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
+          "sources": [
+            9
+          ]
+        },
+        {
+          "text": "Esta rarísima película de acción con Hugh Jackman ya llegó a Movistar+ y te contamos por qué deberías verla",
+          "sources": [
+            12
+          ]
+        },
+        {
+          "text": "How to find an iPhone Duo for Christmas",
+          "sources": [
+            20
+          ]
+        },
+        {
+          "text": "After the NSA's encryption warning, a former Navy cryptologist recommends upgrading key exchange before digital signatures",
+          "sources": [
+            27
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Eventos",
+      "emoji": "📅",
+      "category": "events",
+      "summary": "Titulares recientes de eventos. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "Conference Championship Weekend: 3 Takeaways From Utah's Comeback Win Over Texas Tech",
+          "sources": [
+            22
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Tech",
+      "emoji": "💻",
+      "category": "tech",
+      "summary": "Titulares recientes de tech. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "5 factors to consider before buying a used or refurbished Xbox Series X",
+          "sources": [
+            3
+          ]
+        },
+        {
+          "text": "The head of MI6 calls for \"crisis hotlines\" between the West and China on AI and says the world should prepare for \"a period of broad, complex cyber disruption\" (Alex Wickham/Bloomberg)",
+          "sources": [
+            6
+          ]
+        },
+        {
+          "text": "Hallmark’s PlayStation ornament is a great console replica for just $20",
+          "sources": [
+            7
+          ]
+        },
+        {
+          "text": "Excel world title changes hands with less than a minute on the clock",
+          "sources": [
+            14
+          ]
+        },
+        {
+          "text": "Vagueposting Is Fueling AI-Related Encryption Panic",
+          "sources": [
+            15
+          ]
+        },
+        {
+          "text": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+          "sources": [
+            16
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Comunidad",
+      "emoji": "💬",
+      "category": "community",
+      "summary": "Titulares recientes de comunidad. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "Like others in the series, the 2026 Keepsake features both lights and sound. www.theverge.com/gadgets/1050...",
+          "sources": [
+            5
+          ]
+        },
+        {
+          "text": "Keep Concurrent AI Requests Separate in NestJS with AsyncLocalStorage",
+          "sources": [
+            13
+          ]
+        },
+        {
+          "text": "Quoting Lawrence Lessig",
+          "sources": [
+            23
+          ]
+        },
+        {
+          "text": "[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
+          "sources": [
+            24
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Qwen/Qwen4-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "source": "Hugging Face · Modelos",
+      "date": "2026-12-05T16:42:55.312Z"
+    },
+    {
+      "id": 2,
+      "title": "Un ex contratista de la NASA intentó vender en Facebook Marketplace una rueda del rover lunar VIPER por 2.000 dólares. Vale más de 40.000",
+      "url": "https://www.xataka.com/espacio/ex-contratista-nasa-intento-vender-facebook-marketplace-rueda-rover-lunar-viper-2-000-dolares-vale-40-000",
+      "source": "Xataka",
+      "date": "2026-12-05T16:30:22.000Z"
+    },
+    {
+      "id": 3,
+      "title": "5 factors to consider before buying a used or refurbished Xbox Series X",
+      "url": "https://www.engadget.com/2331659/used-refurbished-xbox-series-x-buying-factors/",
+      "source": "Engadget",
+      "date": "2026-12-05T16:30:00.000Z"
+    },
+    {
+      "id": 4,
+      "title": "Pebble’s $75 ring puts AI agents at your fingertips",
+      "url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
+      "source": "TechCrunch",
+      "date": "2026-12-05T16:15:00.000Z"
+    },
+    {
+      "id": 5,
+      "title": "Like others in the series, the 2026 Keepsake features both lights and sound. www.theverge.com/gadgets/1050...",
+      "url": "https://bsky.app/profile/theverge.com/post/3n3wp47kflk2r",
+      "source": "The Verge en Bluesky · via The Verge",
+      "date": "2026-12-05T16:13:00.782Z"
+    },
+    {
+      "id": 6,
+      "title": "The head of MI6 calls for \"crisis hotlines\" between the West and China on AI and says the world should prepare for \"a period of broad, complex cyber disruption\" (Alex Wickham/Bloomberg)",
+      "url": "https://www.techmeme.com/261205/p10#a261205p10",
+      "source": "Techmeme",
+      "date": "2026-12-05T16:01:44.000Z"
+    },
+    {
+      "id": 7,
+      "title": "Hallmark’s PlayStation ornament is a great console replica for just $20",
+      "url": "https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale",
+      "source": "The Verge",
+      "date": "2026-12-05T15:58:00.000Z"
+    },
+    {
+      "id": 8,
+      "title": "How To Get Better Answers From Perplexity",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9FSlJQNUdqRmQ2ZXZnX0NIeGxJalllU3lkSFpjcExvZHZINHY3SGpNTGNPcGE2YUIwM0o1RUxFdmNnRFh6UXd5dkZveTQ2LWNycXBZU0dtY2tmZHJsaS1CR0YxMFVjT0QwNmRBZzRiQjc1OFlJM1E?oc=5",
+      "source": "Perplexity · via Engadget",
+      "date": "2026-12-05T15:30:00.000Z"
+    },
+    {
+      "id": 9,
+      "title": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
+      "url": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html",
+      "source": "CNBC Tech",
+      "date": "2026-12-05T15:23:35.000Z"
+    },
+    {
+      "id": 10,
+      "title": "Mistral Crash Dynamics (Crashtral): physics foundation model",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NczhzZS0zN1YwdGJfSXkwVGZ1bmVKWmd1c3FNOUhpYTNxVkpkVm1oY2hVaXdzdWx3TEJ1Z2NKc1Frb1RsM2xFXzdxT0VKTUdDRmVzazlVOGpVMHc?oc=5",
+      "source": "Mistral AI · via mistral.ai",
+      "date": "2026-12-05T15:18:20.000Z"
+    },
+    {
+      "id": 11,
+      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "source": "The Verge AI",
+      "date": "2026-12-05T15:00:00.000Z"
+    },
+    {
+      "id": 12,
+      "title": "Esta rarísima película de acción con Hugh Jackman ya llegó a Movistar+ y te contamos por qué deberías verla",
+      "url": "https://hipertextual.com/cine-television/esta-rarisima-pelicula-de-accion-con-hugh-jackman-ya-llego-a-movistar-y-te-contamos-por-que-deberias-verla/",
+      "source": "Hipertextual",
+      "date": "2026-12-05T15:00:00.000Z"
+    },
+    {
+      "id": 13,
+      "title": "Keep Concurrent AI Requests Separate in NestJS with AsyncLocalStorage",
+      "url": "https://dev.to/gde/keep-concurrent-ai-requests-separate-in-nestjs-with-asynclocalstorage-39lj",
+      "source": "dev.to · IA · via Raju Dandigam",
+      "date": "2026-12-05T14:54:00.000Z"
+    },
+    {
+      "id": 14,
+      "title": "Excel world title changes hands with less than a minute on the clock",
+      "url": "https://www.theregister.com/offbeat/2026/12/05/excel-world-title-changes-hands-with-less-than-a-minute-on-the-clock/5314686",
+      "source": "The Register",
+      "date": "2026-12-05T14:00:00.000Z"
+    },
+    {
+      "id": 15,
+      "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
+      "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
+      "source": "Wired",
+      "date": "2026-12-05T13:00:00.000Z"
+    },
+    {
+      "id": 16,
+      "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+      "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+      "source": "Hacker News",
+      "date": "2026-12-05T12:51:07.000Z"
+    },
+    {
+      "id": 17,
+      "title": "Opinion | The Fake A.I. Freakout We Fall for Every Time",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQY3o1X0pRa2VtaDd0UFFpc3djOUxsWVVteElkMGhnNFhaWGVyUWhMSExlYmcwMm5hUXphMzJuRUxYUVdZRkd2U1lLS3J5QmVhY1VpNWRvTWF5cjJKdkxrVmZwRkt3ZE9TbFRmMXFsbXlUYUt1a1J6R0Z5VFRWVURVSw?oc=5",
+      "source": "Anthropic · via The New York Times",
+      "date": "2026-12-05T12:00:17.000Z"
+    },
+    {
+      "id": 18,
+      "title": "Hackers build zero-click attacks in Microsoft Copilot — new ReLeak campaign looks to steal data from victims",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPdG5NV1JVNUVrX196eEdNSkszLWpSNzJ5OUNmYl9RNjZYdFF5TWk5U2xPWjRZLWFIMXFRRVowV3pKX2dDY2dnd2lVWXBMNjUwVWJIV2tQalN1UXozRlVSZnpjRTBfcXdud0ZlZWRvRk5BZkpXazQyV2ROc2lsMVlSRmktZTlCYlM4NnRpSElJZFVoY2tkWjI2eUszcGdVRnhDN0ExZVNhczhkNHhUa0RIajVRYWE1WXQ0ZFp5cWZodHlId1JJcTRGZGhaYndueF9wWlY1Ym9MSWkxel95anc?oc=5",
+      "source": "Microsoft AI · via TechRadar",
+      "date": "2026-12-05T12:00:00.000Z"
+    },
+    {
+      "id": 19,
+      "title": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdDNjcHFqQTZMRW5BM2ZpZ01yby01aXdGTmZaelhrSV9IZzVyOHpYVGZxV1RCTlV3U1dwM3hlX19pX3FpRlB5OTdFLXpjZlAybXhHc1hyaDFXbWoweHdNQ2QxVUpYZWM0QjlyRzd0V1BrTmtSVmh4eEs2TnhhV3pJbC1tRVpFbGpUNWtxVEl3V1RIdWxfS3FIa3lvQlE?oc=5",
+      "source": "Google News · IA · via The Guardian",
+      "date": "2026-12-05T11:28:00.000Z"
+    },
+    {
+      "id": 20,
+      "title": "How to find an iPhone Duo for Christmas",
+      "url": "https://www.fastcompany.com/91644897/how-to-find-apple-iphone-duo-christmas-verizon-att-t-mobile-best-buy-walmart-ebay?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
+      "source": "Fast Company Tech",
+      "date": "2026-12-05T10:00:00.000Z"
+    },
+    {
+      "id": 21,
+      "title": "X’s scrolling comeback: a16z reports nearly 40% more time spent per user",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1lTThGRTZhcXNPakRLQVJLc1lvN1BnMFVSblViaVRpZEJSTElzUXdOSlJPM0RodjJ1RDhYalpWcmd1NG40?oc=5",
+      "source": "a16z · via Digg",
+      "date": "2026-12-05T07:11:47.000Z"
+    },
+    {
+      "id": 22,
+      "title": "Conference Championship Weekend: 3 Takeaways From Utah's Comeback Win Over Texas Tech",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPemJGbDNpelI3LTZqU2JRTlpncVhyMW4yV3NXWWo3UVI5dGg2ZmtET2xHVTNSeUlnSThBdDl1U3V6VEphSzV2UXVlMHJQTzJEazhCdEVlak1YNXRIRzR6SEFFbFFKMzlUd0lwMU1pMWdjTW9sS1ZHRTNSY2w4WDBpSnZDR1hGVkw2R1dySTAtdWpzRFZjVlM3UHJsaFBRVDVLbm9QU0F30gGmAUFVX3lxTFBBSlV5SlZpMnVjMEplUjBIb3Z6OEd2a2Q5VGVGVGFDVmlaQko1UVVVeDB3WVduV0lNT2I4bE03TGk1bkg3QWNfNnpGM1hHV1FqX3N4Q0htMzhaUHktNnFCZWI3TE4talVaOWFPMkRNYndBSnU4emV2YjV6STBLalM0TUdsR2ZDVE51WHgyeHZzUDdPSzhnanUwUW02blAtV1hETTZoX2c?oc=5",
+      "source": "Google News · Eventos tech · via FOX Sports",
+      "date": "2026-12-05T07:00:40.000Z"
+    },
+    {
+      "id": 23,
+      "title": "Quoting Lawrence Lessig",
+      "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+      "source": "Simon Willison",
+      "date": "2026-12-05T06:14:18.000Z"
+    },
+    {
+      "id": 24,
+      "title": "[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
+      "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
+      "source": "Latent Space",
+      "date": "2026-12-05T02:53:58.000Z"
+    },
+    {
+      "id": 25,
+      "title": "CoRe: Jointly Learning Contextual Representations for Understanding and Generation",
+      "url": "https://machinelearning.apple.com/research/core-contextual-representations",
+      "source": "Apple ML Research",
+      "date": "2026-12-05T00:00:00.000Z"
+    },
+    {
+      "id": 26,
+      "title": "Introducing Chronos-3: Steering forecasts with natural language",
+      "url": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language",
+      "source": "Amazon Science",
+      "date": "2026-12-04T21:43:06.000Z"
+    },
+    {
+      "id": 27,
+      "title": "After the NSA's encryption warning, a former Navy cryptologist recommends upgrading key exchange before digital signatures",
+      "url": "https://venturebeat.com/security/after-the-nsas-encryption-warning-a-former-navy-cryptologist-recommends-upgrading-key-exchange-before-digital-signatures",
+      "source": "VentureBeat",
+      "date": "2026-12-04T21:13:57.000Z"
+    },
+    {
+      "id": 28,
+      "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
+      "url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
+      "source": "TechCrunch Startups",
+      "date": "2026-12-04T20:51:06.000Z"
+    },
+    {
+      "id": 29,
+      "title": "The Week’s 10 Biggest Funding Rounds: Pair Of $3B AI Megadeals Lead Busy Lineup",
+      "url": "https://news.crunchbase.com/venture/biggest-startup-rounds-cognition-baseten/",
+      "source": "Crunchbase News",
+      "date": "2026-12-04T18:40:01.000Z"
+    },
+    {
+      "id": 30,
+      "title": "Naksa",
+      "url": "https://www.producthunt.com/products/naksa",
+      "source": "Product Hunt",
+      "date": "2026-12-04T16:08:04.000Z"
+    },
+    {
+      "id": 31,
+      "title": "Exclusive: VC firm Dawn Capital scraps plans for next fund",
+      "url": "https://sifted.eu/articles/dawn-capital-scraps-next-fund-departures/",
+      "source": "Sifted",
+      "date": "2026-12-04T16:00:53.000Z"
+    },
+    {
+      "id": 32,
+      "title": "The Download: Air-breathing satellites and AI&#8217;s drug industry takeover",
+      "url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
+      "source": "MIT Technology Review",
+      "date": "2026-12-04T13:10:00.000Z"
+    },
+    {
+      "id": 33,
+      "title": "Fondos 2027: el 55% de las primeras rondas LATAM es IA",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOLU1rdmlzQlhOVkx4UXBWWUFnT3BHd0hvUkQ5andfeHVub0lCWXdSNENycmRyMEk2Y2FZSWVaUHFOVktNMFZ2U2NRVWE1MmpDN1FfWk41MC1WWVB5NjVGb3hHcDlqOGdodE9nbks2UUd6aThkV0tYLVltT2hfOXpId1Q3dHNGcXYzaEVF?oc=5",
+      "source": "Startups LatAm · via El Ecosistema Startup",
+      "date": "2026-12-04T11:52:11.000Z"
+    }
+  ],
+  "stats": {
+    "posts": 220,
+    "sourcesOk": 61,
+    "sourcesFailed": 2
+  },
+  "generator": "headlines"
+}

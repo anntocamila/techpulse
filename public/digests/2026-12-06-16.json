@@ -1,0 +1,464 @@
+{
+  "id": "2026-12-06-16",
+  "generatedAt": "2026-12-06T16:43:46.198Z",
+  "periodStart": "2026-12-04T16:43:46.198Z",
+  "periodEnd": "2026-12-06T16:43:46.198Z",
+  "title": "Titulares del 6 de diciembre",
+  "subtitle": "192 titulares de las últimas 48 horas, agrupados por categoría y sin resumen editorial.",
+  "sections": [
+    {
+      "topic": "IA",
+      "emoji": "🤖",
+      "category": "ai",
+      "summary": "Titulares recientes de ia. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "Qwen/Qwen4-35B-A3B",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "text": "What Should AI Guardrails Look Like? A Guide to the Proposals",
+          "sources": [
+            10
+          ]
+        },
+        {
+          "text": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+          "sources": [
+            26
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Labs IA",
+      "emoji": "🧪",
+      "category": "labs",
+      "summary": "Titulares recientes de labs ia. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "Perplexity AI Predicts a Monster XRP Rebound to $3.25: Could This Happen?",
+          "sources": [
+            8
+          ]
+        },
+        {
+          "text": "Mistral Crash Dynamics (Crashtral): physics foundation model",
+          "sources": [
+            13
+          ]
+        },
+        {
+          "text": "Anthropic was incorporating 2,500 software changes a day in May. Then it hit 30,401 in one day.",
+          "sources": [
+            16
+          ]
+        },
+        {
+          "text": "OpenAI Revenue Concerns Might Change The Case For Investing In Microsoft (MSFT)",
+          "sources": [
+            22
+          ]
+        },
+        {
+          "text": "Musk, xAI ignored warnings that Grok could generate sexual images of children, lawsuit alleges",
+          "sources": [
+            27
+          ]
+        },
+        {
+          "text": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+          "sources": [
+            29
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Startups",
+      "emoji": "🚀",
+      "category": "startups",
+      "summary": "Titulares recientes de startups. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+          "sources": [
+            2
+          ]
+        },
+        {
+          "text": "This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today—With a Laptop",
+          "sources": [
+            9
+          ]
+        },
+        {
+          "text": "Spyfolio",
+          "sources": [
+            28
+          ]
+        },
+        {
+          "text": "The Week’s 10 Biggest Funding Rounds: Pair Of $3B AI Megadeals Lead Busy Lineup",
+          "sources": [
+            30
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Negocios",
+      "emoji": "💼",
+      "category": "business",
+      "summary": "Titulares recientes de negocios. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "Los parques eólicos marinos son gigantescos, están en mitad del océano y mantenerlos es un infierno. La solución pasa por enviar robots",
+          "sources": [
+            3
+          ]
+        },
+        {
+          "text": "Done obsessing over Spotify Wrapped? Meet the copycats",
+          "sources": [
+            11
+          ]
+        },
+        {
+          "text": "3 razones para ver la nueva versión de ‘Orgullo y prejuicio’ de Netflix",
+          "sources": [
+            14
+          ]
+        },
+        {
+          "text": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market",
+          "sources": [
+            15
+          ]
+        },
+        {
+          "text": "Microsoft’s Surface Laptop Ultra is a luxurious PC with a clumsy AI story",
+          "sources": [
+            21
+          ]
+        },
+        {
+          "text": "El precio oculto de delegar en la máquina: ¿está la IA arruinando lo que sabemos hacer?",
+          "sources": [
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Eventos",
+      "emoji": "📅",
+      "category": "events",
+      "summary": "Titulares recientes de eventos. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "College Football Playoff takeaways: What conference championships told us about the bracket - The Athletic",
+          "sources": [
+            18
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Tech",
+      "emoji": "💻",
+      "category": "tech",
+      "summary": "Titulares recientes de tech. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "3 easy smart home gadget upgrades you can set up in one day",
+          "sources": [
+            4
+          ]
+        },
+        {
+          "text": "YouTube is demonetizing AI music",
+          "sources": [
+            6
+          ]
+        },
+        {
+          "text": "Apple needs to reinvent iOS for AI era; sources: Apple weighs an App Store for AI agents, explores TechWoven replacement; OpenAI's device is built around Dots (Mark Gurman/Bloomberg)",
+          "sources": [
+            7
+          ]
+        },
+        {
+          "text": "Steam&#039;s canceled Next Fest leaves indie developers scrambling to survive",
+          "sources": [
+            17
+          ]
+        },
+        {
+          "text": "Tidal Is Building a Safe Haven From AI Music Slop",
+          "sources": [
+            19
+          ]
+        },
+        {
+          "text": "Lisp machines refuse to stay consigned to the parentheses of history",
+          "sources": [
+            20
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Comunidad",
+      "emoji": "💬",
+      "category": "community",
+      "summary": "Titulares recientes de comunidad. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "Google is also launching an AI likeness detection tool for singing voices. www.theverge.com/ai-artificia...",
+          "sources": [
+            5
+          ]
+        },
+        {
+          "text": "Assume the Injection Succeeds: Two Doors Out of Your Agent",
+          "sources": [
+            12
+          ]
+        },
+        {
+          "text": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
+          "sources": [
+            23
+          ]
+        },
+        {
+          "text": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+          "sources": [
+            25
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Qwen/Qwen4-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "source": "Hugging Face · Modelos",
+      "date": "2026-12-06T16:43:47.034Z"
+    },
+    {
+      "id": 2,
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "source": "TechCrunch Startups",
+      "date": "2026-12-06T16:32:36.000Z"
+    },
+    {
+      "id": 3,
+      "title": "Los parques eólicos marinos son gigantescos, están en mitad del océano y mantenerlos es un infierno. La solución pasa por enviar robots",
+      "url": "https://www.xataka.com/energia/parques-eolicos-marinos-gigantescos-estan-mitad-oceano-mantenerlos-infierno-solucion-pasa-enviar-robots",
+      "source": "Xataka",
+      "date": "2026-12-06T16:30:26.000Z"
+    },
+    {
+      "id": 4,
+      "title": "3 easy smart home gadget upgrades you can set up in one day",
+      "url": "https://www.engadget.com/2333741/smart-home-gadget-upgrades-setup-in-one-day/",
+      "source": "Engadget",
+      "date": "2026-12-06T16:30:00.000Z"
+    },
+    {
+      "id": 5,
+      "title": "Google is also launching an AI likeness detection tool for singing voices. www.theverge.com/ai-artificia...",
+      "url": "https://bsky.app/profile/theverge.com/post/3n3za4zjv2b2d",
+      "source": "The Verge en Bluesky · via The Verge",
+      "date": "2026-12-06T16:23:00.988Z"
+    },
+    {
+      "id": 6,
+      "title": "YouTube is demonetizing AI music",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+      "source": "The Verge",
+      "date": "2026-12-06T16:21:15.000Z"
+    },
+    {
+      "id": 7,
+      "title": "Apple needs to reinvent iOS for AI era; sources: Apple weighs an App Store for AI agents, explores TechWoven replacement; OpenAI's device is built around Dots (Mark Gurman/Bloomberg)",
+      "url": "https://www.techmeme.com/261206/p7#a261206p7",
+      "source": "Techmeme",
+      "date": "2026-12-06T16:20:16.000Z"
+    },
+    {
+      "id": 8,
+      "title": "Perplexity AI Predicts a Monster XRP Rebound to $3.25: Could This Happen?",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQ3diUFlyUmdxWko5MGpSNUdXOEh3RkpmVkc0MVc1dVNhckItajhWUnFKQUdjZjNVRGVHQ1RJZkd6WTYzaVZFZzFNaWRqNDQzLXprQ3E4NFFZeExHM1BRMTBBeGpYeGtvdEZPSDM0TjRuT3RSYV9tamJidE54Mjh4SWV3?oc=5",
+      "source": "Perplexity · via Cryptonews",
+      "date": "2026-12-06T16:14:54.000Z"
+    },
+    {
+      "id": 9,
+      "title": "This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today—With a Laptop",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBaNTZJcDFqVUN5RW45dU1aWVVXYmhYRGtvczM2em9sZHh6U0R2bUx3dUtrMWdaMWdOY1oxMElVV3NLODVVMmdpZURpWXNPOTlRbEE3THlQb1ZHV3JYT2pBLUdLTGpwQ1Y5bWpxWEJaMDRmb3RoOHdDWmJ3?oc=5",
+      "source": "a16z · via Decrypt",
+      "date": "2026-12-06T16:01:03.000Z"
+    },
+    {
+      "id": 10,
+      "title": "What Should AI Guardrails Look Like? A Guide to the Proposals",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYU43VWRoQmtkV2s4S1VQaF9fNWxIOFlvbFZsOFJIMW5UeFpzNVAxR3BUa1FSYmYxRC1EdldCUUpRYU5BOVh3UUY3VmZ5UkRVOU9WLVo3QjJTZ3dWbnhlMkM2WjktTEdwSkRxU2k1UFhnU1VIX0JMUVg1Um9yZ1JtM3NsdXpUVHZsZ3BDb2pDVkV6clEwamU5dGk1WUI5cjJPOGp1MXloVkZOSXJZTml1alNzSFNVRnlEQ0k3dGNfMThLRFk?oc=5",
+      "source": "Google News · IA · via Bloomberg.com",
+      "date": "2026-12-06T16:00:30.000Z"
+    },
+    {
+      "id": 11,
+      "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
+      "url": "https://techcrunch.com/2026/12/06/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
+      "source": "TechCrunch",
+      "date": "2026-12-06T16:00:00.000Z"
+    },
+    {
+      "id": 12,
+      "title": "Assume the Injection Succeeds: Two Doors Out of Your Agent",
+      "url": "https://dev.to/playfulprogramming/assume-the-injection-succeeds-two-doors-out-of-your-agent-4g8o",
+      "source": "dev.to · IA · via Davide Imola",
+      "date": "2026-12-06T15:18:52.000Z"
+    },
+    {
+      "id": 13,
+      "title": "Mistral Crash Dynamics (Crashtral): physics foundation model",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NczhzZS0zN1YwdGJfSXkwVGZ1bmVKWmd1c3FNOUhpYTNxVkpkVm1oY2hVaXdzdWx3TEJ1Z2NKc1Frb1RsM2xFXzdxT0VKTUdDRmVzazlVOGpVMHc?oc=5",
+      "source": "Mistral AI · via mistral.ai",
+      "date": "2026-12-06T15:04:45.000Z"
+    },
+    {
+      "id": 14,
+      "title": "3 razones para ver la nueva versión de ‘Orgullo y prejuicio’ de Netflix",
+      "url": "https://hipertextual.com/cine-television/3-razones-para-ver-la-nueva-version-de-orgullo-y-prejuicio-de-netflix/",
+      "source": "Hipertextual",
+      "date": "2026-12-06T15:00:00.000Z"
+    },
+    {
+      "id": 15,
+      "title": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market",
+      "url": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html",
+      "source": "CNBC Tech",
+      "date": "2026-12-06T14:19:33.000Z"
+    },
+    {
+      "id": 16,
+      "title": "Anthropic was incorporating 2,500 software changes a day in May. Then it hit 30,401 in one day.",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNaWU5cUwzbWpXX2ltOEpCSy1sOXQ5aUt3VVhMdzAxeDVWQ0VWeHVXYzMwZEQ3d3FxV3U1MFhuQXhHanltMW81elNJRF9YOGdyZ3BSVUhXQXRkNk9TNHBqLVlXQ3pmUE1iVFBUTFVBR0gyYzQ3Yl85MERCRzhDdlVuM25R?oc=5",
+      "source": "Anthropic · via Business Insider",
+      "date": "2026-12-06T13:00:00.000Z"
+    },
+    {
+      "id": 17,
+      "title": "Steam&#039;s canceled Next Fest leaves indie developers scrambling to survive",
+      "url": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
+      "source": "Ars Technica",
+      "date": "2026-12-06T12:15:42.000Z"
+    },
+    {
+      "id": 18,
+      "title": "College Football Playoff takeaways: What conference championships told us about the bracket - The Athletic",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeWVpQkNjN0k2RGFXNFJUU09pNTZadDB3aW92VVJTOWdya21pdUpfR09CXzJ6Yml4ckM1RHJrLW9YV3Nxb2RteDFRV3Z5cjNRM2VfcGtnb1JENkladXJTOFd6S0wxckZpVy11RTRyY1NkMl9xSUFweElZbGxFTlB5WWFLeXhwN1lLeS1ZWEp1bEYzbGxZUFZvNGxSMGZlZkxfRmRwYjNPUG9lbjFmenhpd0loVVRwd0ROU1RJaWpB?oc=5",
+      "source": "Google News · Eventos tech · via The New York Times",
+      "date": "2026-12-06T12:04:00.000Z"
+    },
+    {
+      "id": 19,
+      "title": "Tidal Is Building a Safe Haven From AI Music Slop",
+      "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+      "source": "Wired",
+      "date": "2026-12-06T12:00:00.000Z"
+    },
+    {
+      "id": 20,
+      "title": "Lisp machines refuse to stay consigned to the parentheses of history",
+      "url": "https://www.theregister.com/os-platforms/2026/12/06/lisp-machines-refuse-to-stay-consigned-to-the-parentheses-of-history/5314377",
+      "source": "The Register",
+      "date": "2026-12-06T11:45:00.000Z"
+    },
+    {
+      "id": 21,
+      "title": "Microsoft’s Surface Laptop Ultra is a luxurious PC with a clumsy AI story",
+      "url": "https://www.fastcompany.com/91653446/microsofts-surface-laptop-ultra-is-a-luxurious-pc-with-a-clumsy-ai-story?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
+      "source": "Fast Company Tech",
+      "date": "2026-12-06T11:00:00.000Z"
+    },
+    {
+      "id": 22,
+      "title": "OpenAI Revenue Concerns Might Change The Case For Investing In Microsoft (MSFT)",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbVQ3ZDktU1B6R2VIOGhKVm5mamlXeEJuR3NwZnAyZGRZUDlJdFg1SkdJUzlHUGtfLWdRbFNKdFRVQ0dNeDVGVTVvTko0QmhPc1hRbTlJclU4YkxLS2lXSFNlWGhlNHQtTEp3dmI0LWJNYmZ4S19abUNQMFlpdE9IZElJNHhZVV9CdUwzSzhUdDNoUGREWGppN0F3NzJYXzgxLXlCYWZzWHY0SlZybVhhSFpBSV9XMVNfcVBPWVEwUEo3TEpIX2fSAcsBQVVfeXFMTjhmTi1VYkU5eW5KdHpvbDZSaWFrWGpRSl83MVI2UHJRa1J4ek92ZTRHYThhclljYlR5elhGMVI5YjJxNE8wOUZ6bFp1dkRJRG14SkxXRWROcE10YnA5U3djbXhLdTFSTDE4OWtxNS1YdExLbExMS1BhWTVNbnlwaHFmNkVJZnZnTnVjS21qZXNGSEp3YVYxaGNxVWlnSlJtdnVTOXd4aDJJM3dCbkJlazJCVG0tWFg5YVNYOWZ4VHFGNm9NUFlpZkJWQnc?oc=5",
+      "source": "Microsoft AI · via Simply Wall St",
+      "date": "2026-12-06T09:09:39.000Z"
+    },
+    {
+      "id": 23,
+      "title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
+      "url": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
+      "source": "Latent Space",
+      "date": "2026-12-06T05:37:01.000Z"
+    },
+    {
+      "id": 24,
+      "title": "El precio oculto de delegar en la máquina: ¿está la IA arruinando lo que sabemos hacer?",
+      "url": "https://elpais.com/ciencia/2026-12-06/el-precio-oculto-de-delegar-en-la-maquina-esta-la-ia-arruinando-lo-que-sabemos-hacer.html",
+      "source": "El País Tecnología",
+      "date": "2026-12-06T04:30:01.000Z"
+    },
+    {
+      "id": 25,
+      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+      "source": "Simon Willison",
+      "date": "2026-12-05T23:57:34.000Z"
+    },
+    {
+      "id": 26,
+      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+      "source": "The Verge AI",
+      "date": "2026-12-05T22:46:47.000Z"
+    },
+    {
+      "id": 27,
+      "title": "Musk, xAI ignored warnings that Grok could generate sexual images of children, lawsuit alleges",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWl9SNmhSdTJFTlZJRUNpUklycXg5azFKNTR5cGVBbmdxbGdPUHJocXc1MFJ2aTEyQTJ4TjczVm8yeURWQXIxWGhFODV0aE8wdTVvZFNkdzVQeUlnYUxYX2RPaEVsMVBfTjRxLTJMcUgwTEhrUXE3c0VjTmJNZ1E3OGhKNWhudFNXSHdv?oc=5",
+      "source": "xAI · via The Cool Down",
+      "date": "2026-12-05T22:20:00.000Z"
+    },
+    {
+      "id": 28,
+      "title": "Spyfolio",
+      "url": "https://www.producthunt.com/products/spyfolio",
+      "source": "Product Hunt",
+      "date": "2026-12-05T21:10:38.000Z"
+    },
+    {
+      "id": 29,
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "source": "OpenAI",
+      "date": "2026-12-05T09:00:00.000Z"
+    },
+    {
+      "id": 30,
+      "title": "The Week’s 10 Biggest Funding Rounds: Pair Of $3B AI Megadeals Lead Busy Lineup",
+      "url": "https://news.crunchbase.com/venture/biggest-startup-rounds-cognition-baseten/",
+      "source": "Crunchbase News",
+      "date": "2026-12-04T18:40:01.000Z"
+    }
+  ],
+  "stats": {
+    "posts": 192,
+    "sourcesOk": 61,
+    "sourcesFailed": 2
+  },
+  "generator": "headlines"
+}

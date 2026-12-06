@@ -1,9 +1,9 @@
 {
-  "id": "2026-12-05-16",
-  "generatedAt": "2026-12-05T16:42:54.512Z",
-  "periodStart": "2026-12-03T16:42:54.512Z",
-  "periodEnd": "2026-12-05T16:42:54.512Z",
-  "title": "Titulares del 5 de diciembre",
+  "id": "2026-12-06-01",
+  "generatedAt": "2026-12-06T01:22:46.317Z",
+  "periodStart": "2026-12-04T01:22:46.317Z",
+  "periodEnd": "2026-12-06T01:22:46.317Z",
+  "title": "Titulares del 6 de diciembre",
   "subtitle": "220 titulares de las últimas 48 horas, agrupados por categoría y sin resumen editorial.",
   "sections": [
     {
@@ -19,15 +19,15 @@
           ]
         },
         {
-          "text": "How to train your robot, with Odyssey CEO Oliver Cameron",
+          "text": "Brooklyn art space faces backlash after hosting Palantir holiday party",
           "sources": [
-            11
+            7
           ]
         },
         {
-          "text": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare",
+          "text": "New California law targets AI chatbots in customer service, requires access to humans",
           "sources": [
-            19
+            13
           ]
         },
         {
@@ -45,39 +45,39 @@
       "summary": "Titulares recientes de labs ia. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
       "items": [
         {
-          "text": "How To Get Better Answers From Perplexity",
+          "text": "Aravind Srinivas AI brief",
           "sources": [
-            8
+            4
           ]
         },
         {
-          "text": "Mistral Crash Dynamics (Crashtral): physics foundation model",
+          "text": "Musk, xAI ignored warnings that Grok could generate sexual images of children, lawsuit alleges",
+          "sources": [
+            9
+          ]
+        },
+        {
+          "text": "Copilot Business Without Microsoft 365: US Terms",
           "sources": [
             10
           ]
         },
         {
-          "text": "Opinion | The Fake A.I. Freakout We Fall for Every Time",
+          "text": "Better AI Stock: Anthropic vs. Nvidia",
           "sources": [
-            17
+            12
           ]
         },
         {
-          "text": "Hackers build zero-click attacks in Microsoft Copilot — new ReLeak campaign looks to steal data from victims",
+          "text": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
           "sources": [
-            18
+            24
           ]
         },
         {
           "text": "CoRe: Jointly Learning Contextual Representations for Understanding and Generation",
           "sources": [
-            25
-          ]
-        },
-        {
-          "text": "Introducing Chronos-3: Steering forecasts with natural language",
-          "sources": [
-            26
+            27
           ]
         }
       ]
@@ -89,9 +89,9 @@
       "summary": "Titulares recientes de startups. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
       "items": [
         {
-          "text": "X’s scrolling comeback: a16z reports nearly 40% more time spent per user",
+          "text": "Time spent on X up nearly 40% this year as rival apps stay flat",
           "sources": [
-            21
+            25
           ]
         },
         {
@@ -133,39 +133,39 @@
       "summary": "Titulares recientes de negocios. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
       "items": [
         {
-          "text": "Un ex contratista de la NASA intentó vender en Facebook Marketplace una rueda del rover lunar VIPER por 2.000 dólares. Vale más de 40.000",
+          "text": "Nvidia's 10-Q delay adds to investor anxiety over Huang testimony",
           "sources": [
-            2
+            14
           ]
         },
         {
-          "text": "Pebble’s $75 ring puts AI agents at your fingertips",
+          "text": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
           "sources": [
-            4
+            17
           ]
         },
         {
-          "text": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
+          "text": "One confidently wrong answer can drive employees away from AI. Here’s how a VC firm built its Claude integration around that risk",
           "sources": [
-            9
+            18
           ]
         },
         {
-          "text": "Esta rarísima película de acción con Hugh Jackman ya llegó a Movistar+ y te contamos por qué deberías verla",
+          "text": "Hace 2.500 años, alguien enterró 20 lingotes de hierro junto al Rin. Ahora sabemos de dónde venían",
           "sources": [
-            12
+            19
           ]
         },
         {
-          "text": "How to find an iPhone Duo for Christmas",
+          "text": "‘El ser querido’ ya llegó a streaming y te decimos en qué plataforma la puedes ver ahora mismo",
           "sources": [
-            20
+            21
           ]
         },
         {
-          "text": "After the NSA's encryption warning, a former Navy cryptologist recommends upgrading key exchange before digital signatures",
+          "text": "72% de grandes empresas de EE.UU. ve riesgo material en IA",
           "sources": [
-            27
+            22
           ]
         }
       ]
@@ -177,9 +177,9 @@
       "summary": "Titulares recientes de eventos. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
       "items": [
         {
-          "text": "Conference Championship Weekend: 3 Takeaways From Utah's Comeback Win Over Texas Tech",
+          "text": "20th World Summit of Nobel Peace Laureates: AI Should Work to Protect Life and Eliminate Weapons - Pressenza",
           "sources": [
-            22
+            8
           ]
         }
       ]
@@ -191,39 +191,39 @@
       "summary": "Titulares recientes de tech. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
       "items": [
         {
-          "text": "5 factors to consider before buying a used or refurbished Xbox Series X",
+          "text": "How long do solar batteries usually last?",
           "sources": [
-            3
+            2
           ]
         },
         {
-          "text": "The head of MI6 calls for \"crisis hotlines\" between the West and China on AI and says the world should prepare for \"a period of broad, complex cyber disruption\" (Alex Wickham/Bloomberg)",
+          "text": "Analysts on US corporate bond market in 2027: Citigroup sees dollar bond issuance by hyperscalers down 10%+, Barclays sees supply across currencies down ~12% (Bloomberg)",
           "sources": [
-            6
+            5
           ]
         },
         {
-          "text": "Hallmark’s PlayStation ornament is a great console replica for just $20",
+          "text": "RSS Still Works",
           "sources": [
-            7
+            11
           ]
         },
         {
-          "text": "Excel world title changes hands with less than a minute on the clock",
-          "sources": [
-            14
-          ]
-        },
-        {
-          "text": "Vagueposting Is Fueling AI-Related Encryption Panic",
+          "text": "Yo, one of the most pointless apps ever, is back",
           "sources": [
             15
           ]
         },
         {
-          "text": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+          "text": "US official: China tested a new kind of space weapon nobody else has",
           "sources": [
             16
+          ]
+        },
+        {
+          "text": "Excel world title changes hands with less than a minute on the clock",
+          "sources": [
+            23
           ]
         }
       ]
@@ -235,27 +235,27 @@
       "summary": "Titulares recientes de comunidad. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
       "items": [
         {
-          "text": "Like others in the series, the 2026 Keepsake features both lights and sound. www.theverge.com/gadgets/1050...",
+          "text": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
           "sources": [
-            5
+            3
           ]
         },
         {
-          "text": "Keep Concurrent AI Requests Separate in NestJS with AsyncLocalStorage",
+          "text": "Pioneer Works apologized for hosting Palantir ‘whose mission is misaligned with ours.’ www.theverge.com/ai-artificia...",
           "sources": [
-            13
+            6
           ]
         },
         {
-          "text": "Quoting Lawrence Lessig",
+          "text": "One Research Loop on Three Native Agent Stacks: Google ADK, Strands and Microsoft Agent Framework Compared",
           "sources": [
-            23
+            20
           ]
         },
         {
           "text": "[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
           "sources": [
-            24
+            26
           ]
         }
       ]
@@ -267,189 +267,189 @@
       "title": "Qwen/Qwen4-35B-A3B",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "source": "Hugging Face · Modelos",
-      "date": "2026-12-05T16:42:55.312Z"
+      "date": "2026-12-06T01:22:47.002Z"
     },
     {
       "id": 2,
-      "title": "Un ex contratista de la NASA intentó vender en Facebook Marketplace una rueda del rover lunar VIPER por 2.000 dólares. Vale más de 40.000",
-      "url": "https://www.xataka.com/espacio/ex-contratista-nasa-intento-vender-facebook-marketplace-rueda-rover-lunar-viper-2-000-dolares-vale-40-000",
-      "source": "Xataka",
-      "date": "2026-12-05T16:30:22.000Z"
+      "title": "How long do solar batteries usually last?",
+      "url": "https://www.engadget.com/2332945/how-long-solar-batteries-last/",
+      "source": "Engadget",
+      "date": "2026-12-06T01:00:00.000Z"
     },
     {
       "id": 3,
-      "title": "5 factors to consider before buying a used or refurbished Xbox Series X",
-      "url": "https://www.engadget.com/2331659/used-refurbished-xbox-series-x-buying-factors/",
-      "source": "Engadget",
-      "date": "2026-12-05T16:30:00.000Z"
+      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+      "source": "Simon Willison",
+      "date": "2026-12-05T23:57:34.000Z"
     },
     {
       "id": 4,
-      "title": "Pebble’s $75 ring puts AI agents at your fingertips",
-      "url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
-      "source": "TechCrunch",
-      "date": "2026-12-05T16:15:00.000Z"
+      "title": "Aravind Srinivas AI brief",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB2eC1NZF9FLUFRckUzM3dqY0RRQlBNVFlVQWdsZG50WV9vWllGUHJmYkhfd2d1REJDTjMwa29lU1BKVnNXVFQ1MkE2bjk4Q1c0ZFJCXzhWRlRPbUJlemdvR2t1eGhUMmxtU0xpNm9n?oc=5",
+      "source": "Perplexity · via finance.biggo.com",
+      "date": "2026-12-05T23:10:42.000Z"
     },
     {
       "id": 5,
-      "title": "Like others in the series, the 2026 Keepsake features both lights and sound. www.theverge.com/gadgets/1050...",
-      "url": "https://bsky.app/profile/theverge.com/post/3n3wp47kflk2r",
-      "source": "The Verge en Bluesky · via The Verge",
-      "date": "2026-12-05T16:13:00.782Z"
+      "title": "Analysts on US corporate bond market in 2027: Citigroup sees dollar bond issuance by hyperscalers down 10%+, Barclays sees supply across currencies down ~12% (Bloomberg)",
+      "url": "https://www.techmeme.com/261205/p15#a261205p15",
+      "source": "Techmeme",
+      "date": "2026-12-05T22:55:00.000Z"
     },
     {
       "id": 6,
-      "title": "The head of MI6 calls for \"crisis hotlines\" between the West and China on AI and says the world should prepare for \"a period of broad, complex cyber disruption\" (Alex Wickham/Bloomberg)",
-      "url": "https://www.techmeme.com/261205/p10#a261205p10",
-      "source": "Techmeme",
-      "date": "2026-12-05T16:01:44.000Z"
+      "title": "Pioneer Works apologized for hosting Palantir ‘whose mission is misaligned with ours.’ www.theverge.com/ai-artificia...",
+      "url": "https://bsky.app/profile/theverge.com/post/3n3xfc4avns25",
+      "source": "The Verge en Bluesky · via The Verge",
+      "date": "2026-12-05T22:50:00.820Z"
     },
     {
       "id": 7,
-      "title": "Hallmark’s PlayStation ornament is a great console replica for just $20",
-      "url": "https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale",
-      "source": "The Verge",
-      "date": "2026-12-05T15:58:00.000Z"
+      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+      "source": "The Verge AI",
+      "date": "2026-12-05T22:46:47.000Z"
     },
     {
       "id": 8,
-      "title": "How To Get Better Answers From Perplexity",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9FSlJQNUdqRmQ2ZXZnX0NIeGxJalllU3lkSFpjcExvZHZINHY3SGpNTGNPcGE2YUIwM0o1RUxFdmNnRFh6UXd5dkZveTQ2LWNycXBZU0dtY2tmZHJsaS1CR0YxMFVjT0QwNmRBZzRiQjc1OFlJM1E?oc=5",
-      "source": "Perplexity · via Engadget",
-      "date": "2026-12-05T15:30:00.000Z"
+      "title": "20th World Summit of Nobel Peace Laureates: AI Should Work to Protect Life and Eliminate Weapons - Pressenza",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNlZYelE1bnh2TFlvMXphamYyVklseUFlZTRMdnFCS0gxcjhrcFg1c2FsdWZBdlVnZzVhYV8zZ3ZWRThJeHd5UnZQVXNKTGIxU2ZLeUxYcU1xa3FZX05rRm5jVWc5bVVPZjE1YXEySTlDNkptejQ5bXhhSXZZcUljQnM2UjJqd2NhTFhMOWRERUpSeWlLMU9wYWtKMXYxMDFKZ1QxUHRKY0N4OGFyTGxLakpGbkI4TTRqWmVyblFicWdTYjVMbWQxSHRB?oc=5",
+      "source": "Google News · Eventos tech · via Pressenza - International Press Agency",
+      "date": "2026-12-05T22:30:01.000Z"
     },
     {
       "id": 9,
-      "title": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
-      "url": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html",
-      "source": "CNBC Tech",
-      "date": "2026-12-05T15:23:35.000Z"
+      "title": "Musk, xAI ignored warnings that Grok could generate sexual images of children, lawsuit alleges",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWl9SNmhSdTJFTlZJRUNpUklycXg5azFKNTR5cGVBbmdxbGdPUHJocXc1MFJ2aTEyQTJ4TjczVm8yeURWQXIxWGhFODV0aE8wdTVvZFNkdzVQeUlnYUxYX2RPaEVsMVBfTjRxLTJMcUgwTEhrUXE3c0VjTmJNZ1E3OGhKNWhudFNXSHdv?oc=5",
+      "source": "xAI · via The Cool Down",
+      "date": "2026-12-05T22:20:00.000Z"
     },
     {
       "id": 10,
-      "title": "Mistral Crash Dynamics (Crashtral): physics foundation model",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NczhzZS0zN1YwdGJfSXkwVGZ1bmVKWmd1c3FNOUhpYTNxVkpkVm1oY2hVaXdzdWx3TEJ1Z2NKc1Frb1RsM2xFXzdxT0VKTUdDRmVzazlVOGpVMHc?oc=5",
-      "source": "Mistral AI · via mistral.ai",
-      "date": "2026-12-05T15:18:20.000Z"
+      "title": "Copilot Business Without Microsoft 365: US Terms",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUE53YXpoT1c3VkxjSzlxQzVNUzFSNkVkcFh6OVJyV0FVWW0yMUcyaUE5UzdUVjd2bzRobklsaXA2eFRhZ0x2VmhLNFFjZjRHUkZtZGdwNm1OdnBoT09VdTdHbDMyRnFvOXpkLVVfVGdaRjdMZU9fTmQtMlNmM0JENWFucHNPN3l6VFBrVTZmU3E4MUoz?oc=5",
+      "source": "Microsoft AI · via NeoTeo",
+      "date": "2026-12-05T22:03:53.000Z"
     },
     {
       "id": 11,
-      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
-      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
-      "source": "The Verge AI",
-      "date": "2026-12-05T15:00:00.000Z"
+      "title": "RSS Still Works",
+      "url": "https://toolbox.rss.here.now/",
+      "source": "Hacker News",
+      "date": "2026-12-05T21:37:19.000Z"
     },
     {
       "id": 12,
-      "title": "Esta rarísima película de acción con Hugh Jackman ya llegó a Movistar+ y te contamos por qué deberías verla",
-      "url": "https://hipertextual.com/cine-television/esta-rarisima-pelicula-de-accion-con-hugh-jackman-ya-llego-a-movistar-y-te-contamos-por-que-deberias-verla/",
-      "source": "Hipertextual",
-      "date": "2026-12-05T15:00:00.000Z"
+      "title": "Better AI Stock: Anthropic vs. Nvidia",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5oRVMxRWpENHRnRVZWdHhURThSREJwRFIzZWpQTjJ4WHRZT1dYODE5SWRaVjZYdmx4NW94T1NZdG9FT1Zac2M3MWI0VFJFWk5GVE5NSjFwUDFxMTkxQUFKc2JFcXB0TFU1YkY5Smc2TG54MWdkTFE?oc=5",
+      "source": "Anthropic · via Nasdaq",
+      "date": "2026-12-05T21:30:00.000Z"
     },
     {
       "id": 13,
-      "title": "Keep Concurrent AI Requests Separate in NestJS with AsyncLocalStorage",
-      "url": "https://dev.to/gde/keep-concurrent-ai-requests-separate-in-nestjs-with-asynclocalstorage-39lj",
-      "source": "dev.to · IA · via Raju Dandigam",
-      "date": "2026-12-05T14:54:00.000Z"
+      "title": "New California law targets AI chatbots in customer service, requires access to humans",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMVdMd3JPNEtSSzhOVHZvS29xXzlZd25HOXBISWlkcHhMVTZzdTlyRkw5bGRlQjE4TXk1ZXdPZjJLVHVsNVM4LWxOR3pIMS1fRDZqdFhWcEpXdURKdWFlZWNJMlpQNjhlcGFyZVFwd3ZJSHFxbTdYUU5yRG5XS2x2MVBmTXpuaWo0MlJwUnNNQU4yaGgydWhQMGk5dE9IdUl2bWNqRmQxOVRLa05Bd05zbWFfNENtN2h0aWfSAb8BQVVfeXFMT3E1WjJpY0ctMmQtb1VHOTF0WjZaX1pFcE5LdE5sYUsycEF5bTF1UFo5SGVNLWVJT2hFODBwNFNTcXVaYU9USTN5dnR5Wmp0R2tJc3V1cE5WaWpsZTNlNmwzMzBiemQ2SDFGOTBwd3RBSS0yV21tMno0akxoZldGLVVHUUFJM1RuOFhCNVZ2WXhka0xRWE9UOG9JeTR5aEtwQUhNbkxYZmYwOG9qbnBGaGlKb1pEVGFtTGVKc3RNY2M?oc=5",
+      "source": "Google News · IA · via KTLA",
+      "date": "2026-12-05T21:19:40.000Z"
     },
     {
       "id": 14,
+      "title": "Nvidia's 10-Q delay adds to investor anxiety over Huang testimony",
+      "url": "https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html",
+      "source": "CNBC Tech",
+      "date": "2026-12-05T21:18:36.000Z"
+    },
+    {
+      "id": 15,
+      "title": "Yo, one of the most pointless apps ever, is back",
+      "url": "https://www.theverge.com/tech/1050940/yo-social-app-back",
+      "source": "The Verge",
+      "date": "2026-12-05T20:55:57.000Z"
+    },
+    {
+      "id": 16,
+      "title": "US official: China tested a new kind of space weapon nobody else has",
+      "url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
+      "source": "Ars Technica",
+      "date": "2026-12-05T20:24:32.000Z"
+    },
+    {
+      "id": 17,
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "source": "TechCrunch",
+      "date": "2026-12-05T20:22:40.000Z"
+    },
+    {
+      "id": 18,
+      "title": "One confidently wrong answer can drive employees away from AI. Here’s how a VC firm built its Claude integration around that risk",
+      "url": "https://venturebeat.com/orchestration/one-confidently-wrong-answer-can-drive-employees-away-from-ai-heres-how-a-vc-firm-built-its-claude-integration-around-that-risk",
+      "source": "VentureBeat",
+      "date": "2026-12-05T19:50:18.000Z"
+    },
+    {
+      "id": 19,
+      "title": "Hace 2.500 años, alguien enterró 20 lingotes de hierro junto al Rin. Ahora sabemos de dónde venían",
+      "url": "https://www.xataka.com/magnet/hace-2-500-anos-alguien-enterro-20-lingotes-hierro-al-rin-ahora-sabemos-donde-venian",
+      "source": "Xataka",
+      "date": "2026-12-05T19:00:22.000Z"
+    },
+    {
+      "id": 20,
+      "title": "One Research Loop on Three Native Agent Stacks: Google ADK, Strands and Microsoft Agent Framework Compared",
+      "url": "https://dev.to/aws-builders/one-research-loop-on-three-native-agent-stacks-google-adk-strands-and-microsoft-agent-framework-1479",
+      "source": "dev.to · IA · via xbill",
+      "date": "2026-12-05T18:32:17.000Z"
+    },
+    {
+      "id": 21,
+      "title": "‘El ser querido’ ya llegó a streaming y te decimos en qué plataforma la puedes ver ahora mismo",
+      "url": "https://hipertextual.com/cine-television/el-ser-querido-ya-llego-a-streaming-y-te-decimos-en-que-plataforma-la-puedes-ver-ahora-mismo/",
+      "source": "Hipertextual",
+      "date": "2026-12-05T17:00:00.000Z"
+    },
+    {
+      "id": 22,
+      "title": "72% de grandes empresas de EE.UU. ve riesgo material en IA",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcVFtOW5LQnYyRWhkX3pVNk9GNU8weFZwRUtST3k1VHVtMkFyS0FOWEhQNVlWbUVZU01LU3J0Tkg4alkwd2tLRWZ2OERMTS1xNlR4Ri14eERuQU45UVAzbk1QaDZvNFhIRXcyd0NOa2d2SlR5RmNsTnBZNkZrbDRQSkU4M0daUEswUTJMeXZDbXU?oc=5",
+      "source": "Google News · Tecnología (ES) · via El Ecosistema Startup",
+      "date": "2026-12-05T16:54:36.000Z"
+    },
+    {
+      "id": 23,
       "title": "Excel world title changes hands with less than a minute on the clock",
       "url": "https://www.theregister.com/offbeat/2026/12/05/excel-world-title-changes-hands-with-less-than-a-minute-on-the-clock/5314686",
       "source": "The Register",
       "date": "2026-12-05T14:00:00.000Z"
     },
     {
-      "id": 15,
-      "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
-      "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
-      "source": "Wired",
-      "date": "2026-12-05T13:00:00.000Z"
-    },
-    {
-      "id": 16,
-      "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
-      "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
-      "source": "Hacker News",
-      "date": "2026-12-05T12:51:07.000Z"
-    },
-    {
-      "id": 17,
-      "title": "Opinion | The Fake A.I. Freakout We Fall for Every Time",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQY3o1X0pRa2VtaDd0UFFpc3djOUxsWVVteElkMGhnNFhaWGVyUWhMSExlYmcwMm5hUXphMzJuRUxYUVdZRkd2U1lLS3J5QmVhY1VpNWRvTWF5cjJKdkxrVmZwRkt3ZE9TbFRmMXFsbXlUYUt1a1J6R0Z5VFRWVURVSw?oc=5",
-      "source": "Anthropic · via The New York Times",
-      "date": "2026-12-05T12:00:17.000Z"
-    },
-    {
-      "id": 18,
-      "title": "Hackers build zero-click attacks in Microsoft Copilot — new ReLeak campaign looks to steal data from victims",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPdG5NV1JVNUVrX196eEdNSkszLWpSNzJ5OUNmYl9RNjZYdFF5TWk5U2xPWjRZLWFIMXFRRVowV3pKX2dDY2dnd2lVWXBMNjUwVWJIV2tQalN1UXozRlVSZnpjRTBfcXdud0ZlZWRvRk5BZkpXazQyV2ROc2lsMVlSRmktZTlCYlM4NnRpSElJZFVoY2tkWjI2eUszcGdVRnhDN0ExZVNhczhkNHhUa0RIajVRYWE1WXQ0ZFp5cWZodHlId1JJcTRGZGhaYndueF9wWlY1Ym9MSWkxel95anc?oc=5",
-      "source": "Microsoft AI · via TechRadar",
-      "date": "2026-12-05T12:00:00.000Z"
-    },
-    {
-      "id": 19,
-      "title": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdDNjcHFqQTZMRW5BM2ZpZ01yby01aXdGTmZaelhrSV9IZzVyOHpYVGZxV1RCTlV3U1dwM3hlX19pX3FpRlB5OTdFLXpjZlAybXhHc1hyaDFXbWoweHdNQ2QxVUpYZWM0QjlyRzd0V1BrTmtSVmh4eEs2TnhhV3pJbC1tRVpFbGpUNWtxVEl3V1RIdWxfS3FIa3lvQlE?oc=5",
-      "source": "Google News · IA · via The Guardian",
-      "date": "2026-12-05T11:28:00.000Z"
-    },
-    {
-      "id": 20,
-      "title": "How to find an iPhone Duo for Christmas",
-      "url": "https://www.fastcompany.com/91644897/how-to-find-apple-iphone-duo-christmas-verizon-att-t-mobile-best-buy-walmart-ebay?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
-      "source": "Fast Company Tech",
-      "date": "2026-12-05T10:00:00.000Z"
-    },
-    {
-      "id": 21,
-      "title": "X’s scrolling comeback: a16z reports nearly 40% more time spent per user",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1lTThGRTZhcXNPakRLQVJLc1lvN1BnMFVSblViaVRpZEJSTElzUXdOSlJPM0RodjJ1RDhYalpWcmd1NG40?oc=5",
-      "source": "a16z · via Digg",
-      "date": "2026-12-05T07:11:47.000Z"
-    },
-    {
-      "id": 22,
-      "title": "Conference Championship Weekend: 3 Takeaways From Utah's Comeback Win Over Texas Tech",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPemJGbDNpelI3LTZqU2JRTlpncVhyMW4yV3NXWWo3UVI5dGg2ZmtET2xHVTNSeUlnSThBdDl1U3V6VEphSzV2UXVlMHJQTzJEazhCdEVlak1YNXRIRzR6SEFFbFFKMzlUd0lwMU1pMWdjTW9sS1ZHRTNSY2w4WDBpSnZDR1hGVkw2R1dySTAtdWpzRFZjVlM3UHJsaFBRVDVLbm9QU0F30gGmAUFVX3lxTFBBSlV5SlZpMnVjMEplUjBIb3Z6OEd2a2Q5VGVGVGFDVmlaQko1UVVVeDB3WVduV0lNT2I4bE03TGk1bkg3QWNfNnpGM1hHV1FqX3N4Q0htMzhaUHktNnFCZWI3TE4talVaOWFPMkRNYndBSnU4emV2YjV6STBLalM0TUdsR2ZDVE51WHgyeHZzUDdPSzhnanUwUW02blAtV1hETTZoX2c?oc=5",
-      "source": "Google News · Eventos tech · via FOX Sports",
-      "date": "2026-12-05T07:00:40.000Z"
-    },
-    {
-      "id": 23,
-      "title": "Quoting Lawrence Lessig",
-      "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
-      "source": "Simon Willison",
-      "date": "2026-12-05T06:14:18.000Z"
-    },
-    {
       "id": 24,
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "source": "OpenAI",
+      "date": "2026-12-05T09:00:00.000Z"
+    },
+    {
+      "id": 25,
+      "title": "Time spent on X up nearly 40% this year as rival apps stay flat",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQa3pDRjBMS2FCTElieDUtRkp5STF6dGVaWUZhcmJsSFBITmZUSlZ4djNfaDhOQzl0SV9LOW5LWnNuVEpBWWpOSlRNRlpoaldGR3otV05UM0NDMks0TFZXR3hrN3d6eTJJTDU1TFRYZVRta0YzU0hJd2dUanV0czBkNHBxQ0M2ZmQ2YnlN?oc=5",
+      "source": "a16z · via MLQ.ai",
+      "date": "2026-12-05T08:02:04.000Z"
+    },
+    {
+      "id": 26,
       "title": "[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
       "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
       "source": "Latent Space",
       "date": "2026-12-05T02:53:58.000Z"
     },
     {
-      "id": 25,
+      "id": 27,
       "title": "CoRe: Jointly Learning Contextual Representations for Understanding and Generation",
       "url": "https://machinelearning.apple.com/research/core-contextual-representations",
       "source": "Apple ML Research",
       "date": "2026-12-05T00:00:00.000Z"
-    },
-    {
-      "id": 26,
-      "title": "Introducing Chronos-3: Steering forecasts with natural language",
-      "url": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language",
-      "source": "Amazon Science",
-      "date": "2026-12-04T21:43:06.000Z"
-    },
-    {
-      "id": 27,
-      "title": "After the NSA's encryption warning, a former Navy cryptologist recommends upgrading key exchange before digital signatures",
-      "url": "https://venturebeat.com/security/after-the-nsas-encryption-warning-a-former-navy-cryptologist-recommends-upgrading-key-exchange-before-digital-signatures",
-      "source": "VentureBeat",
-      "date": "2026-12-04T21:13:57.000Z"
     },
     {
       "id": 28,

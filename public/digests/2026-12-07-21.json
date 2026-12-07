@@ -1,0 +1,529 @@
+{
+  "id": "2026-12-07-21",
+  "generatedAt": "2026-12-07T21:14:23.495Z",
+  "periodStart": "2026-12-05T21:14:23.495Z",
+  "periodEnd": "2026-12-07T21:14:23.495Z",
+  "title": "Titulares del 7 de diciembre",
+  "subtitle": "220 titulares de las últimas 48 horas, agrupados por categoría y sin resumen editorial.",
+  "sections": [
+    {
+      "topic": "IA",
+      "emoji": "🤖",
+      "category": "ai",
+      "summary": "Titulares recientes de ia. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "Qwen/Qwen4-35B-A3B",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "text": "Compact AI shows promise for real-time brain monitoring under general anesthesia",
+          "sources": [
+            6
+          ]
+        },
+        {
+          "text": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+          "sources": [
+            17
+          ]
+        },
+        {
+          "text": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+          "sources": [
+            18
+          ]
+        },
+        {
+          "text": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
+          "sources": [
+            30
+          ]
+        },
+        {
+          "text": "When Continuous Latent Reasoning Fails: A Controlled Study of Representation Collapse",
+          "sources": [
+            31
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Labs IA",
+      "emoji": "🧪",
+      "category": "labs",
+      "summary": "Titulares recientes de labs ia. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "Can coding agents accelerate social science?",
+          "sources": [
+            7
+          ]
+        },
+        {
+          "text": "Perplexity AI Stock & IPO Date (Dec. 2026): $20B–$30B Valuation, $1B+ Revenue Run Rate & How to Invest",
+          "sources": [
+            13
+          ]
+        },
+        {
+          "text": "ReLeak: three zero-click chains in Microsoft 365 Copilot",
+          "sources": [
+            16
+          ]
+        },
+        {
+          "text": "Join Google and Kaggle’s new AI Evaluation Intensive",
+          "sources": [
+            19
+          ]
+        },
+        {
+          "text": "Cohere's Transcribe 2 puts free speech-to-text up against paid transcription APIs",
+          "sources": [
+            20
+          ]
+        },
+        {
+          "text": "Morocco holds talks with Mistral AI on Large Language Models and AI development",
+          "sources": [
+            22
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Startups",
+      "emoji": "🚀",
+      "category": "startups",
+      "summary": "Titulares recientes de startups. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "AI startup Viktor raises $100m Series B at $2bn valuation",
+          "sources": [
+            23
+          ]
+        },
+        {
+          "text": "Is America Ready for the Next War? | a16z, Saronic, Planet, Apex, Saronic, Booz Allen & more..｜Sourcery",
+          "sources": [
+            25
+          ]
+        },
+        {
+          "text": "Dimble",
+          "sources": [
+            32
+          ]
+        },
+        {
+          "text": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+          "sources": [
+            34
+          ]
+        },
+        {
+          "text": "Startups de Latam captan US$235M en noviembre de 2026",
+          "sources": [
+            35
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Negocios",
+      "emoji": "💼",
+      "category": "business",
+      "summary": "Titulares recientes de negocios. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "SpaceX and Tesla terminate merger talks after valuation clash",
+          "sources": [
+            4
+          ]
+        },
+        {
+          "text": "Suno wants to redefine what counts as AI-generated music with new label",
+          "sources": [
+            9
+          ]
+        },
+        {
+          "text": "China ha entregado un barco con seis velas que parecen chimeneas. Es una forma muy ingeniosa de aprovechar el viento",
+          "sources": [
+            15
+          ]
+        },
+        {
+          "text": "Las películas más decepcionantes de 2026",
+          "sources": [
+            21
+          ]
+        },
+        {
+          "text": "Córdoba Startup Monitor 2026: el ecosistema tecnológico crece en empleo, facturación y adopción de inteligencia artificial",
+          "sources": [
+            24
+          ]
+        },
+        {
+          "text": "Notion’s AI pivot is alienating the users who made it popular",
+          "sources": [
+            26
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Eventos",
+      "emoji": "📅",
+      "category": "events",
+      "summary": "Titulares recientes de eventos. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "The AI Summit: Different Strokes For (Us Legal) Folks",
+          "sources": [
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Tech",
+      "emoji": "💻",
+      "category": "tech",
+      "summary": "Titulares recientes de tech. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "The Fitbit Edge will now automatically turn off its screen when you’re asleep",
+          "sources": [
+            3
+          ]
+        },
+        {
+          "text": "Fujitsu's new LLM architecture promises 10x speedup for context-heavy tasks",
+          "sources": [
+            5
+          ]
+        },
+        {
+          "text": "JD Vance says Jensen Huang was told he isn't under DOJ investigation, \"and he hasn't been\", and Huang's testimony shows Congress should tighten export controls (Kevin Breuninger/CNBC)",
+          "sources": [
+            10
+          ]
+        },
+        {
+          "text": "Last week's DoorDash data breach reportedly impacted more than 273 million people",
+          "sources": [
+            11
+          ]
+        },
+        {
+          "text": "Trump’s DOJ Has Been Cagey About Its Controversial TikTok Deal for Months",
+          "sources": [
+            12
+          ]
+        },
+        {
+          "text": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
+          "sources": [
+            14
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Comunidad",
+      "emoji": "💬",
+      "category": "community",
+      "summary": "Titulares recientes de comunidad. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "Google is launching its first major software update for the lightweight Fitbit Edge. www.theverge.com/gadgets/1051...",
+          "sources": [
+            2
+          ]
+        },
+        {
+          "text": "Reuse, Recreate, or Clone? Give Each Browser AI Task the Right Session",
+          "sources": [
+            27
+          ]
+        },
+        {
+          "text": "Import AI 484: Semi-autonomous AI research; Google&#8217;s cell LLM; and a love letter for an AI",
+          "sources": [
+            28
+          ]
+        },
+        {
+          "text": "LLM UI Smells & How to Avoid Them",
+          "sources": [
+            29
+          ]
+        },
+        {
+          "text": "The Case for AI Systems Engineering",
+          "sources": [
+            33
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Qwen/Qwen4-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "source": "Hugging Face · Modelos",
+      "date": "2026-12-07T21:14:24.279Z"
+    },
+    {
+      "id": 2,
+      "title": "Google is launching its first major software update for the lightweight Fitbit Edge. www.theverge.com/gadgets/1051...",
+      "url": "https://bsky.app/profile/theverge.com/post/3n44an5a7fu25",
+      "source": "The Verge en Bluesky · via The Verge",
+      "date": "2026-12-07T21:10:01.079Z"
+    },
+    {
+      "id": 3,
+      "title": "The Fitbit Edge will now automatically turn off its screen when you’re asleep",
+      "url": "https://www.theverge.com/gadgets/1051572/fitbit-edge-auto-bedtime-mode-update",
+      "source": "The Verge",
+      "date": "2026-12-07T21:06:34.000Z"
+    },
+    {
+      "id": 4,
+      "title": "SpaceX and Tesla terminate merger talks after valuation clash",
+      "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
+      "source": "CNBC Tech",
+      "date": "2026-12-07T21:04:23.000Z"
+    },
+    {
+      "id": 5,
+      "title": "Fujitsu's new LLM architecture promises 10x speedup for context-heavy tasks",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/07/fujitsus-new-llm-architecture-promises-10x-speedup-for-context-heavy-tasks/5315120",
+      "source": "The Register",
+      "date": "2026-12-07T20:36:00.000Z"
+    },
+    {
+      "id": 6,
+      "title": "Compact AI shows promise for real-time brain monitoring under general anesthesia",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1tQ05hcDNHT0RvczlIZDE4UzBSaHJHRGxzQzlnQzk1N2FJcGFObGltRm5ma0FjRzlXWG8wM3dqYWhJaWVvTVozYTJHdzQyM2hqUDhkWERMSm0zZW5UUVAtQlV4cWRtektIa2sxVDZDYklHcTIxa3hSODR2NmcwUQ?oc=5",
+      "source": "Google News · IA · via Medical Xpress",
+      "date": "2026-12-07T20:30:01.000Z"
+    },
+    {
+      "id": 7,
+      "title": "Can coding agents accelerate social science?",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9vOU9uZFo5SmlPNk8xSElwMmlvNkJocGRtNFZZdmYwYUc2OTd2R01PeWZDenZKcWQ5ZFl3eFZpQm9YV3dOeEVWTnVya1pRZW9tMkt4ZTRsbDRxdlJlWFpfRFZ6Zw?oc=5",
+      "source": "Anthropic · via Anthropic",
+      "date": "2026-12-07T20:15:35.000Z"
+    },
+    {
+      "id": 8,
+      "title": "The AI Summit: Different Strokes For (Us Legal) Folks",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWEtkTzFpbWdOSHBFZkV6MXZqVU5ocmdxZlVuWmRiOFZCem5xV2daclV2WlpCekFNZ1c1WGQwclBrZVZYV29pSVo3ZFJvR0k3ejZiVGFrSFNwSmVQS0Rudzg3VVlkUk1MbXIwNU4tbGg4MkFKV0wwVTVXZ19Ha2xhRi1kdUFkN1RxcmI0?oc=5",
+      "source": "Google News · Eventos tech · via Above the Law",
+      "date": "2026-12-07T20:14:00.000Z"
+    },
+    {
+      "id": 9,
+      "title": "Suno wants to redefine what counts as AI-generated music with new label",
+      "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+      "source": "TechCrunch",
+      "date": "2026-12-07T20:00:00.000Z"
+    },
+    {
+      "id": 10,
+      "title": "JD Vance says Jensen Huang was told he isn't under DOJ investigation, \"and he hasn't been\", and Huang's testimony shows Congress should tighten export controls (Kevin Breuninger/CNBC)",
+      "url": "https://www.techmeme.com/261207/p55#a261207p55",
+      "source": "Techmeme",
+      "date": "2026-12-07T19:50:00.000Z"
+    },
+    {
+      "id": 11,
+      "title": "Last week's DoorDash data breach reportedly impacted more than 273 million people",
+      "url": "https://www.engadget.com/2338477/last-weeks-doordash-data-breach-reportedly-impacted-more-than-273-million-people/",
+      "source": "Engadget",
+      "date": "2026-12-07T19:46:55.000Z"
+    },
+    {
+      "id": 12,
+      "title": "Trump’s DOJ Has Been Cagey About Its Controversial TikTok Deal for Months",
+      "url": "https://www.wired.com/story/trumps-doj-has-been-cagey-about-its-controversial-tiktok-deal-for-months/",
+      "source": "Wired",
+      "date": "2026-12-07T19:39:53.000Z"
+    },
+    {
+      "id": 13,
+      "title": "Perplexity AI Stock & IPO Date (Dec. 2026): $20B–$30B Valuation, $1B+ Revenue Run Rate & How to Invest",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE12aFNlc1pDaXdWeHpwalpwMm8xWE10ME5jbXJBbF9lcjg2M3ZtNlJQQXJWQVJ0dG8ycXJzSEQxYnFzZ1FHWHBHOEstWVQ5V1Q3OW40VVFJUGNIMi1nc1NWanJkdzJMY0V6b1hLNERZcU1tOTVteVE?oc=5",
+      "source": "Perplexity · via theoptimist.news",
+      "date": "2026-12-07T19:37:02.000Z"
+    },
+    {
+      "id": 14,
+      "title": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
+      "url": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/",
+      "source": "Ars Technica",
+      "date": "2026-12-07T19:02:43.000Z"
+    },
+    {
+      "id": 15,
+      "title": "China ha entregado un barco con seis velas que parecen chimeneas. Es una forma muy ingeniosa de aprovechar el viento",
+      "url": "https://www.xataka.com/movilidad/china-ha-entregado-barco-seis-velas-que-parecen-chimeneas-forma-muy-ingeniosa-aprovechar-viento",
+      "source": "Xataka",
+      "date": "2026-12-07T19:00:24.000Z"
+    },
+    {
+      "id": 16,
+      "title": "ReLeak: three zero-click chains in Microsoft 365 Copilot",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbmlBOW1zbEdTaXIybjdtREZ5U1FsSVlxX2FzY2RSQWlaZnBJSzVuYk5KNjdSQ0xGMHllVnlrTzZ5dE9iY2tDbml0endOWkJFcTMzZEkxWW1md0d3bGxMS0FZenFkc21pcnR0S2NFaE1QLXNlMlQxMHdOUHA0MFR6MnpGMUVRUTY4bzZlZkhB?oc=5",
+      "source": "Microsoft AI · via OrcaRouter",
+      "date": "2026-12-07T18:50:22.000Z"
+    },
+    {
+      "id": 17,
+      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+      "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+      "source": "MIT Technology Review",
+      "date": "2026-12-07T18:28:21.000Z"
+    },
+    {
+      "id": 18,
+      "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+      "source": "The Verge AI",
+      "date": "2026-12-07T18:26:12.000Z"
+    },
+    {
+      "id": 19,
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "source": "Google AI",
+      "date": "2026-12-07T18:00:00.000Z"
+    },
+    {
+      "id": 20,
+      "title": "Cohere's Transcribe 2 puts free speech-to-text up against paid transcription APIs",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdDFXbWlsSXdTRUFzaWF6cGl2Sy01eWtxbmpBY0k2a19pUW90cklZckhJVnZmT2F3SmRnR0otLTBlcXRkcFRRR2F1RWlxS2wxb3dvd3hIeHFULTM0eXpLeC1WREgzTXVaWnU1eHZyZFlJemlkZFdvT0tfeUlCU0VnTC1VM0k0MW10VVVkTkh5UHFia3pPVmFaM2lJMGFIazhLdWJpRk56dlJxTG1U?oc=5",
+      "source": "Cohere · via Startup Fortune",
+      "date": "2026-12-07T17:18:31.000Z"
+    },
+    {
+      "id": 21,
+      "title": "Las películas más decepcionantes de 2026",
+      "url": "https://hipertextual.com/cine-television/las-peliculas-mas-decepcionantes-de-2026/",
+      "source": "Hipertextual",
+      "date": "2026-12-07T17:00:00.000Z"
+    },
+    {
+      "id": 22,
+      "title": "Morocco holds talks with Mistral AI on Large Language Models and AI development",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeG9nS0FjS1F5TlFEUjUyMlpNMEJ6TkxjT0g1NllIZ0NPM2pUODBYdHlxYXdnNzFSZnJmV2ZMakUtbkEtTHU4WkF2cXNyM0RXQjdrOE5UV242OV8ySDk3SE1jRzFfWHdZaEc3SUlwcndzZXFfcDBYaVphbGNaUVdSNF9TNHZBTTVtdmJtMldmU0xVNDQzTTYxSkM4Y2dXQmh6cW4yVXpIaDltMEpoWWxGOThQMVo4RFF3VlE?oc=5",
+      "source": "Mistral AI · via Tech Review Africa",
+      "date": "2026-12-07T16:58:32.000Z"
+    },
+    {
+      "id": 23,
+      "title": "AI startup Viktor raises $100m Series B at $2bn valuation",
+      "url": "https://sifted.eu/articles/viktor-ai-startup-funding-round/",
+      "source": "Sifted",
+      "date": "2026-12-07T16:55:35.000Z"
+    },
+    {
+      "id": 24,
+      "title": "Córdoba Startup Monitor 2026: el ecosistema tecnológico crece en empleo, facturación y adopción de inteligencia artificial",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA4SmhZbXJLZUhidEdBeVdIZmY5LWZaTllUSVBxNVVpUENlaGdWdmFxS1lXZDY1NW8yZnJTeXpGdk9Ocl9XZUthNDVxMFN5Tjd3aUdJcG5NS3FzODNtWVRiQXhn?oc=5",
+      "source": "Google News · Tecnología (ES) · via Municipalidad de Córdoba.",
+      "date": "2026-12-07T16:32:15.000Z"
+    },
+    {
+      "id": 25,
+      "title": "Is America Ready for the Next War? | a16z, Saronic, Planet, Apex, Saronic, Booz Allen & more..｜Sourcery",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9GR29Ec0lfZHdVV205eVNBalpRNW9tNUhwN1haMC1fcHdCODAwTnpRX0xEbUNUT19NWVVXTnFtMXZFYVlaaUNHUS1wOWZ2d0JMWURzVDlYMmpGLVMza2sw?oc=5",
+      "source": "a16z · via finance.biggo.com",
+      "date": "2026-12-07T16:25:28.000Z"
+    },
+    {
+      "id": 26,
+      "title": "Notion’s AI pivot is alienating the users who made it popular",
+      "url": "https://www.fastcompany.com/91654035/notions-ai-pivot-is-alienating-the-users-who-made-it-popular?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
+      "source": "Fast Company Tech",
+      "date": "2026-12-07T15:42:14.000Z"
+    },
+    {
+      "id": 27,
+      "title": "Reuse, Recreate, or Clone? Give Each Browser AI Task the Right Session",
+      "url": "https://dev.to/gde/reuse-recreate-or-clone-give-each-browser-ai-task-the-right-session-5a5k",
+      "source": "dev.to · IA · via Raju Dandigam",
+      "date": "2026-12-07T14:55:00.000Z"
+    },
+    {
+      "id": 28,
+      "title": "Import AI 484: Semi-autonomous AI research; Google&#8217;s cell LLM; and a love letter for an AI",
+      "url": "https://jack-clark.net/2026/12/07/import-ai-484-semi-autonomous-ai-research-googles-cell-llm-and-a-love-letter-for-an-ai/",
+      "source": "Import AI",
+      "date": "2026-12-07T14:02:45.000Z"
+    },
+    {
+      "id": 29,
+      "title": "LLM UI Smells & How to Avoid Them",
+      "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+      "source": "Simon Willison",
+      "date": "2026-12-07T05:33:18.000Z"
+    },
+    {
+      "id": 30,
+      "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
+      "url": "https://arxiv.org/abs/2612.06323",
+      "source": "arXiv cs.AI",
+      "date": "2026-12-07T05:00:00.000Z"
+    },
+    {
+      "id": 31,
+      "title": "When Continuous Latent Reasoning Fails: A Controlled Study of Representation Collapse",
+      "url": "https://arxiv.org/abs/2612.06444",
+      "source": "arXiv cs.CL",
+      "date": "2026-12-07T05:00:00.000Z"
+    },
+    {
+      "id": 32,
+      "title": "Dimble",
+      "url": "https://www.producthunt.com/products/dimble",
+      "source": "Product Hunt",
+      "date": "2026-12-07T01:27:28.000Z"
+    },
+    {
+      "id": 33,
+      "title": "The Case for AI Systems Engineering",
+      "url": "https://latent.space/p/aisys/",
+      "source": "Latent Space",
+      "date": "2026-12-06T21:52:58.000Z"
+    },
+    {
+      "id": 34,
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "source": "TechCrunch Startups",
+      "date": "2026-12-06T21:42:49.000Z"
+    },
+    {
+      "id": 35,
+      "title": "Startups de Latam captan US$235M en noviembre de 2026",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOU2hFTmJsN3pmRFpQQXZzaV9xeW5KTHpOVWs0NGJKSXA3T0JWeHhHNXEzR2tVclFRMFRKZTZNcHFzLUdpMV9sU0tPdzZxcUEyREFtVkRVOGFMa3NsWGhKMG9UVVpDcDJGekZMVkZzUU1HQS1MbzlrakhWQTJpNk9TWFBJbm9Ld2hEOVA4?oc=5",
+      "source": "Startups LatAm · via El Ecosistema Startup",
+      "date": "2026-12-06T16:51:44.000Z"
+    }
+  ],
+  "stats": {
+    "posts": 220,
+    "sourcesOk": 63,
+    "sourcesFailed": 0
+  },
+  "generator": "headlines"
+}

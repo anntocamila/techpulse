@@ -1,10 +1,10 @@
 {
-  "id": "2026-12-07-01",
-  "generatedAt": "2026-12-07T01:39:30.960Z",
-  "periodStart": "2026-12-05T01:39:30.960Z",
-  "periodEnd": "2026-12-07T01:39:30.960Z",
+  "id": "2026-12-07-21",
+  "generatedAt": "2026-12-07T21:14:23.495Z",
+  "periodStart": "2026-12-05T21:14:23.495Z",
+  "periodEnd": "2026-12-07T21:14:23.495Z",
   "title": "Titulares del 7 de diciembre",
-  "subtitle": "174 titulares de las últimas 48 horas, agrupados por categoría y sin resumen editorial.",
+  "subtitle": "220 titulares de las últimas 48 horas, agrupados por categoría y sin resumen editorial.",
   "sections": [
     {
       "topic": "IA",
@@ -19,15 +19,33 @@
           ]
         },
         {
-          "text": "OpenAI's Altman says US government to oversee cryptography",
+          "text": "Compact AI shows promise for real-time brain monitoring under general anesthesia",
           "sources": [
-            4
+            6
           ]
         },
         {
-          "text": "Apple could build an App Store for AI agents",
+          "text": "AI’s cryptography scare exposed a communication problem that isn’t going away",
           "sources": [
-            21
+            17
+          ]
+        },
+        {
+          "text": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+          "sources": [
+            18
+          ]
+        },
+        {
+          "text": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
+          "sources": [
+            30
+          ]
+        },
+        {
+          "text": "When Continuous Latent Reasoning Fails: A Controlled Study of Representation Collapse",
+          "sources": [
+            31
           ]
         }
       ]
@@ -39,33 +57,39 @@
       "summary": "Titulares recientes de labs ia. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
       "items": [
         {
-          "text": "Musk Says Anthropic’s Founders Left OpenAI Because They “Didn’t Trust Sam Altman for Good Reason.” Microsoft Backs OpenAI",
+          "text": "Can coding agents accelerate social science?",
           "sources": [
-            15
+            7
           ]
         },
         {
-          "text": "Google’s New AI Models Are Powering Its Return as a Rival to Anthropic and OpenAI",
+          "text": "Perplexity AI Stock & IPO Date (Dec. 2026): $20B–$30B Valuation, $1B+ Revenue Run Rate & How to Invest",
+          "sources": [
+            13
+          ]
+        },
+        {
+          "text": "ReLeak: three zero-click chains in Microsoft 365 Copilot",
+          "sources": [
+            16
+          ]
+        },
+        {
+          "text": "Join Google and Kaggle’s new AI Evaluation Intensive",
+          "sources": [
+            19
+          ]
+        },
+        {
+          "text": "Cohere's Transcribe 2 puts free speech-to-text up against paid transcription APIs",
+          "sources": [
+            20
+          ]
+        },
+        {
+          "text": "Morocco holds talks with Mistral AI on Large Language Models and AI development",
           "sources": [
             22
-          ]
-        },
-        {
-          "text": "Aravind Srinivas AI brief",
-          "sources": [
-            23
-          ]
-        },
-        {
-          "text": "Musk, xAI ignored warnings that Grok could generate sexual images of children, lawsuit alleges",
-          "sources": [
-            27
-          ]
-        },
-        {
-          "text": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-          "sources": [
-            29
           ]
         }
       ]
@@ -77,27 +101,33 @@
       "summary": "Titulares recientes de startups. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
       "items": [
         {
-          "text": "OpenAI CEO Sam Altman Seeks Limits on AI Development Speed",
+          "text": "AI startup Viktor raises $100m Series B at $2bn valuation",
           "sources": [
-            3
+            23
+          ]
+        },
+        {
+          "text": "Is America Ready for the Next War? | a16z, Saronic, Planet, Apex, Saronic, Booz Allen & more..｜Sourcery",
+          "sources": [
+            25
+          ]
+        },
+        {
+          "text": "Dimble",
+          "sources": [
+            32
           ]
         },
         {
           "text": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
           "sources": [
-            13
+            34
           ]
         },
         {
           "text": "Startups de Latam captan US$235M en noviembre de 2026",
           "sources": [
-            26
-          ]
-        },
-        {
-          "text": "Spyfolio",
-          "sources": [
-            28
+            35
           ]
         }
       ]
@@ -109,39 +139,39 @@
       "summary": "Titulares recientes de negocios. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
       "items": [
         {
-          "text": "México regulará la IA en 2027: foros y qué implica",
+          "text": "SpaceX and Tesla terminate merger talks after valuation clash",
+          "sources": [
+            4
+          ]
+        },
+        {
+          "text": "Suno wants to redefine what counts as AI-generated music with new label",
           "sources": [
             9
           ]
         },
         {
-          "text": "One confidently wrong answer can drive employees away from AI. Here’s how a VC firm built its Claude integration around that risk",
+          "text": "China ha entregado un barco con seis velas que parecen chimeneas. Es una forma muy ingeniosa de aprovechar el viento",
           "sources": [
-            10
+            15
           ]
         },
         {
-          "text": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+          "text": "Las películas más decepcionantes de 2026",
           "sources": [
-            16
+            21
           ]
         },
         {
-          "text": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
+          "text": "Córdoba Startup Monitor 2026: el ecosistema tecnológico crece en empleo, facturación y adopción de inteligencia artificial",
           "sources": [
-            18
+            24
           ]
         },
         {
-          "text": "Imaginábamos a los robots humanoides trabajando en fábricas. Su mercado está creciendo en tiendas y parques temáticos",
+          "text": "Notion’s AI pivot is alienating the users who made it popular",
           "sources": [
-            20
-          ]
-        },
-        {
-          "text": "Todo lo que debes recordar antes de ver el final de la saga ‘Dune’",
-          "sources": [
-            25
+            26
           ]
         }
       ]
@@ -153,9 +183,9 @@
       "summary": "Titulares recientes de eventos. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
       "items": [
         {
-          "text": "SAU women fall to Arkansas Tech in conference matchup",
+          "text": "The AI Summit: Different Strokes For (Us Legal) Folks",
           "sources": [
-            17
+            8
           ]
         }
       ]
@@ -167,39 +197,39 @@
       "summary": "Titulares recientes de tech. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
       "items": [
         {
-          "text": "Why it's important to change your PC's thermal paste (and how to know it's time)",
+          "text": "The Fitbit Edge will now automatically turn off its screen when you’re asleep",
           "sources": [
-            2
+            3
           ]
         },
         {
-          "text": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
+          "text": "Fujitsu's new LLM architecture promises 10x speedup for context-heavy tasks",
           "sources": [
-            6
+            5
           ]
         },
         {
-          "text": "Filing: China's Moore Threads delivered 20K GPUs for an AI training cluster, its largest such batch; the unnamed customer says the cluster is powered on (Bloomberg)",
+          "text": "JD Vance says Jensen Huang was told he isn't under DOJ investigation, \"and he hasn't been\", and Huang's testimony shows Congress should tighten export controls (Kevin Breuninger/CNBC)",
           "sources": [
-            7
+            10
           ]
         },
         {
-          "text": "Infosys founder says not hiring entry-level staff due to AI is a business-killer",
+          "text": "Last week's DoorDash data breach reportedly impacted more than 273 million people",
           "sources": [
-            8
+            11
           ]
         },
         {
-          "text": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+          "text": "Trump’s DOJ Has Been Cagey About Its Controversial TikTok Deal for Months",
           "sources": [
-            19
+            12
           ]
         },
         {
-          "text": "Prime Video drops Vought Rising trailer at CCXP Brazil",
+          "text": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
           "sources": [
-            24
+            14
           ]
         }
       ]
@@ -211,27 +241,33 @@
       "summary": "Titulares recientes de comunidad. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
       "items": [
         {
-          "text": "The $400 million settlement over accusations of violating childrens’ privacy was used to fund Trump’s DC makeover. www.theverge.com/polic…",
+          "text": "Google is launching its first major software update for the lightweight Fitbit Edge. www.theverge.com/gadgets/1051...",
           "sources": [
-            5
+            2
           ]
         },
         {
-          "text": "Build a Production E-Commerce AI Agent with MCP, Claude, and AWS Strands",
+          "text": "Reuse, Recreate, or Clone? Give Each Browser AI Task the Right Session",
           "sources": [
-            11
+            27
+          ]
+        },
+        {
+          "text": "Import AI 484: Semi-autonomous AI research; Google&#8217;s cell LLM; and a love letter for an AI",
+          "sources": [
+            28
+          ]
+        },
+        {
+          "text": "LLM UI Smells & How to Avoid Them",
+          "sources": [
+            29
           ]
         },
         {
           "text": "The Case for AI Systems Engineering",
           "sources": [
-            12
-          ]
-        },
-        {
-          "text": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
-          "sources": [
-            14
+            33
           ]
         }
       ]
@@ -243,209 +279,251 @@
       "title": "Qwen/Qwen4-35B-A3B",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "source": "Hugging Face · Modelos",
-      "date": "2026-12-07T01:39:31.799Z"
+      "date": "2026-12-07T21:14:24.279Z"
     },
     {
       "id": 2,
-      "title": "Why it's important to change your PC's thermal paste (and how to know it's time)",
-      "url": "https://www.engadget.com/2335099/why-its-important-to-change-pc-thermal-paste/",
-      "source": "Engadget",
-      "date": "2026-12-07T01:30:00.000Z"
+      "title": "Google is launching its first major software update for the lightweight Fitbit Edge. www.theverge.com/gadgets/1051...",
+      "url": "https://bsky.app/profile/theverge.com/post/3n44an5a7fu25",
+      "source": "The Verge en Bluesky · via The Verge",
+      "date": "2026-12-07T21:10:01.079Z"
     },
     {
       "id": 3,
-      "title": "OpenAI CEO Sam Altman Seeks Limits on AI Development Speed",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZC1mQWFKWGlUbjA4ZVRtRERNVEFoX3JoNmNGc3NNZ20tM2tBNS1NaDFXNlU5MTVFM3o3eDBsU3lRaFl4S0J6ZFBuNXFzQ29XZVQyczAyUmJJX3BoYUw3S0pBWFhkUm5oVS1XMnNyeGNPYm1lX3hpUXh6YmQyQXFNaVJmUHlGdExw?oc=5",
-      "source": "a16z · via 조선일보",
-      "date": "2026-12-07T01:24:06.000Z"
+      "title": "The Fitbit Edge will now automatically turn off its screen when you’re asleep",
+      "url": "https://www.theverge.com/gadgets/1051572/fitbit-edge-auto-bedtime-mode-update",
+      "source": "The Verge",
+      "date": "2026-12-07T21:06:34.000Z"
     },
     {
       "id": 4,
-      "title": "OpenAI's Altman says US government to oversee cryptography",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5zeUpFbk81NFRfQ29kRjdfQnlBc2pDdEpjM1VuNkp4NWtSODdieDVhbGcwTndmaDcxR2czblhacFhlZm9kdHpEV3RsVzZKU2JweC1pSnpiaWRfeWZxSVU4ZjRTT1hzQ0gyajNhd1NBNk9UZ1lLWldQeWctekdvMlE?oc=5",
-      "source": "Google News · IA · via Yahoo News Singapore",
-      "date": "2026-12-07T01:24:00.000Z"
+      "title": "SpaceX and Tesla terminate merger talks after valuation clash",
+      "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
+      "source": "CNBC Tech",
+      "date": "2026-12-07T21:04:23.000Z"
     },
     {
       "id": 5,
-      "title": "The $400 million settlement over accusations of violating childrens’ privacy was used to fund Trump’s DC makeover. www.theverge.com/polic…",
-      "url": "https://bsky.app/profile/theverge.com/post/3n425n5uwcw2k",
-      "source": "The Verge en Bluesky · via The Verge",
-      "date": "2026-12-07T01:11:00.801Z"
+      "title": "Fujitsu's new LLM architecture promises 10x speedup for context-heavy tasks",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/07/fujitsus-new-llm-architecture-promises-10x-speedup-for-context-heavy-tasks/5315120",
+      "source": "The Register",
+      "date": "2026-12-07T20:36:00.000Z"
     },
     {
       "id": 6,
-      "title": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
-      "url": "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover",
-      "source": "The Verge",
-      "date": "2026-12-07T01:05:21.000Z"
+      "title": "Compact AI shows promise for real-time brain monitoring under general anesthesia",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1tQ05hcDNHT0RvczlIZDE4UzBSaHJHRGxzQzlnQzk1N2FJcGFObGltRm5ma0FjRzlXWG8wM3dqYWhJaWVvTVozYTJHdzQyM2hqUDhkWERMSm0zZW5UUVAtQlV4cWRtektIa2sxVDZDYklHcTIxa3hSODR2NmcwUQ?oc=5",
+      "source": "Google News · IA · via Medical Xpress",
+      "date": "2026-12-07T20:30:01.000Z"
     },
     {
       "id": 7,
-      "title": "Filing: China's Moore Threads delivered 20K GPUs for an AI training cluster, its largest such batch; the unnamed customer says the cluster is powered on (Bloomberg)",
-      "url": "https://www.techmeme.com/261206/p15#a261206p15",
-      "source": "Techmeme",
-      "date": "2026-12-07T00:55:02.000Z"
+      "title": "Can coding agents accelerate social science?",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9vOU9uZFo5SmlPNk8xSElwMmlvNkJocGRtNFZZdmYwYUc2OTd2R01PeWZDenZKcWQ5ZFl3eFZpQm9YV3dOeEVWTnVya1pRZW9tMkt4ZTRsbDRxdlJlWFpfRFZ6Zw?oc=5",
+      "source": "Anthropic · via Anthropic",
+      "date": "2026-12-07T20:15:35.000Z"
     },
     {
       "id": 8,
-      "title": "Infosys founder says not hiring entry-level staff due to AI is a business-killer",
-      "url": "https://www.theregister.com/channel/2026/12/07/infosys-founder-says-not-hiring-entry-level-staff-due-to-ai-is-a-business-killer/5314871",
-      "source": "The Register",
-      "date": "2026-12-07T00:32:33.000Z"
+      "title": "The AI Summit: Different Strokes For (Us Legal) Folks",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWEtkTzFpbWdOSHBFZkV6MXZqVU5ocmdxZlVuWmRiOFZCem5xV2daclV2WlpCekFNZ1c1WGQwclBrZVZYV29pSVo3ZFJvR0k3ejZiVGFrSFNwSmVQS0Rudzg3VVlkUk1MbXIwNU4tbGg4MkFKV0wwVTVXZ19Ha2xhRi1kdUFkN1RxcmI0?oc=5",
+      "source": "Google News · Eventos tech · via Above the Law",
+      "date": "2026-12-07T20:14:00.000Z"
     },
     {
       "id": 9,
-      "title": "México regulará la IA en 2027: foros y qué implica",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTXIzdXQ1WnQwbTREcXpFX1p1elZsdEZ6OV84ZHRNalhMWUZwc1F2TWFyWnJTNVZxM0tUY2V4S0ZVSUt2X3VEYXEyX0YwY1dRNERRNC0yWjZkaDh2bHpEd0hPZ25wZjk2Q2NRVC1waUxJMmxhU3JnSk5FU0EweWwwTXJEWWVlejdZRFE?oc=5",
-      "source": "Google News · Tecnología (ES) · via El Ecosistema Startup",
-      "date": "2026-12-06T23:54:24.000Z"
+      "title": "Suno wants to redefine what counts as AI-generated music with new label",
+      "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+      "source": "TechCrunch",
+      "date": "2026-12-07T20:00:00.000Z"
     },
     {
       "id": 10,
-      "title": "One confidently wrong answer can drive employees away from AI. Here’s how a VC firm built its Claude integration around that risk",
-      "url": "https://venturebeat.com/orchestration/one-confidently-wrong-answer-can-drive-employees-away-from-ai-heres-how-a-vc-firm-built-its-claude-integration-around-that-risk",
-      "source": "VentureBeat",
-      "date": "2026-12-06T23:00:00.000Z"
+      "title": "JD Vance says Jensen Huang was told he isn't under DOJ investigation, \"and he hasn't been\", and Huang's testimony shows Congress should tighten export controls (Kevin Breuninger/CNBC)",
+      "url": "https://www.techmeme.com/261207/p55#a261207p55",
+      "source": "Techmeme",
+      "date": "2026-12-07T19:50:00.000Z"
     },
     {
       "id": 11,
-      "title": "Build a Production E-Commerce AI Agent with MCP, Claude, and AWS Strands",
-      "url": "https://dev.to/aws-builders/build-a-production-e-commerce-ai-agent-with-mcp-claude-and-aws-strands-214e",
-      "source": "dev.to · IA · via Olha Piliaieva",
-      "date": "2026-12-06T22:54:52.000Z"
+      "title": "Last week's DoorDash data breach reportedly impacted more than 273 million people",
+      "url": "https://www.engadget.com/2338477/last-weeks-doordash-data-breach-reportedly-impacted-more-than-273-million-people/",
+      "source": "Engadget",
+      "date": "2026-12-07T19:46:55.000Z"
     },
     {
       "id": 12,
+      "title": "Trump’s DOJ Has Been Cagey About Its Controversial TikTok Deal for Months",
+      "url": "https://www.wired.com/story/trumps-doj-has-been-cagey-about-its-controversial-tiktok-deal-for-months/",
+      "source": "Wired",
+      "date": "2026-12-07T19:39:53.000Z"
+    },
+    {
+      "id": 13,
+      "title": "Perplexity AI Stock & IPO Date (Dec. 2026): $20B–$30B Valuation, $1B+ Revenue Run Rate & How to Invest",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE12aFNlc1pDaXdWeHpwalpwMm8xWE10ME5jbXJBbF9lcjg2M3ZtNlJQQXJWQVJ0dG8ycXJzSEQxYnFzZ1FHWHBHOEstWVQ5V1Q3OW40VVFJUGNIMi1nc1NWanJkdzJMY0V6b1hLNERZcU1tOTVteVE?oc=5",
+      "source": "Perplexity · via theoptimist.news",
+      "date": "2026-12-07T19:37:02.000Z"
+    },
+    {
+      "id": 14,
+      "title": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
+      "url": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/",
+      "source": "Ars Technica",
+      "date": "2026-12-07T19:02:43.000Z"
+    },
+    {
+      "id": 15,
+      "title": "China ha entregado un barco con seis velas que parecen chimeneas. Es una forma muy ingeniosa de aprovechar el viento",
+      "url": "https://www.xataka.com/movilidad/china-ha-entregado-barco-seis-velas-que-parecen-chimeneas-forma-muy-ingeniosa-aprovechar-viento",
+      "source": "Xataka",
+      "date": "2026-12-07T19:00:24.000Z"
+    },
+    {
+      "id": 16,
+      "title": "ReLeak: three zero-click chains in Microsoft 365 Copilot",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbmlBOW1zbEdTaXIybjdtREZ5U1FsSVlxX2FzY2RSQWlaZnBJSzVuYk5KNjdSQ0xGMHllVnlrTzZ5dE9iY2tDbml0endOWkJFcTMzZEkxWW1md0d3bGxMS0FZenFkc21pcnR0S2NFaE1QLXNlMlQxMHdOUHA0MFR6MnpGMUVRUTY4bzZlZkhB?oc=5",
+      "source": "Microsoft AI · via OrcaRouter",
+      "date": "2026-12-07T18:50:22.000Z"
+    },
+    {
+      "id": 17,
+      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+      "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+      "source": "MIT Technology Review",
+      "date": "2026-12-07T18:28:21.000Z"
+    },
+    {
+      "id": 18,
+      "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+      "source": "The Verge AI",
+      "date": "2026-12-07T18:26:12.000Z"
+    },
+    {
+      "id": 19,
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "source": "Google AI",
+      "date": "2026-12-07T18:00:00.000Z"
+    },
+    {
+      "id": 20,
+      "title": "Cohere's Transcribe 2 puts free speech-to-text up against paid transcription APIs",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdDFXbWlsSXdTRUFzaWF6cGl2Sy01eWtxbmpBY0k2a19pUW90cklZckhJVnZmT2F3SmRnR0otLTBlcXRkcFRRR2F1RWlxS2wxb3dvd3hIeHFULTM0eXpLeC1WREgzTXVaWnU1eHZyZFlJemlkZFdvT0tfeUlCU0VnTC1VM0k0MW10VVVkTkh5UHFia3pPVmFaM2lJMGFIazhLdWJpRk56dlJxTG1U?oc=5",
+      "source": "Cohere · via Startup Fortune",
+      "date": "2026-12-07T17:18:31.000Z"
+    },
+    {
+      "id": 21,
+      "title": "Las películas más decepcionantes de 2026",
+      "url": "https://hipertextual.com/cine-television/las-peliculas-mas-decepcionantes-de-2026/",
+      "source": "Hipertextual",
+      "date": "2026-12-07T17:00:00.000Z"
+    },
+    {
+      "id": 22,
+      "title": "Morocco holds talks with Mistral AI on Large Language Models and AI development",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeG9nS0FjS1F5TlFEUjUyMlpNMEJ6TkxjT0g1NllIZ0NPM2pUODBYdHlxYXdnNzFSZnJmV2ZMakUtbkEtTHU4WkF2cXNyM0RXQjdrOE5UV242OV8ySDk3SE1jRzFfWHdZaEc3SUlwcndzZXFfcDBYaVphbGNaUVdSNF9TNHZBTTVtdmJtMldmU0xVNDQzTTYxSkM4Y2dXQmh6cW4yVXpIaDltMEpoWWxGOThQMVo4RFF3VlE?oc=5",
+      "source": "Mistral AI · via Tech Review Africa",
+      "date": "2026-12-07T16:58:32.000Z"
+    },
+    {
+      "id": 23,
+      "title": "AI startup Viktor raises $100m Series B at $2bn valuation",
+      "url": "https://sifted.eu/articles/viktor-ai-startup-funding-round/",
+      "source": "Sifted",
+      "date": "2026-12-07T16:55:35.000Z"
+    },
+    {
+      "id": 24,
+      "title": "Córdoba Startup Monitor 2026: el ecosistema tecnológico crece en empleo, facturación y adopción de inteligencia artificial",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA4SmhZbXJLZUhidEdBeVdIZmY5LWZaTllUSVBxNVVpUENlaGdWdmFxS1lXZDY1NW8yZnJTeXpGdk9Ocl9XZUthNDVxMFN5Tjd3aUdJcG5NS3FzODNtWVRiQXhn?oc=5",
+      "source": "Google News · Tecnología (ES) · via Municipalidad de Córdoba.",
+      "date": "2026-12-07T16:32:15.000Z"
+    },
+    {
+      "id": 25,
+      "title": "Is America Ready for the Next War? | a16z, Saronic, Planet, Apex, Saronic, Booz Allen & more..｜Sourcery",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9GR29Ec0lfZHdVV205eVNBalpRNW9tNUhwN1haMC1fcHdCODAwTnpRX0xEbUNUT19NWVVXTnFtMXZFYVlaaUNHUS1wOWZ2d0JMWURzVDlYMmpGLVMza2sw?oc=5",
+      "source": "a16z · via finance.biggo.com",
+      "date": "2026-12-07T16:25:28.000Z"
+    },
+    {
+      "id": 26,
+      "title": "Notion’s AI pivot is alienating the users who made it popular",
+      "url": "https://www.fastcompany.com/91654035/notions-ai-pivot-is-alienating-the-users-who-made-it-popular?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
+      "source": "Fast Company Tech",
+      "date": "2026-12-07T15:42:14.000Z"
+    },
+    {
+      "id": 27,
+      "title": "Reuse, Recreate, or Clone? Give Each Browser AI Task the Right Session",
+      "url": "https://dev.to/gde/reuse-recreate-or-clone-give-each-browser-ai-task-the-right-session-5a5k",
+      "source": "dev.to · IA · via Raju Dandigam",
+      "date": "2026-12-07T14:55:00.000Z"
+    },
+    {
+      "id": 28,
+      "title": "Import AI 484: Semi-autonomous AI research; Google&#8217;s cell LLM; and a love letter for an AI",
+      "url": "https://jack-clark.net/2026/12/07/import-ai-484-semi-autonomous-ai-research-googles-cell-llm-and-a-love-letter-for-an-ai/",
+      "source": "Import AI",
+      "date": "2026-12-07T14:02:45.000Z"
+    },
+    {
+      "id": 29,
+      "title": "LLM UI Smells & How to Avoid Them",
+      "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+      "source": "Simon Willison",
+      "date": "2026-12-07T05:33:18.000Z"
+    },
+    {
+      "id": 30,
+      "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
+      "url": "https://arxiv.org/abs/2612.06323",
+      "source": "arXiv cs.AI",
+      "date": "2026-12-07T05:00:00.000Z"
+    },
+    {
+      "id": 31,
+      "title": "When Continuous Latent Reasoning Fails: A Controlled Study of Representation Collapse",
+      "url": "https://arxiv.org/abs/2612.06444",
+      "source": "arXiv cs.CL",
+      "date": "2026-12-07T05:00:00.000Z"
+    },
+    {
+      "id": 32,
+      "title": "Dimble",
+      "url": "https://www.producthunt.com/products/dimble",
+      "source": "Product Hunt",
+      "date": "2026-12-07T01:27:28.000Z"
+    },
+    {
+      "id": 33,
       "title": "The Case for AI Systems Engineering",
       "url": "https://latent.space/p/aisys/",
       "source": "Latent Space",
       "date": "2026-12-06T21:52:58.000Z"
     },
     {
-      "id": 13,
+      "id": 34,
       "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
       "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
       "source": "TechCrunch Startups",
       "date": "2026-12-06T21:42:49.000Z"
     },
     {
-      "id": 14,
-      "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
-      "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
-      "source": "Simon Willison",
-      "date": "2026-12-06T21:40:29.000Z"
-    },
-    {
-      "id": 15,
-      "title": "Musk Says Anthropic’s Founders Left OpenAI Because They “Didn’t Trust Sam Altman for Good Reason.” Microsoft Backs OpenAI",
-      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNVzJFZ3JFTzRMbDRUWHpWcmMydjdUaHpZZ1M3V29uOWJDUHpTYndwWElveU0zSHJCOGRnZHp2eng3bE9vQXhUMlBMMGJCbnAtQ3FxdVdJazV4Vk41N1pDZE5qdG1Xdk00Q3hYMjFjN0pNcUt5cFBmOG5YUUJXR045ckpCX3NISWF4aFkxbVBocDlYbHRrTVIzaVFyZ0RqUE5lSm5ReDgwRGFWSW9McXFnaWo1cnJ3YjJZeWJ2WVJXaHNBQk9MVVVfQ1RXLVdlRU93aHRWWHlGa2MyMncybExXWGotUDB2NTRzRjI5eE1VaEVrOGlVZm9aMHB2WmkyYmVuU1R1QldCRy1lR1lWRWhYZA?oc=5",
-      "source": "Microsoft AI · via TIKR.com",
-      "date": "2026-12-06T21:29:20.000Z"
-    },
-    {
-      "id": 16,
-      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
-      "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
-      "source": "TechCrunch",
-      "date": "2026-12-06T21:03:40.000Z"
-    },
-    {
-      "id": 17,
-      "title": "SAU women fall to Arkansas Tech in conference matchup",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdlRrOFZQMFdSTDhOOG82Mm85UThuMC1mSHVBYUs0bEdMeVZ1TlV2R0NVTC0wZ0FMZ2lNRGJGSGk5Y0FyN2p6X1RHTVFxcXl6QmhmN0t0TE5RcTF3YkdpMzROUzU3VmJtenN5WjRGUmNfTHZIbEFSVVVRaTZ4YjdYdTdSZ1p1X3JoYThkNFMwME81a0NDU2ZaVlRwd1Zpakk?oc=5",
-      "source": "Google News · Eventos tech · via Magnolia Banner News",
-      "date": "2026-12-06T21:00:00.000Z"
-    },
-    {
-      "id": 18,
-      "title": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
-      "url": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html",
-      "source": "CNBC Tech",
-      "date": "2026-12-06T20:23:06.000Z"
-    },
-    {
-      "id": 19,
-      "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
-      "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
-      "source": "Hacker News",
-      "date": "2026-12-06T20:21:36.000Z"
-    },
-    {
-      "id": 20,
-      "title": "Imaginábamos a los robots humanoides trabajando en fábricas. Su mercado está creciendo en tiendas y parques temáticos",
-      "url": "https://www.xataka.com/robotica-e-ia/imaginabamos-a-robots-humanoides-trabajando-fabricas-su-mercado-esta-creciendo-tiendas-parques-tematicos",
-      "source": "Xataka",
-      "date": "2026-12-06T20:00:23.000Z"
-    },
-    {
-      "id": 21,
-      "title": "Apple could build an App Store for AI agents",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
-      "source": "The Verge AI",
-      "date": "2026-12-06T19:11:59.000Z"
-    },
-    {
-      "id": 22,
-      "title": "Google’s New AI Models Are Powering Its Return as a Rival to Anthropic and OpenAI",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMVB3RUt1WDZJNm9MR1lXdFA5UTZFdTFwSFBSZnVRZ1loQTZwdnNRYUpFenk3QmJQR2RKem5sUDZGUWlCWHZiUFJzR3VyQnRtOGdHWUM5OThxaC1iTk5XRkpLOXh5TUNZckUwNXZ4NWV3LUpNZzViZHRELVk4Rk51TUo4SFEwRlB3Q19lUld1d1hEcVAzdks2OTVsUFhuelBNRVE?oc=5",
-      "source": "Anthropic · via The Information",
-      "date": "2026-12-06T19:00:00.000Z"
-    },
-    {
-      "id": 23,
-      "title": "Aravind Srinivas AI brief",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB2eC1NZF9FLUFRckUzM3dqY0RRQlBNVFlVQWdsZG50WV9vWllGUHJmYkhfd2d1REJDTjMwa29lU1BKVnNXVFQ1MkE2bjk4Q1c0ZFJCXzhWRlRPbUJlemdvR2t1eGhUMmxtU0xpNm9n?oc=5",
-      "source": "Perplexity · via finance.biggo.com",
-      "date": "2026-12-06T18:41:25.000Z"
-    },
-    {
-      "id": 24,
-      "title": "Prime Video drops Vought Rising trailer at CCXP Brazil",
-      "url": "https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/",
-      "source": "Ars Technica",
-      "date": "2026-12-06T17:29:12.000Z"
-    },
-    {
-      "id": 25,
-      "title": "Todo lo que debes recordar antes de ver el final de la saga ‘Dune’",
-      "url": "https://hipertextual.com/cine-television/todo-lo-que-debes-recordar-antes-de-ver-el-final-de-la-saga-dune/",
-      "source": "Hipertextual",
-      "date": "2026-12-06T17:00:00.000Z"
-    },
-    {
-      "id": 26,
+      "id": 35,
       "title": "Startups de Latam captan US$235M en noviembre de 2026",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOU2hFTmJsN3pmRFpQQXZzaV9xeW5KTHpOVWs0NGJKSXA3T0JWeHhHNXEzR2tVclFRMFRKZTZNcHFzLUdpMV9sU0tPdzZxcUEyREFtVkRVOGFMa3NsWGhKMG9UVVpDcDJGekZMVkZzUU1HQS1MbzlrakhWQTJpNk9TWFBJbm9Ld2hEOVA4?oc=5",
       "source": "Startups LatAm · via El Ecosistema Startup",
       "date": "2026-12-06T16:51:44.000Z"
-    },
-    {
-      "id": 27,
-      "title": "Musk, xAI ignored warnings that Grok could generate sexual images of children, lawsuit alleges",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWl9SNmhSdTJFTlZJRUNpUklycXg5azFKNTR5cGVBbmdxbGdPUHJocXc1MFJ2aTEyQTJ4TjczVm8yeURWQXIxWGhFODV0aE8wdTVvZFNkdzVQeUlnYUxYX2RPaEVsMVBfTjRxLTJMcUgwTEhrUXE3c0VjTmJNZ1E3OGhKNWhudFNXSHdv?oc=5",
-      "source": "xAI · via The Cool Down",
-      "date": "2026-12-05T22:20:00.000Z"
-    },
-    {
-      "id": 28,
-      "title": "Spyfolio",
-      "url": "https://www.producthunt.com/products/spyfolio",
-      "source": "Product Hunt",
-      "date": "2026-12-05T21:10:38.000Z"
-    },
-    {
-      "id": 29,
-      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "source": "OpenAI",
-      "date": "2026-12-05T09:00:00.000Z"
     }
   ],
   "stats": {
-    "posts": 174,
-    "sourcesOk": 61,
-    "sourcesFailed": 2
+    "posts": 220,
+    "sourcesOk": 63,
+    "sourcesFailed": 0
   },
   "generator": "headlines"
 }

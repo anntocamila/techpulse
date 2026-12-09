@@ -1,5 +1,11 @@
 [
   {
+    "id": "2026-12-09-22",
+    "generatedAt": "2026-12-09T22:58:12.697Z",
+    "title": "Titulares del 9 de diciembre",
+    "generator": "headlines"
+  },
+  {
     "id": "2026-12-09-04",
     "generatedAt": "2026-12-09T04:29:10.880Z",
     "title": "Titulares del 9 de diciembre",
@@ -350,12 +356,6 @@
   {
     "id": "2026-11-06-23",
     "generatedAt": "2026-11-06T23:53:06.533Z",
-    "title": "Titulares del 6 de noviembre",
-    "generator": "headlines"
-  },
-  {
-    "id": "2026-11-06-15",
-    "generatedAt": "2026-11-06T15:30:14.324Z",
     "title": "Titulares del 6 de noviembre",
     "generator": "headlines"
   }

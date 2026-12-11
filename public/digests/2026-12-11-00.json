@@ -1,0 +1,503 @@
+{
+  "id": "2026-12-11-00",
+  "generatedAt": "2026-12-11T00:55:27.958Z",
+  "periodStart": "2026-12-09T00:55:27.958Z",
+  "periodEnd": "2026-12-11T00:55:27.958Z",
+  "title": "Titulares del 11 de diciembre",
+  "subtitle": "220 titulares de las últimas 48 horas, agrupados por categoría y sin resumen editorial.",
+  "sections": [
+    {
+      "topic": "IA",
+      "emoji": "🤖",
+      "category": "ai",
+      "summary": "Titulares recientes de ia. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "Qwen/Qwen4-35B-A3B",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "text": "Jensen Huang Pledges to Remake Nvidia’s Chip Business to Prevent Smuggling",
+          "sources": [
+            11
+          ]
+        },
+        {
+          "text": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
+          "sources": [
+            18
+          ]
+        },
+        {
+          "text": "The Download: An AI doomsday forecast and the end of gas stations",
+          "sources": [
+            31
+          ]
+        },
+        {
+          "text": "A Controlled Benchmark of NeuralSound and Moises for Two-Stem Music Source Separation",
+          "sources": [
+            32
+          ]
+        },
+        {
+          "text": "FineSum: Compact LLM Adaptation for Enterprise Issue Summarization and KB Retrieval",
+          "sources": [
+            33
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Labs IA",
+      "emoji": "🧪",
+      "category": "labs",
+      "summary": "Titulares recientes de labs ia. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "Anthropic’s Claude Duet AI agent for work leaves research preview and drops its waitlist",
+          "sources": [
+            14
+          ]
+        },
+        {
+          "text": "New Mexico Sues Musk, xAI Over Grok’s Chronic Alleged Child Porn Production",
+          "sources": [
+            16
+          ]
+        },
+        {
+          "text": "Macron’s European AI defense plan, explained",
+          "sources": [
+            17
+          ]
+        },
+        {
+          "text": "Formally verifying authorization decisions with Verus",
+          "sources": [
+            24
+          ]
+        },
+        {
+          "text": "The Open Data Behind Nemotron Models",
+          "sources": [
+            25
+          ]
+        },
+        {
+          "text": "Perplexity Adds Chromium Browser Control to Its Agent API",
+          "sources": [
+            26
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Startups",
+      "emoji": "🚀",
+      "category": "startups",
+      "summary": "Titulares recientes de startups. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "StrictlyVC’s going to the Googleplex: Join Astro Teller and Gideon Yu February 4",
+          "sources": [
+            12
+          ]
+        },
+        {
+          "text": "A16z says vendor consolidation opens a lane for neutral AI startups in industrial software",
+          "sources": [
+            21
+          ]
+        },
+        {
+          "text": "Defense Tech Startup Funding Triples In 2026, Surging Past Last Year’s Record Level",
+          "sources": [
+            27
+          ]
+        },
+        {
+          "text": "UK startups Inherent and Callosum team up on AI-led research",
+          "sources": [
+            29
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Negocios",
+      "emoji": "💼",
+      "category": "business",
+      "summary": "Titulares recientes de negocios. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "Jim Cramer explains what drove Thursday’s sell-off — and why he sees a buying opportunity",
+          "sources": [
+            7
+          ]
+        },
+        {
+          "text": "It shouldn&#8217;t be this easy to launch an online smear campaign",
+          "sources": [
+            10
+          ]
+        },
+        {
+          "text": "Linus Torvalds llevaba años sufriendo cortes en el WiFi de su portátil. Lo ha arreglado tocando una línea de código",
+          "sources": [
+            20
+          ]
+        },
+        {
+          "text": "Lo próximo de ChatGPT podrá hacer llamadas por ti",
+          "sources": [
+            22
+          ]
+        },
+        {
+          "text": "AI needs an architecture that keeps its options open",
+          "sources": [
+            28
+          ]
+        },
+        {
+          "text": "China’s cheap AI models are threatening Silicon Valley’s business model",
+          "sources": [
+            30
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Eventos",
+      "emoji": "📅",
+      "category": "events",
+      "summary": "Titulares recientes de eventos. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "AI Conference Papers Share More Code and Data Over Time",
+          "sources": [
+            9
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Tech",
+      "emoji": "💻",
+      "category": "tech",
+      "summary": "Titulares recientes de tech. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "The Game Awards 2026: All the biggest news and trailers",
+          "sources": [
+            3
+          ]
+        },
+        {
+          "text": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
+          "sources": [
+            4
+          ]
+        },
+        {
+          "text": "Acorn Computers co-founder Chris Curry ushered in the Arm processor",
+          "sources": [
+            5
+          ]
+        },
+        {
+          "text": "OpenAI hires longtime Uber marketing exec Georgie Jeffreys as CMO, reporting to corporate affairs chief Jill Hazelbaker, who joined from Uber in early December (Mark Stenberg/Adweek)",
+          "sources": [
+            6
+          ]
+        },
+        {
+          "text": "Meta is banning a Muse rival from WhatsApp in the US and most other countries, founder says",
+          "sources": [
+            13
+          ]
+        },
+        {
+          "text": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
+          "sources": [
+            15
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Comunidad",
+      "emoji": "💬",
+      "category": "community",
+      "summary": "Titulares recientes de comunidad. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "This year’s Game Awards are kicking off. Follow along with us for live updates about all the new announcements, trailers, and whatever Mu…",
+          "sources": [
+            2
+          ]
+        },
+        {
+          "text": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
+          "sources": [
+            8
+          ]
+        },
+        {
+          "text": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
+          "sources": [
+            19
+          ]
+        },
+        {
+          "text": "AI Remembered the Requirements. I Remembered the Reason Behind Them.",
+          "sources": [
+            23
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Qwen/Qwen4-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "source": "Hugging Face · Modelos",
+      "date": "2026-12-11T00:55:28.901Z"
+    },
+    {
+      "id": 2,
+      "title": "This year’s Game Awards are kicking off. Follow along with us for live updates about all the new announcements, trailers, and whatever Mu…",
+      "url": "https://bsky.app/profile/theverge.com/post/3n4e5q6dukc2j",
+      "source": "The Verge en Bluesky · via The Verge",
+      "date": "2026-12-11T00:39:21.107Z"
+    },
+    {
+      "id": 3,
+      "title": "The Game Awards 2026: All the biggest news and trailers",
+      "url": "https://www.theverge.com/entertainment/1053900/the-game-awards-2026-news-trailers-announcements",
+      "source": "The Verge",
+      "date": "2026-12-11T00:30:00.000Z"
+    },
+    {
+      "id": 4,
+      "title": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
+      "url": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
+      "source": "Wired",
+      "date": "2026-12-11T00:00:13.000Z"
+    },
+    {
+      "id": 5,
+      "title": "Acorn Computers co-founder Chris Curry ushered in the Arm processor",
+      "url": "https://www.theregister.com/systems/2026/12/10/acorn-computers-co-founder-chris-curry-ushered-in-the-arm-processor/5315952",
+      "source": "The Register",
+      "date": "2026-12-10T23:56:51.000Z"
+    },
+    {
+      "id": 6,
+      "title": "OpenAI hires longtime Uber marketing exec Georgie Jeffreys as CMO, reporting to corporate affairs chief Jill Hazelbaker, who joined from Uber in early December (Mark Stenberg/Adweek)",
+      "url": "https://www.techmeme.com/261210/p52#a261210p52",
+      "source": "Techmeme",
+      "date": "2026-12-10T23:45:00.000Z"
+    },
+    {
+      "id": 7,
+      "title": "Jim Cramer explains what drove Thursday’s sell-off — and why he sees a buying opportunity",
+      "url": "https://www.cnbc.com/2026/12/10/cramer-what-drove-thursdays-sell-off-and-why-he-sees-an-opportunity.html",
+      "source": "CNBC Tech",
+      "date": "2026-12-10T23:43:37.000Z"
+    },
+    {
+      "id": 8,
+      "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
+      "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
+      "source": "Simon Willison",
+      "date": "2026-12-10T23:29:13.000Z"
+    },
+    {
+      "id": 9,
+      "title": "AI Conference Papers Share More Code and Data Over Time",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQWVPLTg4SjV3SjUxdmtsWHlDMXlZTmhjLXV6Z09JbW9Oa2xacDQ4NG5yZm9Hd3ZrQ0FGcDNCT0tYazhkd29tUHgzZXEyN1R1NUw0YzhtUlZKd0N1YkUweEFoSmF4UnI4WFNKOGJiRVptQ0hEOEJrNk4zTTFyS3c5YThZX1BIc1U?oc=5",
+      "source": "Google News · Eventos tech · via Bioengineer.org",
+      "date": "2026-12-10T23:20:28.000Z"
+    },
+    {
+      "id": 10,
+      "title": "It shouldn&#8217;t be this easy to launch an online smear campaign",
+      "url": "https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/",
+      "source": "TechCrunch",
+      "date": "2026-12-10T23:08:36.000Z"
+    },
+    {
+      "id": 11,
+      "title": "Jensen Huang Pledges to Remake Nvidia’s Chip Business to Prevent Smuggling",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQN0lMSFRXWHBQNk8tZ0dfM0JCeDM3dXh6bTJGTUFvYldkenc3N19VZ2gxM1VGWXRpMmJLbFdIenY0cFB5N3hSRU9DZzFEUmNVeEdJYmhBb1J0RkpPTVM2dV9IcTZWcENCMHphTlJsN2tZRXZKNDJ0NDVVYVRSUnBCT0h4bXFLR1NVMWc?oc=5",
+      "source": "Google News · IA · via The New York Times",
+      "date": "2026-12-10T23:03:46.000Z"
+    },
+    {
+      "id": 12,
+      "title": "StrictlyVC’s going to the Googleplex: Join Astro Teller and Gideon Yu February 4",
+      "url": "https://techcrunch.com/2026/12/10/strictlyvcs-going-to-the-googleplex-join-astro-teller-and-gideon-yu-february-4/",
+      "source": "TechCrunch Startups",
+      "date": "2026-12-10T22:56:36.000Z"
+    },
+    {
+      "id": 13,
+      "title": "Meta is banning a Muse rival from WhatsApp in the US and most other countries, founder says",
+      "url": "https://www.engadget.com/2342919/meta-is-banning-instinct-from-whatsapp-in-the-us-and-most-other-countries-founder-says/",
+      "source": "Engadget",
+      "date": "2026-12-10T22:50:58.000Z"
+    },
+    {
+      "id": 14,
+      "title": "Anthropic’s Claude Duet AI agent for work leaves research preview and drops its waitlist",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRUpicm45Qkg3cnFhWmViU0lGMUg3THhhY1lQY20zUVBjRUNuc0wyTTJEX2ZtQkJraFJfU1ltZy1CU3RZZm1wMjR0X0dndWF4UEw0X0hmOHMwYWtGRVZKNmdYSmdsUmI5X3pRMmpqdXhnSEMzUk5LVFBfSjl1WjBSTzF1angySFBSMms4UER4V2xTeTZ0ZzVvU1BaUEl2cnpkS3ZweXZqQ0p3M2k3Qk5QdzJWS2tIUUdRejhZM05DS2pvZw?oc=5",
+      "source": "Anthropic · via SiliconANGLE",
+      "date": "2026-12-10T22:50:00.000Z"
+    },
+    {
+      "id": 15,
+      "title": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
+      "url": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
+      "source": "Ars Technica",
+      "date": "2026-12-10T22:31:22.000Z"
+    },
+    {
+      "id": 16,
+      "title": "New Mexico Sues Musk, xAI Over Grok’s Chronic Alleged Child Porn Production",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNX1NZYVVFNENuZm1JS3dYMkh2aHE0NkgtMy1Qb01mb0tXMjNzSWF6dEFPbEFkbGNBWm9CeHZ0YXRvQThVTW9xWmFzU0o1WVdSbHY0UWp6dV8zdEJ2YXZUVlVUYU1OWDhwbG1xQmpCUENFbDF2Q0ZuVklwWlFMeW9DdXpDSXBtTm1SV2VQNFl2bEJXc1NNM3Mxd0R1NzlKNndzTkdOanZ0Q05fa0NlY2c?oc=5",
+      "source": "xAI · via Focus on the Family",
+      "date": "2026-12-10T22:21:48.000Z"
+    },
+    {
+      "id": 17,
+      "title": "Macron’s European AI defense plan, explained",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE05MFNDUmN0cmRsWnBxZE0xN3VQQVhaMTdQbl9nR3VGUk04cUxjWjVuR2tTY25RWndjb21mV2o4VU9sNVIzOWNyUzZ1eS1rNTJ1c2tLeWlGUVNWQ0JHazFYS2MwVFdYN2RhOTJOMHJnWHlGZWpNbkdoQlJKTVZ1QQ?oc=5",
+      "source": "Mistral AI · via NeoTeo",
+      "date": "2026-12-10T22:04:33.000Z"
+    },
+    {
+      "id": 18,
+      "title": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
+      "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+      "source": "The Verge AI",
+      "date": "2026-12-10T21:59:56.000Z"
+    },
+    {
+      "id": 19,
+      "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
+      "url": "https://latent.space/p/lovable/",
+      "source": "Latent Space",
+      "date": "2026-12-10T21:51:50.000Z"
+    },
+    {
+      "id": 20,
+      "title": "Linus Torvalds llevaba años sufriendo cortes en el WiFi de su portátil. Lo ha arreglado tocando una línea de código",
+      "url": "https://www.xataka.com/aplicaciones/linus-torvalds-llevaba-anos-sufriendo-cortes-wifi-su-portatil-ha-arreglado-tocando-linea-codigo",
+      "source": "Xataka",
+      "date": "2026-12-10T21:01:20.000Z"
+    },
+    {
+      "id": 21,
+      "title": "A16z says vendor consolidation opens a lane for neutral AI startups in industrial software",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9uU3hiOHRnZmZ0WHlDZHRzUk9Fd3hkUl9ZOGtBckZyX0RqeUt2MXBvTnpyb2I1ZTNEazlaaWU4blk1LXRWdXNNWXV4WXdQRzhueVIxZU9rdVItRWZBUWJQNXFxOUZjRm95NFhESnp3Y2x4ZWRIVUVzb1B5b3A?oc=5",
+      "source": "a16z · via Crypto Briefing",
+      "date": "2026-12-10T20:32:23.000Z"
+    },
+    {
+      "id": 22,
+      "title": "Lo próximo de ChatGPT podrá hacer llamadas por ti",
+      "url": "https://hipertextual.com/tecnologia/openai-chatgpt-dots-llamadas-en-tu-nombre/",
+      "source": "Hipertextual",
+      "date": "2026-12-10T20:10:47.000Z"
+    },
+    {
+      "id": 23,
+      "title": "AI Remembered the Requirements. I Remembered the Reason Behind Them.",
+      "url": "https://dev.to/matthewhou/ai-remembered-the-requirements-i-remembered-the-reason-behind-them-i1j",
+      "source": "dev.to · IA · via Matthew Hou",
+      "date": "2026-12-10T19:52:11.000Z"
+    },
+    {
+      "id": 24,
+      "title": "Formally verifying authorization decisions with Verus",
+      "url": "https://www.amazon.science/blog/formally-verifying-authorization-decisions-with-verus",
+      "source": "Amazon Science",
+      "date": "2026-12-10T19:36:37.000Z"
+    },
+    {
+      "id": 25,
+      "title": "The Open Data Behind Nemotron Models",
+      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "source": "Hugging Face Blog",
+      "date": "2026-12-10T19:15:09.000Z"
+    },
+    {
+      "id": 26,
+      "title": "Perplexity Adds Chromium Browser Control to Its Agent API",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQOTA5WXdOS1NQNjJWQUtoelQ4TFBSRGhrdWEzSFJDZ3VjRk5EM2hUT0oxMjB2YjFnT3o0bTFzUlVQNnE2eE1tUTY5Uy1JbVZ5ZE9oekJFLWZNclp1R2RLbUdOVU9GWUZxaGxGdHRMTWJYaWs3T3VOekF2bXpQTGI0RFAwQXBZUQ?oc=5",
+      "source": "Perplexity · via Unite.AI",
+      "date": "2026-12-10T19:10:02.000Z"
+    },
+    {
+      "id": 27,
+      "title": "Defense Tech Startup Funding Triples In 2026, Surging Past Last Year’s Record Level",
+      "url": "https://news.crunchbase.com/defense-tech/startup-funding-triples-in-2026-anduril-auterion-covenant-a16z/",
+      "source": "Crunchbase News",
+      "date": "2026-12-10T18:24:17.000Z"
+    },
+    {
+      "id": 28,
+      "title": "AI needs an architecture that keeps its options open",
+      "url": "https://venturebeat.com/infrastructure/ai-needs-an-architecture-that-keeps-its-options-open",
+      "source": "VentureBeat",
+      "date": "2026-12-10T17:34:48.000Z"
+    },
+    {
+      "id": 29,
+      "title": "UK startups Inherent and Callosum team up on AI-led research",
+      "url": "https://sifted.eu/articles/uk-startups-inherent-and-callosum-team-up-on-ai-led-research/",
+      "source": "Sifted",
+      "date": "2026-12-10T17:23:49.000Z"
+    },
+    {
+      "id": 30,
+      "title": "China’s cheap AI models are threatening Silicon Valley’s business model",
+      "url": "https://www.fastcompany.com/91655922/chinas-cheap-ai-models-are-threatening-silicon-valleys-business-model?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
+      "source": "Fast Company Tech",
+      "date": "2026-12-10T17:00:00.000Z"
+    },
+    {
+      "id": 31,
+      "title": "The Download: An AI doomsday forecast and the end of gas stations",
+      "url": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/",
+      "source": "MIT Technology Review",
+      "date": "2026-12-10T13:10:00.000Z"
+    },
+    {
+      "id": 32,
+      "title": "A Controlled Benchmark of NeuralSound and Moises for Two-Stem Music Source Separation",
+      "url": "https://arxiv.org/abs/2612.13797",
+      "source": "arXiv cs.AI",
+      "date": "2026-12-10T05:00:00.000Z"
+    },
+    {
+      "id": 33,
+      "title": "FineSum: Compact LLM Adaptation for Enterprise Issue Summarization and KB Retrieval",
+      "url": "https://arxiv.org/abs/2612.13750",
+      "source": "arXiv cs.CL",
+      "date": "2026-12-10T05:00:00.000Z"
+    }
+  ],
+  "stats": {
+    "posts": 220,
+    "sourcesOk": 63,
+    "sourcesFailed": 0
+  },
+  "generator": "headlines"
+}

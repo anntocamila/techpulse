@@ -1,0 +1,412 @@
+{
+  "id": "2026-12-13-23",
+  "generatedAt": "2026-12-13T23:22:00.995Z",
+  "periodStart": "2026-12-11T23:22:00.995Z",
+  "periodEnd": "2026-12-13T23:22:00.995Z",
+  "title": "Titulares del 13 de diciembre",
+  "subtitle": "158 titulares de las últimas 48 horas, agrupados por categoría y sin resumen editorial.",
+  "sections": [
+    {
+      "topic": "IA",
+      "emoji": "🤖",
+      "category": "ai",
+      "summary": "Titulares recientes de ia. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "Qwen/Qwen4-35B-A3B",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "text": "Albanese Meets AI Chiefs as Fallout From Cyberattacks Lingers",
+          "sources": [
+            10
+          ]
+        },
+        {
+          "text": "Researchers derailed AI cyberattacks with video games",
+          "sources": [
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Labs IA",
+      "emoji": "🧪",
+      "category": "labs",
+      "summary": "Titulares recientes de labs ia. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "Microsoft unbundles Copilot at $21 a month",
+          "sources": [
+            8
+          ]
+        },
+        {
+          "text": "People worry they'll forget how to think for themselves, Anthropic survey finds",
+          "sources": [
+            14
+          ]
+        },
+        {
+          "text": "Mistral and Morocco Release Open-Source AI Model That Transcribes Darija in Real Time",
+          "sources": [
+            19
+          ]
+        },
+        {
+          "text": "Carney sets out up to C$1.6 billion Cohere investment in Canada’s AI sovereignty agenda",
+          "sources": [
+            22
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Startups",
+      "emoji": "🚀",
+      "category": "startups",
+      "summary": "Titulares recientes de startups. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "AI Token Spend Tripled as Price per Token Fell 71%: a16z",
+          "sources": [
+            17
+          ]
+        },
+        {
+          "text": "LittlePost",
+          "sources": [
+            25
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Negocios",
+      "emoji": "💼",
+      "category": "business",
+      "summary": "Titulares recientes de negocios. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "AI-generated pipelines can pass a demo and still put production data at risk",
+          "sources": [
+            6
+          ]
+        },
+        {
+          "text": "In 2027, Apple could launch smart glasses and so many iPhones",
+          "sources": [
+            9
+          ]
+        },
+        {
+          "text": "La CIA creó hace décadas la guía perfecta para sabotear economías. Hoy es una lección para cualquier empresa",
+          "sources": [
+            11
+          ]
+        },
+        {
+          "text": "Las mejores actuaciones del 2026",
+          "sources": [
+            15
+          ]
+        },
+        {
+          "text": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
+          "sources": [
+            18
+          ]
+        },
+        {
+          "text": "This app uses Wikipedia to surface interesting surprises near you",
+          "sources": [
+            23
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Eventos",
+      "emoji": "📅",
+      "category": "events",
+      "summary": "Titulares recientes de eventos. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "War, trade, and the AI threat: What to expect from this week's G20 summit - explainer",
+          "sources": [
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Tech",
+      "emoji": "💻",
+      "category": "tech",
+      "summary": "Titulares recientes de tech. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "The useful food apps you probably never knew were available on Apple CarPlay",
+          "sources": [
+            2
+          ]
+        },
+        {
+          "text": "OpenAI releases twelve manuscripts claiming solutions to long-standing math problems, including the abc and Schanuel conjectures, some with Lean-verified proofs (Truman Dickerson/Business Insider)",
+          "sources": [
+            3
+          ]
+        },
+        {
+          "text": "Justice made more music for GTA VI than the rest of their albums combined",
+          "sources": [
+            12
+          ]
+        },
+        {
+          "text": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+          "sources": [
+            13
+          ]
+        },
+        {
+          "text": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
+          "sources": [
+            20
+          ]
+        },
+        {
+          "text": "Rocco Essential Fridge Review: Is the New Model Worth It?",
+          "sources": [
+            21
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Comunidad",
+      "emoji": "💬",
+      "category": "community",
+      "summary": "Titulares recientes de comunidad. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "Mr. Wonderful wanted to build the world’s largest data center. The neighbors had other ideas.",
+          "sources": [
+            4
+          ]
+        },
+        {
+          "text": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+          "sources": [
+            5
+          ]
+        },
+        {
+          "text": "I asked my AI agent for headings. It replied \"Thank you for sharing.\"",
+          "sources": [
+            16
+          ]
+        },
+        {
+          "text": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+          "sources": [
+            26
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Qwen/Qwen4-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "source": "Hugging Face · Modelos",
+      "date": "2026-12-13T23:22:01.859Z"
+    },
+    {
+      "id": 2,
+      "title": "The useful food apps you probably never knew were available on Apple CarPlay",
+      "url": "https://www.engadget.com/2338829/useful-food-apps-never-knew-apple-carplay/",
+      "source": "Engadget",
+      "date": "2026-12-13T23:00:00.000Z"
+    },
+    {
+      "id": 3,
+      "title": "OpenAI releases twelve manuscripts claiming solutions to long-standing math problems, including the abc and Schanuel conjectures, some with Lean-verified proofs (Truman Dickerson/Business Insider)",
+      "url": "https://www.techmeme.com/261213/p20#a261213p20",
+      "source": "Techmeme",
+      "date": "2026-12-13T22:56:06.000Z"
+    },
+    {
+      "id": 4,
+      "title": "Mr. Wonderful wanted to build the world’s largest data center. The neighbors had other ideas.",
+      "url": "https://bsky.app/profile/theverge.com/post/3n4ljcgi6ku2r",
+      "source": "The Verge en Bluesky · via The Verge",
+      "date": "2026-12-13T22:55:01.219Z"
+    },
+    {
+      "id": 5,
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "source": "Simon Willison",
+      "date": "2026-12-13T22:16:51.000Z"
+    },
+    {
+      "id": 6,
+      "title": "AI-generated pipelines can pass a demo and still put production data at risk",
+      "url": "https://venturebeat.com/orchestration/ai-generated-pipelines-can-pass-a-demo-and-still-put-production-data-at-risk",
+      "source": "VentureBeat",
+      "date": "2026-12-13T22:15:00.000Z"
+    },
+    {
+      "id": 7,
+      "title": "War, trade, and the AI threat: What to expect from this week's G20 summit - explainer",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA2YThSbGRjNk9sQlBIdDFMNWY5eUMyc29VWFJKaUtSVE1OcS1lcTZaaVZRX0FMRkxIcTNrclkzQXlOeVdNaVA0RlRsTnRSZFRyVlhObE9IZHFhekVvX0xz?oc=5",
+      "source": "Google News · Eventos tech · via The Jerusalem Post",
+      "date": "2026-12-13T22:09:46.000Z"
+    },
+    {
+      "id": 8,
+      "title": "Microsoft unbundles Copilot at $21 a month",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOX0NWX2VVNVlCV0kwYWF6U1Z1M3JscmpIVkVvbWlnRHBvbTd0Nmw2TnExTmtURko0M3AzeHZCREtFZXNzLVJXOHJJZWZvREN5UDV3bnZtVWI1S0dqbGV6a2t3WFRWVXJoUDgtZnZueVBCajN5aDRGcVp6RVNGeUV3NGVDclpvbFZYLVpGbkVGYWJXSkQwOURqcw?oc=5",
+      "source": "Microsoft AI · via quasa.io",
+      "date": "2026-12-13T22:04:00.000Z"
+    },
+    {
+      "id": 9,
+      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+      "source": "TechCrunch",
+      "date": "2026-12-13T21:51:05.000Z"
+    },
+    {
+      "id": 10,
+      "title": "Albanese Meets AI Chiefs as Fallout From Cyberattacks Lingers",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOUJ2UGpDa3BHVnc0YmRMaTM2bG91TjJaWUpJRkJrVVFfd1hrYlN6SHh4WC1CY0J0T2syMndvNTlyRy05bmg2WkVjZzV0dXFYVXBzbFdwOTU3aUFWQ05YU0JqZnpra01JWGRzMG1RN2tycVBEZ3hmVUZITUwyb1FicUY4X1BHLVNnT3czanlDbXZIc2NNYzNaQUhHWDgxSTlQSmFHSVFWSUd0SndPX1pEREdB?oc=5",
+      "source": "Google News · IA · via Bloomberg",
+      "date": "2026-12-13T21:19:50.000Z"
+    },
+    {
+      "id": 11,
+      "title": "La CIA creó hace décadas la guía perfecta para sabotear economías. Hoy es una lección para cualquier empresa",
+      "url": "https://www.xataka.com/magnet/cia-creo-hace-decadas-guia-perfecta-para-sabotear-economias-hoy-leccion-para-cualquier-empresa-2",
+      "source": "Xataka",
+      "date": "2026-12-13T21:01:19.000Z"
+    },
+    {
+      "id": 12,
+      "title": "Justice made more music for GTA VI than the rest of their albums combined",
+      "url": "https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview",
+      "source": "The Verge",
+      "date": "2026-12-13T19:43:13.000Z"
+    },
+    {
+      "id": 13,
+      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+      "url": "https://gravitylinux.org/blog/m4-release/",
+      "source": "Hacker News",
+      "date": "2026-12-13T19:39:58.000Z"
+    },
+    {
+      "id": 14,
+      "title": "People worry they'll forget how to think for themselves, Anthropic survey finds",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcnFXUEM1OHZBYkk5NV9FSGlxQUtkNzlFeW9QNVRhV3ByOXlvYS1GOVgydXZ3cVZzM2k0ZklGOEg2Nk5EYkhobUt4WGNzZjZEZXJjSVhpYVR3NFI5aWV5alNJYmZMRndPM2NvN05aa19Qem02M0pzQ3l6dTRKLXFTR1F0UU9FS2R5TU5NaC1pVlUyM0xScVJtNTFJWUUxUVdpVlpyaw?oc=5",
+      "source": "Anthropic · via The Decoder",
+      "date": "2026-12-13T19:15:52.000Z"
+    },
+    {
+      "id": 15,
+      "title": "Las mejores actuaciones del 2026",
+      "url": "https://hipertextual.com/cine-television/las-mejores-actuaciones-del-2026/",
+      "source": "Hipertextual",
+      "date": "2026-12-13T19:00:00.000Z"
+    },
+    {
+      "id": 16,
+      "title": "I asked my AI agent for headings. It replied \"Thank you for sharing.\"",
+      "url": "https://dev.to/thevediwho/i-asked-my-ai-agent-for-headings-it-replied-thank-you-for-sharing-3j4l",
+      "source": "dev.to · IA · via Vaibhav Dwivedi",
+      "date": "2026-12-13T18:24:29.000Z"
+    },
+    {
+      "id": 17,
+      "title": "AI Token Spend Tripled as Price per Token Fell 71%: a16z",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSmJpbm9iV2dCcDFIcEtZNDNfMEUxaFNndnBYcDZoeUtwNzZqTjRMRUdzQ2kxbW9oaVNibXlyUEtZdzQxby1jQjJyRDlpOXhtbm8yeU93N08xZ1hzLWJRQktqcW5mNU1iaUxqTGtPcV96bmNZeEtNYXhLTmlYTk0yVlpxdVRtZw?oc=5",
+      "source": "a16z · via FourWeekMBA",
+      "date": "2026-12-13T18:14:56.000Z"
+    },
+    {
+      "id": 18,
+      "title": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
+      "url": "https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html",
+      "source": "CNBC Tech",
+      "date": "2026-12-13T15:46:31.000Z"
+    },
+    {
+      "id": 19,
+      "title": "Mistral and Morocco Release Open-Source AI Model That Transcribes Darija in Real Time",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbUJpel8yT1V1RVBfV0N5RTJ3U2JjdUQyUGN1MnZVSVMzWUtpbnJmVnJiVkNTdVRaR2k4LVBzZXlfYV9uYXBwNGIxQUNod1E4dFpMeGxUMUpaVnM1cGZKR0dtYUtORjRvQ1Z0dmxLRUtTcFVUcXd2NkpSdEJ3WWlIRV91MVFrWGhDMDNUNi02bjNiVnBsU3NjYWdTQ2lETFkySWlhYkhBdVZOUQ?oc=5",
+      "source": "Mistral AI · via iAfrica.com",
+      "date": "2026-12-13T14:51:51.000Z"
+    },
+    {
+      "id": 20,
+      "title": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
+      "url": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/",
+      "source": "Ars Technica",
+      "date": "2026-12-13T12:05:14.000Z"
+    },
+    {
+      "id": 21,
+      "title": "Rocco Essential Fridge Review: Is the New Model Worth It?",
+      "url": "https://www.wired.com/review/rocco-essential-fridge/",
+      "source": "Wired",
+      "date": "2026-12-13T12:04:00.000Z"
+    },
+    {
+      "id": 22,
+      "title": "Carney sets out up to C$1.6 billion Cohere investment in Canada’s AI sovereignty agenda",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSUVNeGFObFB1d0pobGtRZmUzY0lFTjhmUXJqd01sUjdQZ05HbnlSOV93ekdGd1oxbDF1eGQ0WVRXNUxpWTdKR2ppRExWblVCNnJXWVhVdEtWRW54c0xyY05kQUwwaEZQRDhXNzlnRHlHa0VPRXFqZWtwNV9CTVlzR1pYZ001WkJaZzZSUXhTOGZ0RlZ6bWYwT1c1N1k4bVFJRGpMbk9TSVU2cm9mVGZ3OXNjM1prdTViYmhVenBR?oc=5",
+      "source": "Cohere · via Superpower Daily",
+      "date": "2026-12-13T07:40:00.000Z"
+    },
+    {
+      "id": 23,
+      "title": "This app uses Wikipedia to surface interesting surprises near you",
+      "url": "https://www.fastcompany.com/91646964/local-wikipedia?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
+      "source": "Fast Company Tech",
+      "date": "2026-12-13T05:30:00.000Z"
+    },
+    {
+      "id": 24,
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "source": "The Verge AI",
+      "date": "2026-12-12T19:13:02.000Z"
+    },
+    {
+      "id": 25,
+      "title": "LittlePost",
+      "url": "https://www.producthunt.com/products/littlepost",
+      "source": "Product Hunt",
+      "date": "2026-12-12T13:58:34.000Z"
+    },
+    {
+      "id": 26,
+      "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+      "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+      "source": "Latent Space",
+      "date": "2026-12-12T04:30:34.000Z"
+    }
+  ],
+  "stats": {
+    "posts": 158,
+    "sourcesOk": 61,
+    "sourcesFailed": 2
+  },
+  "generator": "headlines"
+}

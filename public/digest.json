@@ -1,10 +1,10 @@
 {
-  "id": "2026-12-12-23",
-  "generatedAt": "2026-12-12T23:33:45.546Z",
-  "periodStart": "2026-12-10T23:33:45.546Z",
-  "periodEnd": "2026-12-12T23:33:45.546Z",
-  "title": "Titulares del 12 de diciembre",
-  "subtitle": "220 titulares de las últimas 48 horas, agrupados por categoría y sin resumen editorial.",
+  "id": "2026-12-13-23",
+  "generatedAt": "2026-12-13T23:22:00.995Z",
+  "periodStart": "2026-12-11T23:22:00.995Z",
+  "periodEnd": "2026-12-13T23:22:00.995Z",
+  "title": "Titulares del 13 de diciembre",
+  "subtitle": "158 titulares de las últimas 48 horas, agrupados por categoría y sin resumen editorial.",
   "sections": [
     {
       "topic": "IA",
@@ -19,27 +19,15 @@
           ]
         },
         {
-          "text": "Trump orders federal cybersecurity review as AI-fueled attacks hit states",
+          "text": "Albanese Meets AI Chiefs as Fallout From Cyberattacks Lingers",
           "sources": [
-            2
+            10
           ]
         },
         {
           "text": "Researchers derailed AI cyberattacks with video games",
           "sources": [
-            13
-          ]
-        },
-        {
-          "text": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
-          "sources": [
-            25
-          ]
-        },
-        {
-          "text": "Why dim software factories are the way forward",
-          "sources": [
-            31
+            24
           ]
         }
       ]
@@ -51,39 +39,27 @@
       "summary": "Titulares recientes de labs ia. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
       "items": [
         {
-          "text": "OpenAI and Anthropic Are Threatened by a Mass Shift to Cheap Chinese Models",
+          "text": "Microsoft unbundles Copilot at $21 a month",
           "sources": [
-            3
+            8
           ]
         },
         {
-          "text": "OpenAI Looks “More and More Like the WeWork of AI,” Says Gary Marcus. That’s a Big Problem for Microsoft",
+          "text": "People worry they'll forget how to think for themselves, Anthropic survey finds",
           "sources": [
-            9
+            14
           ]
         },
         {
-          "text": "Mistral AI Meetup Kuala Lumpur at a CatFe (BYOD)",
+          "text": "Mistral and Morocco Release Open-Source AI Model That Transcribes Darija in Real Time",
           "sources": [
-            16
+            19
           ]
         },
         {
-          "text": "Cohere Transcribe 2 and Nano: AI speech recognition",
+          "text": "Carney sets out up to C$1.6 billion Cohere investment in Canada’s AI sovereignty agenda",
           "sources": [
             22
-          ]
-        },
-        {
-          "text": "How to Organize Research With Perplexity Spaces",
-          "sources": [
-            26
-          ]
-        },
-        {
-          "text": "Grok Visa Data: State Official Charged (FBI Affidavit)",
-          "sources": [
-            28
           ]
         }
       ]
@@ -95,33 +71,15 @@
       "summary": "Titulares recientes de startups. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
       "items": [
         {
-          "text": "a16z leads $660m equity round for aerospace supplier Amca",
+          "text": "AI Token Spend Tripled as Price per Token Fell 71%: a16z",
           "sources": [
-            12
+            17
           ]
         },
         {
-          "text": "POKO",
+          "text": "LittlePost",
           "sources": [
-            23
-          ]
-        },
-        {
-          "text": "The Week’s 10 Biggest Funding Rounds: AI, Space And Defense Tech Lead The Lineup",
-          "sources": [
-            30
-          ]
-        },
-        {
-          "text": "Graphcore cofounder seeks funds for new AI chip startup — reports",
-          "sources": [
-            32
-          ]
-        },
-        {
-          "text": "Ex-special forces founders raise $24.5M to bring military tactics to disasters",
-          "sources": [
-            35
+            25
           ]
         }
       ]
@@ -133,39 +91,39 @@
       "summary": "Titulares recientes de negocios. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
       "items": [
         {
-          "text": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
+          "text": "AI-generated pipelines can pass a demo and still put production data at risk",
           "sources": [
             6
           ]
         },
         {
-          "text": "En 1962 un remoto pueblo de Tanzania sufrió una epidemia de risas. A día de hoy todavía no hemos logrado curarla",
+          "text": "In 2027, Apple could launch smart glasses and so many iPhones",
           "sources": [
-            10
+            9
           ]
         },
         {
-          "text": "Las peores actuaciones del año 2026",
+          "text": "La CIA creó hace décadas la guía perfecta para sabotear economías. Hoy es una lección para cualquier empresa",
           "sources": [
-            14
+            11
           ]
         },
         {
-          "text": "Amazon’s Fauna wants to build ‘robots for everyone.’ Its humanoids still have a way to go",
+          "text": "Las mejores actuaciones del 2026",
+          "sources": [
+            15
+          ]
+        },
+        {
+          "text": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
           "sources": [
             18
           ]
         },
         {
-          "text": "15 tech gifts for people who want to spend more time offline",
+          "text": "This app uses Wikipedia to surface interesting surprises near you",
           "sources": [
-            21
-          ]
-        },
-        {
-          "text": "La 'startup' de Marbella que desafía a Silicon Valley en inteligencia artificial macroeconómica",
-          "sources": [
-            24
+            23
           ]
         }
       ]
@@ -177,9 +135,9 @@
       "summary": "Titulares recientes de eventos. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
       "items": [
         {
-          "text": "At AI Summit New York, the AI industry is asking who will govern agents, pay for compute and train the workforce",
+          "text": "War, trade, and the AI threat: What to expect from this week's G20 summit - explainer",
           "sources": [
-            17
+            7
           ]
         }
       ]
@@ -191,39 +149,39 @@
       "summary": "Titulares recientes de tech. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
       "items": [
         {
-          "text": "What 'Ti' means on an NVIDIA graphics card",
+          "text": "The useful food apps you probably never knew were available on Apple CarPlay",
           "sources": [
-            4
+            2
           ]
         },
         {
-          "text": "Survey: time spent on Instagram, TikTok, Facebook, gambling is most regretted; 36% of 18-29 year-olds wish they'd spent a lot or all their free time differently (Derek Thompson)",
+          "text": "OpenAI releases twelve manuscripts claiming solutions to long-standing math problems, including the abc and Schanuel conjectures, some with Lean-verified proofs (Truman Dickerson/Business Insider)",
           "sources": [
-            5
+            3
           ]
         },
         {
-          "text": "I found re-used images in Alzheimer's papers",
+          "text": "Justice made more music for GTA VI than the rest of their albums combined",
           "sources": [
-            7
+            12
           ]
         },
         {
-          "text": "I tested a bunch of Switch 2 screen protectors, and these are the best",
+          "text": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
           "sources": [
-            15
+            13
           ]
         },
         {
-          "text": "AI Security Risks Have Created a ‘Closing Window of Peril’",
-          "sources": [
-            19
-          ]
-        },
-        {
-          "text": "For sale: Custom space program, ready to launch",
+          "text": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
           "sources": [
             20
+          ]
+        },
+        {
+          "text": "Rocco Essential Fridge Review: Is the New Model Worth It?",
+          "sources": [
+            21
           ]
         }
       ]
@@ -235,39 +193,27 @@
       "summary": "Titulares recientes de comunidad. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
       "items": [
         {
-          "text": "The Cognitive Reallocation Hypothesis: When Machines Learn to Think With Us",
+          "text": "Mr. Wonderful wanted to build the world’s largest data center. The neighbors had other ideas.",
           "sources": [
-            8
+            4
           ]
         },
         {
-          "text": "Its founders insist the event platform offers a simple service for free. But in a time when users are aware of privacy and surveillance, …",
+          "text": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
           "sources": [
-            11
+            5
+          ]
+        },
+        {
+          "text": "I asked my AI agent for headings. It replied \"Thank you for sharing.\"",
+          "sources": [
+            16
           ]
         },
         {
           "text": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
           "sources": [
-            27
-          ]
-        },
-        {
-          "text": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
-          "sources": [
-            29
-          ]
-        },
-        {
-          "text": "Advice for new people in ML",
-          "sources": [
-            33
-          ]
-        },
-        {
-          "text": "AI debates debunked",
-          "sources": [
-            34
+            26
           ]
         }
       ]
@@ -279,251 +225,188 @@
       "title": "Qwen/Qwen4-35B-A3B",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "source": "Hugging Face · Modelos",
-      "date": "2026-12-12T23:33:46.343Z"
+      "date": "2026-12-13T23:22:01.859Z"
     },
     {
       "id": 2,
-      "title": "Trump orders federal cybersecurity review as AI-fueled attacks hit states",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNM3NIZTlGTUZSSnJlR080QlR1SDFlcU1FTmRYUUZWWUItNlFZQURJV1J3RTB2aDVzN3Z4OWhvUktic0pZdUdiTG55T3FjV2lGQ3MyWENvY1ZnSmh2SjJhWEc4cVhjSXdsczd4NXpDX3BaTi1YRWRRd1BXYmplTzRQUjNvNnpHS2xiSDNHTEMtRVVFbVpVQmxES1QzY0l6bGt0LXZ1ZlpJV05wbnkwUXJoaFdLeUhySDRMN1BVdERUbnliM2N1QWc?oc=5",
-      "source": "Google News · IA · via Los Angeles Times",
-      "date": "2026-12-12T23:25:02.000Z"
+      "title": "The useful food apps you probably never knew were available on Apple CarPlay",
+      "url": "https://www.engadget.com/2338829/useful-food-apps-never-knew-apple-carplay/",
+      "source": "Engadget",
+      "date": "2026-12-13T23:00:00.000Z"
     },
     {
       "id": 3,
-      "title": "OpenAI and Anthropic Are Threatened by a Mass Shift to Cheap Chinese Models",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeTEwa3lkUzBWcGNJaXRiNmJERzJuU0FWZkNMQTIwZnFYaTBMVEIyeW9GeGhXMWxlM1FuaTF0bThDVE5vSnhBU1lxeVVVN1dsUHNTWWVwY2dpZjM2aEprLTFkQ0JhRnF4RGN2NDdYNVd1d1g3cGU5eUxvaTRNNG1DU0lJeGM4bTg?oc=5",
-      "source": "Anthropic · via WSJ",
-      "date": "2026-12-12T23:00:58.000Z"
+      "title": "OpenAI releases twelve manuscripts claiming solutions to long-standing math problems, including the abc and Schanuel conjectures, some with Lean-verified proofs (Truman Dickerson/Business Insider)",
+      "url": "https://www.techmeme.com/261213/p20#a261213p20",
+      "source": "Techmeme",
+      "date": "2026-12-13T22:56:06.000Z"
     },
     {
       "id": 4,
-      "title": "What 'Ti' means on an NVIDIA graphics card",
-      "url": "https://www.engadget.com/2338739/nvidia-graphics-card-ti-meaning/",
-      "source": "Engadget",
-      "date": "2026-12-12T23:00:00.000Z"
+      "title": "Mr. Wonderful wanted to build the world’s largest data center. The neighbors had other ideas.",
+      "url": "https://bsky.app/profile/theverge.com/post/3n4ljcgi6ku2r",
+      "source": "The Verge en Bluesky · via The Verge",
+      "date": "2026-12-13T22:55:01.219Z"
     },
     {
       "id": 5,
-      "title": "Survey: time spent on Instagram, TikTok, Facebook, gambling is most regretted; 36% of 18-29 year-olds wish they'd spent a lot or all their free time differently (Derek Thompson)",
-      "url": "https://www.techmeme.com/261212/p20#a261212p20",
-      "source": "Techmeme",
-      "date": "2026-12-12T22:11:06.000Z"
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "source": "Simon Willison",
+      "date": "2026-12-13T22:16:51.000Z"
     },
     {
       "id": 6,
-      "title": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
-      "url": "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/",
-      "source": "TechCrunch",
-      "date": "2026-12-12T22:10:44.000Z"
+      "title": "AI-generated pipelines can pass a demo and still put production data at risk",
+      "url": "https://venturebeat.com/orchestration/ai-generated-pipelines-can-pass-a-demo-and-still-put-production-data-at-risk",
+      "source": "VentureBeat",
+      "date": "2026-12-13T22:15:00.000Z"
     },
     {
       "id": 7,
-      "title": "I found re-used images in Alzheimer's papers",
-      "url": "https://science.caseyhandmer.com/alzheimers/",
-      "source": "Hacker News",
-      "date": "2026-12-12T21:44:48.000Z"
+      "title": "War, trade, and the AI threat: What to expect from this week's G20 summit - explainer",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA2YThSbGRjNk9sQlBIdDFMNWY5eUMyc29VWFJKaUtSVE1OcS1lcTZaaVZRX0FMRkxIcTNrclkzQXlOeVdNaVA0RlRsTnRSZFRyVlhObE9IZHFhekVvX0xz?oc=5",
+      "source": "Google News · Eventos tech · via The Jerusalem Post",
+      "date": "2026-12-13T22:09:46.000Z"
     },
     {
       "id": 8,
-      "title": "The Cognitive Reallocation Hypothesis: When Machines Learn to Think With Us",
-      "url": "https://dev.to/copyleftdev/the-cognitive-reallocation-hypothesis-when-machines-learn-to-think-with-us-m6",
-      "source": "dev.to · IA · via Don Johnson",
-      "date": "2026-12-12T21:37:30.000Z"
+      "title": "Microsoft unbundles Copilot at $21 a month",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOX0NWX2VVNVlCV0kwYWF6U1Z1M3JscmpIVkVvbWlnRHBvbTd0Nmw2TnExTmtURko0M3AzeHZCREtFZXNzLVJXOHJJZWZvREN5UDV3bnZtVWI1S0dqbGV6a2t3WFRWVXJoUDgtZnZueVBCajN5aDRGcVp6RVNGeUV3NGVDclpvbFZYLVpGbkVGYWJXSkQwOURqcw?oc=5",
+      "source": "Microsoft AI · via quasa.io",
+      "date": "2026-12-13T22:04:00.000Z"
     },
     {
       "id": 9,
-      "title": "OpenAI Looks “More and More Like the WeWork of AI,” Says Gary Marcus. That’s a Big Problem for Microsoft",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUVZBak9aQklrQzBkY09mS05CRTdfblJHRTJnSW9RaFluMUV1QlZCaTJqcEw2SEZDUDdabUlrYWJKanQyMTZPaW11dHR0aDhKVDRKeEdyVVRzbGM1aXdQcndHN1F0TE5qNUltbXNBczlMUHhJd3EwVjNXZldET0Uwb1RLSG9QUFFjZDdHMUZ3LWl6RENIYTNySTBaOW5iVGdhckVjNXBmVlZxc1dHQzZHVVd1RDhxQ0lwbUQ0N2xUX2hKZGM?oc=5",
-      "source": "Microsoft AI · via TIKR.com",
-      "date": "2026-12-12T21:22:30.000Z"
+      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+      "source": "TechCrunch",
+      "date": "2026-12-13T21:51:05.000Z"
     },
     {
       "id": 10,
-      "title": "En 1962 un remoto pueblo de Tanzania sufrió una epidemia de risas. A día de hoy todavía no hemos logrado curarla",
-      "url": "https://www.xataka.com/magnet/1962-remoto-pueblo-tanzania-sufrio-epidemia-risas-a-dia-hoy-todavia-no-hemos-logrado-curarla-1",
-      "source": "Xataka",
-      "date": "2026-12-12T21:01:20.000Z"
+      "title": "Albanese Meets AI Chiefs as Fallout From Cyberattacks Lingers",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOUJ2UGpDa3BHVnc0YmRMaTM2bG91TjJaWUpJRkJrVVFfd1hrYlN6SHh4WC1CY0J0T2syMndvNTlyRy05bmg2WkVjZzV0dXFYVXBzbFdwOTU3aUFWQ05YU0JqZnpra01JWGRzMG1RN2tycVBEZ3hmVUZITUwyb1FicUY4X1BHLVNnT3czanlDbXZIc2NNYzNaQUhHWDgxSTlQSmFHSVFWSUd0SndPX1pEREdB?oc=5",
+      "source": "Google News · IA · via Bloomberg",
+      "date": "2026-12-13T21:19:50.000Z"
     },
     {
       "id": 11,
-      "title": "Its founders insist the event platform offers a simple service for free. But in a time when users are aware of privacy and surveillance, …",
-      "url": "https://bsky.app/profile/theverge.com/post/3n4iqqajo4m2x",
-      "source": "The Verge en Bluesky · via The Verge",
-      "date": "2026-12-12T20:30:01.692Z"
+      "title": "La CIA creó hace décadas la guía perfecta para sabotear economías. Hoy es una lección para cualquier empresa",
+      "url": "https://www.xataka.com/magnet/cia-creo-hace-decadas-guia-perfecta-para-sabotear-economias-hoy-leccion-para-cualquier-empresa-2",
+      "source": "Xataka",
+      "date": "2026-12-13T21:01:19.000Z"
     },
     {
       "id": 12,
-      "title": "a16z leads $660m equity round for aerospace supplier Amca",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPX0Y3S0pRc0k2UW5uNzFGT01WbERFbWNyWmRrdVZ3aHd6YWtTQXd6QlFXeTE1dDVUWUdZRi0ybjlONHc5d29raUxRdERDZ1VJSkNaSlhiQlkyWkZHUVQxeG9wdGV2MG53R2VNZkVxRjhmWEY3Rnlrb0E1OGZZRl9XT0ZMYmFaOWFpaE5Gd0N2ZnpPQ0RJMjdzWDU0TXplRElrMWt1MA?oc=5",
-      "source": "a16z · via Alternatives Watch",
-      "date": "2026-12-12T20:24:22.000Z"
+      "title": "Justice made more music for GTA VI than the rest of their albums combined",
+      "url": "https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview",
+      "source": "The Verge",
+      "date": "2026-12-13T19:43:13.000Z"
     },
     {
       "id": 13,
+      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+      "url": "https://gravitylinux.org/blog/m4-release/",
+      "source": "Hacker News",
+      "date": "2026-12-13T19:39:58.000Z"
+    },
+    {
+      "id": 14,
+      "title": "People worry they'll forget how to think for themselves, Anthropic survey finds",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcnFXUEM1OHZBYkk5NV9FSGlxQUtkNzlFeW9QNVRhV3ByOXlvYS1GOVgydXZ3cVZzM2k0ZklGOEg2Nk5EYkhobUt4WGNzZjZEZXJjSVhpYVR3NFI5aWV5alNJYmZMRndPM2NvN05aa19Qem02M0pzQ3l6dTRKLXFTR1F0UU9FS2R5TU5NaC1pVlUyM0xScVJtNTFJWUUxUVdpVlpyaw?oc=5",
+      "source": "Anthropic · via The Decoder",
+      "date": "2026-12-13T19:15:52.000Z"
+    },
+    {
+      "id": 15,
+      "title": "Las mejores actuaciones del 2026",
+      "url": "https://hipertextual.com/cine-television/las-mejores-actuaciones-del-2026/",
+      "source": "Hipertextual",
+      "date": "2026-12-13T19:00:00.000Z"
+    },
+    {
+      "id": 16,
+      "title": "I asked my AI agent for headings. It replied \"Thank you for sharing.\"",
+      "url": "https://dev.to/thevediwho/i-asked-my-ai-agent-for-headings-it-replied-thank-you-for-sharing-3j4l",
+      "source": "dev.to · IA · via Vaibhav Dwivedi",
+      "date": "2026-12-13T18:24:29.000Z"
+    },
+    {
+      "id": 17,
+      "title": "AI Token Spend Tripled as Price per Token Fell 71%: a16z",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSmJpbm9iV2dCcDFIcEtZNDNfMEUxaFNndnBYcDZoeUtwNzZqTjRMRUdzQ2kxbW9oaVNibXlyUEtZdzQxby1jQjJyRDlpOXhtbm8yeU93N08xZ1hzLWJRQktqcW5mNU1iaUxqTGtPcV96bmNZeEtNYXhLTmlYTk0yVlpxdVRtZw?oc=5",
+      "source": "a16z · via FourWeekMBA",
+      "date": "2026-12-13T18:14:56.000Z"
+    },
+    {
+      "id": 18,
+      "title": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
+      "url": "https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html",
+      "source": "CNBC Tech",
+      "date": "2026-12-13T15:46:31.000Z"
+    },
+    {
+      "id": 19,
+      "title": "Mistral and Morocco Release Open-Source AI Model That Transcribes Darija in Real Time",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbUJpel8yT1V1RVBfV0N5RTJ3U2JjdUQyUGN1MnZVSVMzWUtpbnJmVnJiVkNTdVRaR2k4LVBzZXlfYV9uYXBwNGIxQUNod1E4dFpMeGxUMUpaVnM1cGZKR0dtYUtORjRvQ1Z0dmxLRUtTcFVUcXd2NkpSdEJ3WWlIRV91MVFrWGhDMDNUNi02bjNiVnBsU3NjYWdTQ2lETFkySWlhYkhBdVZOUQ?oc=5",
+      "source": "Mistral AI · via iAfrica.com",
+      "date": "2026-12-13T14:51:51.000Z"
+    },
+    {
+      "id": 20,
+      "title": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
+      "url": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/",
+      "source": "Ars Technica",
+      "date": "2026-12-13T12:05:14.000Z"
+    },
+    {
+      "id": 21,
+      "title": "Rocco Essential Fridge Review: Is the New Model Worth It?",
+      "url": "https://www.wired.com/review/rocco-essential-fridge/",
+      "source": "Wired",
+      "date": "2026-12-13T12:04:00.000Z"
+    },
+    {
+      "id": 22,
+      "title": "Carney sets out up to C$1.6 billion Cohere investment in Canada’s AI sovereignty agenda",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSUVNeGFObFB1d0pobGtRZmUzY0lFTjhmUXJqd01sUjdQZ05HbnlSOV93ekdGd1oxbDF1eGQ0WVRXNUxpWTdKR2ppRExWblVCNnJXWVhVdEtWRW54c0xyY05kQUwwaEZQRDhXNzlnRHlHa0VPRXFqZWtwNV9CTVlzR1pYZ001WkJaZzZSUXhTOGZ0RlZ6bWYwT1c1N1k4bVFJRGpMbk9TSVU2cm9mVGZ3OXNjM1prdTViYmhVenBR?oc=5",
+      "source": "Cohere · via Superpower Daily",
+      "date": "2026-12-13T07:40:00.000Z"
+    },
+    {
+      "id": 23,
+      "title": "This app uses Wikipedia to surface interesting surprises near you",
+      "url": "https://www.fastcompany.com/91646964/local-wikipedia?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
+      "source": "Fast Company Tech",
+      "date": "2026-12-13T05:30:00.000Z"
+    },
+    {
+      "id": 24,
       "title": "Researchers derailed AI cyberattacks with video games",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
       "source": "The Verge AI",
       "date": "2026-12-12T19:13:02.000Z"
     },
     {
-      "id": 14,
-      "title": "Las peores actuaciones del año 2026",
-      "url": "https://hipertextual.com/cine-television/las-peores-actuaciones-del-ano-2026/",
-      "source": "Hipertextual",
-      "date": "2026-12-12T19:00:00.000Z"
-    },
-    {
-      "id": 15,
-      "title": "I tested a bunch of Switch 2 screen protectors, and these are the best",
-      "url": "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte",
-      "source": "The Verge",
-      "date": "2026-12-12T18:00:00.000Z"
-    },
-    {
-      "id": 16,
-      "title": "Mistral AI Meetup Kuala Lumpur at a CatFe (BYOD)",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPOUFiMVdFNVRkalZoQUxyTDZKVHRRVC1DSzh2RGJnY1hWTkRmT0dVUGhUMUFCVHl3Y1FZVFN3VjZGMEswMWlDU0VmQWFJN0lyZWkzYldTc3lxWjQtZVpyZFdfejh2Yy1uamFLbFhnRGdIeFZycXlUVERiX2czcGgwS2ZHV25rOVpPWFVzTW9IZVRVWHNlQ2l3c2Ezek5LQjJQLV9mMG5RV05ZVHNoWThwVE1CUmFKZW03TUE?oc=5",
-      "source": "Mistral AI · via Superpower Daily",
-      "date": "2026-12-12T16:32:59.000Z"
-    },
-    {
-      "id": 17,
-      "title": "At AI Summit New York, the AI industry is asking who will govern agents, pay for compute and train the workforce",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5jZUNzUUltLVV2cjBaQlE3bklPSnVJY1BtbE0yQkpMdEZERnFjdmRsRlJBVlJVT1FSWnZNa1dPR0dfNVc5dzRQU2N3S01KQ1A0MnhTYko0R0JSYUloNzVqTm9kcEZSWXZ2NGhuTGVmY3p6QWVxU0dGekFLOXJEM0U?oc=5",
-      "source": "Google News · Eventos tech · via International Business Times",
-      "date": "2026-12-12T16:26:10.000Z"
-    },
-    {
-      "id": 18,
-      "title": "Amazon’s Fauna wants to build ‘robots for everyone.’ Its humanoids still have a way to go",
-      "url": "https://www.cnbc.com/2026/12/12/amazons-fauna-is-building-robots-for-everyone-its-still-early.html",
-      "source": "CNBC Tech",
-      "date": "2026-12-12T13:00:01.000Z"
-    },
-    {
-      "id": 19,
-      "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
-      "url": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
-      "source": "Wired",
-      "date": "2026-12-12T13:00:00.000Z"
-    },
-    {
-      "id": 20,
-      "title": "For sale: Custom space program, ready to launch",
-      "url": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/",
-      "source": "Ars Technica",
-      "date": "2026-12-12T12:11:14.000Z"
-    },
-    {
-      "id": 21,
-      "title": "15 tech gifts for people who want to spend more time offline",
-      "url": "https://www.fastcompany.com/91645690/15-tech-gifts-for-people-who-want-to-spend-more-time-offline-phone-music-polaroid-kindle-ebay?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
-      "source": "Fast Company Tech",
-      "date": "2026-12-12T10:00:00.000Z"
-    },
-    {
-      "id": 22,
-      "title": "Cohere Transcribe 2 and Nano: AI speech recognition",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcnV5cV9JUEV5bE9WV2Nsa20zNVJfRm9td0c5RWhyaXVUcUlpTlBOa3NJbnZwX2hRd1NoUFczcEZBYlFERU1wczk2YmtkYzg0LXJnM2N4RnZGSVNqUGFVSjFPc0lTajdqYklSVThFSFZqNmVKcmw2MXZVclgzcEFkNm5vVzhDTDVHNDlLYUlQajg3MFFETHhmNDJyTWJINV8wS25ya1hCYlZqZllqMThULUd6ZmZoY3NybWpCcWJn?oc=5",
-      "source": "Cohere · via KarloBag.eu",
-      "date": "2026-12-12T08:13:09.000Z"
-    },
-    {
-      "id": 23,
-      "title": "POKO",
-      "url": "https://www.producthunt.com/products/poko",
-      "source": "Product Hunt",
-      "date": "2026-12-12T07:15:34.000Z"
-    },
-    {
-      "id": 24,
-      "title": "La 'startup' de Marbella que desafía a Silicon Valley en inteligencia artificial macroeconómica",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOQ0hveEdJckpTSGlPUGpMdTVZc20ySWFJa1JBRWhwT3lCZ3JqMWgxZEFZUWlwdDl2OXJBZXMxTkNyUEhnV3BIb1NGdm5lbWU5dF92RWt3dS1YYTRtR1ZZZEZhQTVPQlpoeHhuYlJ6ajl3aVdlaEprbmdZZUY0VlhidUtnZF9YZ3Vvc1l6SmlQUC0tSDdBS2pqQ0ZmNVBFLVQtQnd3eGF1X18tY3dOUE0zOG9uVG5ON0UzZnBqRm1wVWM1QTA2dmhvZ2FEZ3NqU0UtSjJxWWJvRVdSMy1TdGFKeGdWckpvcUJfX3pLcWJBZ2JNRFnSAfgBQVVfeXFMTmV6cXlrek13SzV2UGZVUWItVVNsUWs4OWVraVpBa0NGc0g5TFNYQUFpem5fYzVBc2s2ckNlMkZvZE50T09hS2FNaE1xZVFWOHJzMEl6NTkyWFUxclZLMS0yMURNNG9IRFMtN1RXRzlFYnRFV2xJX3BFVTVlSDdWSXZCaC1VaUgyT0FFYWxIUV8yYldCakp5OVhxZFRrU2h5N28tcl9TTGo1Z2IyaWZQX1R5MDRwSHlaeWo1Mkc2NU9vZVBCZHRpWk15YUt5VlFBTlNtVGFHckRzeldJc1kwWm80VHNTbnhqcTJEVVBOYWpSdWtpSl9YdnY?oc=5",
-      "source": "Google News · Tecnología (ES) · via El Español",
-      "date": "2026-12-12T05:30:00.000Z"
-    },
-    {
       "id": 25,
-      "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
-      "url": "https://arxiv.org/abs/2612.15599",
-      "source": "arXiv cs.AI",
-      "date": "2026-12-12T05:00:00.000Z"
+      "title": "LittlePost",
+      "url": "https://www.producthunt.com/products/littlepost",
+      "source": "Product Hunt",
+      "date": "2026-12-12T13:58:34.000Z"
     },
     {
       "id": 26,
-      "title": "How to Organize Research With Perplexity Spaces",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE44QkpfSkc4eFRaU05OcTljd3VRWnN0TkoxblZDVVZTU3hYMmZlWTMydHBFcmc1VkRIZk1xa1hfbUl0V21RbndjdjRyYXBfRUdnMTBuNVhkMXR3akJJc0FJUFJwQ2FmMjJmbjlkOVVLZHpST1JVZUw1NQ?oc=5",
-      "source": "Perplexity · via Online Tech Tips",
-      "date": "2026-12-12T04:49:50.000Z"
-    },
-    {
-      "id": 27,
       "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
       "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
       "source": "Latent Space",
       "date": "2026-12-12T04:30:34.000Z"
-    },
-    {
-      "id": 28,
-      "title": "Grok Visa Data: State Official Charged (FBI Affidavit)",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZkg4TS1FSEdoTm1STWxuSjFSS2oyQnlwWG5XWktITXYxMEhQUldZQWVhaWZpZU9zdTZ4eW83S25acVhmdDBpMmVjWTk5Z2RKb1llRGlVcVhNd0dzZUdnby05a09nV014YzZQUUFISDZLV0dPSEplVmdOcmJRZGJVb2ZfTl9DTDlIQWlvOG9oUDFDZ1JVRXlRTW5fT2E?oc=5",
-      "source": "xAI · via explainx.ai",
-      "date": "2026-12-12T00:00:00.000Z"
-    },
-    {
-      "id": 29,
-      "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
-      "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
-      "source": "Simon Willison",
-      "date": "2026-12-11T23:52:35.000Z"
-    },
-    {
-      "id": 30,
-      "title": "The Week’s 10 Biggest Funding Rounds: AI, Space And Defense Tech Lead The Lineup",
-      "url": "https://news.crunchbase.com/venture/biggest-funding-rounds-ai-space-defense-blue-origin-amca/",
-      "source": "Crunchbase News",
-      "date": "2026-12-11T18:58:13.000Z"
-    },
-    {
-      "id": 31,
-      "title": "Why dim software factories are the way forward",
-      "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
-      "source": "MIT Technology Review",
-      "date": "2026-12-11T18:23:07.000Z"
-    },
-    {
-      "id": 32,
-      "title": "Graphcore cofounder seeks funds for new AI chip startup — reports",
-      "url": "https://sifted.eu/articles/graphcore-nigel-toon-founder-new-startup/",
-      "source": "Sifted",
-      "date": "2026-12-11T16:06:07.000Z"
-    },
-    {
-      "id": 33,
-      "title": "Advice for new people in ML",
-      "url": "https://www.interconnects.ai/p/advice-for-new-people-in-ml",
-      "source": "Interconnects",
-      "date": "2026-12-11T14:29:50.000Z"
-    },
-    {
-      "id": 34,
-      "title": "AI debates debunked",
-      "url": "https://www.bensbites.com/p/ai-debates-debunked",
-      "source": "Ben's Bites",
-      "date": "2026-12-11T14:02:23.000Z"
-    },
-    {
-      "id": 35,
-      "title": "Ex-special forces founders raise $24.5M to bring military tactics to disasters",
-      "url": "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/",
-      "source": "TechCrunch Startups",
-      "date": "2026-12-11T06:13:00.000Z"
     }
   ],
   "stats": {
-    "posts": 220,
-    "sourcesOk": 62,
-    "sourcesFailed": 1
+    "posts": 158,
+    "sourcesOk": 61,
+    "sourcesFailed": 2
   },
   "generator": "headlines"
 }

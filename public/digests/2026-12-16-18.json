@@ -1,0 +1,529 @@
+{
+  "id": "2026-12-16-18",
+  "generatedAt": "2026-12-16T18:33:50.966Z",
+  "periodStart": "2026-12-14T18:33:50.966Z",
+  "periodEnd": "2026-12-16T18:33:50.966Z",
+  "title": "Titulares del 16 de diciembre",
+  "subtitle": "220 titulares de las últimas 48 horas, agrupados por categoría y sin resumen editorial.",
+  "sections": [
+    {
+      "topic": "IA",
+      "emoji": "🤖",
+      "category": "ai",
+      "summary": "Titulares recientes de ia. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "text": "You can talk to Muse on Meta’s AI smart glasses now",
+          "sources": [
+            4
+          ]
+        },
+        {
+          "text": "Pope Leo's 2027 peace message raises alarm over dangers of AI use in warfare and space",
+          "sources": [
+            5
+          ]
+        },
+        {
+          "text": "The Download: The internet&#8217;s bot takeover and introducing AI @ Work",
+          "sources": [
+            29
+          ]
+        },
+        {
+          "text": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
+          "sources": [
+            33
+          ]
+        },
+        {
+          "text": "Artificial Intelligence for Predicting Patient Reported Outcome Measures (PROMs) Scores from Free Text: A Proof-of-Concept Study with the EuroQol-5D-3L and Transformer Models",
+          "sources": [
+            34
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Labs IA",
+      "emoji": "🧪",
+      "category": "labs",
+      "summary": "Titulares recientes de labs ia. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "Streaming Market Data at Scale with NVIDIA Holoscan Finance",
+          "sources": [
+            15
+          ]
+        },
+        {
+          "text": "Anthropic names Arm a leading co-developer of its Model Hardware Standard for AI agents",
+          "sources": [
+            17
+          ]
+        },
+        {
+          "text": "Advancing frontier cyber defense with Gemini Titanium",
+          "sources": [
+            19
+          ]
+        },
+        {
+          "text": "Advancing frontier cyber defense with Gemini Titanium",
+          "sources": [
+            20
+          ]
+        },
+        {
+          "text": "TCS & Mistral test AI crash engineering for automakers",
+          "sources": [
+            26
+          ]
+        },
+        {
+          "text": "OpenAI and Microsoft are unleashing a doom-loop for news media",
+          "sources": [
+            28
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Startups",
+      "emoji": "🚀",
+      "category": "startups",
+      "summary": "Titulares recientes de startups. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "Announcing YC Top Companies 2026",
+          "sources": [
+            14
+          ]
+        },
+        {
+          "text": "Breaking the News",
+          "sources": [
+            18
+          ]
+        },
+        {
+          "text": "SpaceX alum raises $10m pre-seed to launch low-cost missions to Mars",
+          "sources": [
+            23
+          ]
+        },
+        {
+          "text": "Orange Collective has a new playbook for AI-native venture capital",
+          "sources": [
+            27
+          ]
+        },
+        {
+          "text": "New Unicorns Hit A 2026 Low In November As Anthropic’s IPO Took Nearly $1T Off The Leaderboard",
+          "sources": [
+            30
+          ]
+        },
+        {
+          "text": "Vanta lays off 16% of staff, CEO says company got more sluggish as it grew",
+          "sources": [
+            31
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Negocios",
+      "emoji": "💼",
+      "category": "business",
+      "summary": "Titulares recientes de negocios. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
+          "sources": [
+            6
+          ]
+        },
+        {
+          "text": "Han llegado a Action todas estas luces LED navideñas (desde 0,99 euros) a tiempo para rematar la decoración de casa antes de Nochebuena",
+          "sources": [
+            7
+          ]
+        },
+        {
+          "text": "El Gemini más sorprendente de Google no sirve para chatear: encuentra fallos de seguridad ocultos",
+          "sources": [
+            9
+          ]
+        },
+        {
+          "text": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+          "sources": [
+            10
+          ]
+        },
+        {
+          "text": "Google unveils Gemini Titanium, a cybersecurity AI model that found more than 100 critical vulnerabilities in 48 hours",
+          "sources": [
+            21
+          ]
+        },
+        {
+          "text": "Un grupo de Estados de EE UU demanda a las grandes empresas de la IA por “actividad ultrapeligrosa” para la humanidad",
+          "sources": [
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Eventos",
+      "emoji": "📅",
+      "category": "events",
+      "summary": "Titulares recientes de eventos. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "The Context Layer for Enterprise AI: Our Investment in Databricks",
+          "sources": [
+            11
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Tech",
+      "emoji": "💻",
+      "category": "tech",
+      "summary": "Titulares recientes de tech. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "I tested several cases for the Switch 2 and these are the best",
+          "sources": [
+            3
+          ]
+        },
+        {
+          "text": "Google has agreed to pay $1 billion to settle FTC case involving AI and child privacy",
+          "sources": [
+            8
+          ]
+        },
+        {
+          "text": "Google’s hard stance on AI search in schools just cost it $1 billion",
+          "sources": [
+            12
+          ]
+        },
+        {
+          "text": "Speaker-designee Hakeem Jeffries releases an \"AI Bill of Rights\", laying out 10 pillars that detail Democrats' plan to regulate the tech in the next Congress (Justin Papp/CNBC)",
+          "sources": [
+            13
+          ]
+        },
+        {
+          "text": "Democrats want AI datacenters to pay for their power habit",
+          "sources": [
+            16
+          ]
+        },
+        {
+          "text": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+          "sources": [
+            22
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Comunidad",
+      "emoji": "💬",
+      "category": "community",
+      "summary": "Titulares recientes de comunidad. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "Muse is arriving on Meta’s glasses in beta, but not all of the features are ready to go.﻿ www.theverge.com/ai-artificia...",
+          "sources": [
+            2
+          ]
+        },
+        {
+          "text": "Once Upon Agentic AI (Part 3): Two specialist agents and a Game Master using A2A",
+          "sources": [
+            25
+          ]
+        },
+        {
+          "text": "datasette 1.0a49",
+          "sources": [
+            32
+          ]
+        },
+        {
+          "text": "OpenAI's Skydive feels like the future",
+          "sources": [
+            35
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "source": "Hugging Face · Modelos",
+      "date": "2026-12-16T18:33:51.861Z"
+    },
+    {
+      "id": 2,
+      "title": "Muse is arriving on Meta’s glasses in beta, but not all of the features are ready to go.﻿ www.theverge.com/ai-artificia...",
+      "url": "https://bsky.app/profile/theverge.com/post/3n4sm2odduw2f",
+      "source": "The Verge en Bluesky · via The Verge",
+      "date": "2026-12-16T18:33:00.729Z"
+    },
+    {
+      "id": 3,
+      "title": "I tested several cases for the Switch 2 and these are the best",
+      "url": "https://www.theverge.com/reviews/691319/best-switch-2-cases",
+      "source": "The Verge",
+      "date": "2026-12-16T18:31:40.000Z"
+    },
+    {
+      "id": 4,
+      "title": "You can talk to Muse on Meta’s AI smart glasses now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+      "source": "The Verge AI",
+      "date": "2026-12-16T18:30:00.000Z"
+    },
+    {
+      "id": 5,
+      "title": "Pope Leo's 2027 peace message raises alarm over dangers of AI use in warfare and space",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOU0NiMkVBWUZEVFN5SERvMllFbHI5OFo5YXZQa0w0dUs4eVZ1a3duMTM5UG9jakd3Z3o5Q2E2akRJWi1RUERtNGQtQUhmZUJvOTBveFBrdlM5TlcwTEMtcG13bmpJSVJLRXIwWmVnbXZSZWdSOEVhRFJRckJTM3M5bHd4RURabTNjUGFYTkVzdHhVUlRsMklITUJfXzFUXzRVTVVsSFZCX0g4UHkzSEhVTDQwaw?oc=5",
+      "source": "Google News · IA · via National Catholic Reporter",
+      "date": "2026-12-16T18:27:26.000Z"
+    },
+    {
+      "id": 6,
+      "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
+      "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
+      "source": "CNBC Tech",
+      "date": "2026-12-16T18:21:38.000Z"
+    },
+    {
+      "id": 7,
+      "title": "Han llegado a Action todas estas luces LED navideñas (desde 0,99 euros) a tiempo para rematar la decoración de casa antes de Nochebuena",
+      "url": "https://www.xataka.com/seleccion/han-llegado-a-action-todas-estas-luces-led-navidenas-0-99-euros-a-tiempo-para-rematar-decoracion-casa-antes-nochebuena",
+      "source": "Xataka",
+      "date": "2026-12-16T18:15:58.000Z"
+    },
+    {
+      "id": 8,
+      "title": "Google has agreed to pay $1 billion to settle FTC case involving AI and child privacy",
+      "url": "https://www.engadget.com/2348265/google-has-agreed-to-play-1-billion-to-settle-ftc-case-involving-ai-and-child-privacy/",
+      "source": "Engadget",
+      "date": "2026-12-16T18:06:54.000Z"
+    },
+    {
+      "id": 9,
+      "title": "El Gemini más sorprendente de Google no sirve para chatear: encuentra fallos de seguridad ocultos",
+      "url": "https://hipertextual.com/inteligencia-artificial/google-gemini-titanium-ia-ciberseguridad/",
+      "source": "Hipertextual",
+      "date": "2026-12-16T18:05:00.000Z"
+    },
+    {
+      "id": 10,
+      "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+      "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+      "source": "TechCrunch",
+      "date": "2026-12-16T18:00:00.000Z"
+    },
+    {
+      "id": 11,
+      "title": "The Context Layer for Enterprise AI: Our Investment in Databricks",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYnFxTXpCOFA4RkNBRDZoVkVUWnNMaVhCdGdUSGNMSm5pS01HaENkRFJHMkRod0kwanVzU0VXejZUTnhvU0ZBU3BMdmRiYkFodU9TRmZWY1h5anlPSkxzdTY1bWN4MTM0dGlZcW15UVFQb3ZTdzRFQ0FneUhzODBVRmJ3?oc=5",
+      "source": "Google News · Eventos tech · via Summit Partners",
+      "date": "2026-12-16T17:53:08.000Z"
+    },
+    {
+      "id": 12,
+      "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+      "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+      "source": "Ars Technica",
+      "date": "2026-12-16T17:49:10.000Z"
+    },
+    {
+      "id": 13,
+      "title": "Speaker-designee Hakeem Jeffries releases an \"AI Bill of Rights\", laying out 10 pillars that detail Democrats' plan to regulate the tech in the next Congress (Justin Papp/CNBC)",
+      "url": "https://www.techmeme.com/261216/p58#a261216p58",
+      "source": "Techmeme",
+      "date": "2026-12-16T17:45:01.000Z"
+    },
+    {
+      "id": 14,
+      "title": "Announcing YC Top Companies 2026",
+      "url": "https://www.ycombinator.com/blog/introducing-the-2026-yc-top-100-companies/",
+      "source": "Y Combinator Blog",
+      "date": "2026-12-16T17:29:00.000Z"
+    },
+    {
+      "id": 15,
+      "title": "Streaming Market Data at Scale with NVIDIA Holoscan Finance",
+      "url": "https://developer.nvidia.com/blog/streaming-market-data-at-scale-with-nvidia-holoscan-finance/",
+      "source": "NVIDIA Developer",
+      "date": "2026-12-16T17:00:00.000Z"
+    },
+    {
+      "id": 16,
+      "title": "Democrats want AI datacenters to pay for their power habit",
+      "url": "https://www.theregister.com/on-prem/2026/12/16/democrats-want-ai-datacenters-to-pay-for-their-power-habit/5317077",
+      "source": "The Register",
+      "date": "2026-12-16T16:45:00.000Z"
+    },
+    {
+      "id": 17,
+      "title": "Anthropic names Arm a leading co-developer of its Model Hardware Standard for AI agents",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORko3MkQ4aWNRV3JkVUxOTXM2bDg2enVqQkphVFFGeXBGMXJuNEdwSUlmT05DX3FPOFJ2bDJhNl9Xc1RoQWJERXh3STZCY0ppemRENkk5YTEzMjNnX05QOEltaThhWE5zV3YtcF9uRlNCUG8zWlA3N1RyVmJMNVVHMm9wdkU?oc=5",
+      "source": "Anthropic · via R&D World",
+      "date": "2026-12-16T16:11:00.000Z"
+    },
+    {
+      "id": 18,
+      "title": "Breaking the News",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1JQTRpRU1ON2xaMFNXM3pKem5Ray0tT1ZzazNqcFZaMXdTYkVWQTI4dy1vbDE1aFN3eTZQNFBtd2hsaEdsSktNc21GeXpHQW4tRC16blFRWmRYUWdhZmZMQXlQTnlmdw?oc=5",
+      "source": "a16z · via The Baffler",
+      "date": "2026-12-16T16:08:04.000Z"
+    },
+    {
+      "id": 19,
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "source": "Google DeepMind",
+      "date": "2026-12-16T16:00:35.000Z"
+    },
+    {
+      "id": 20,
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "source": "Google AI",
+      "date": "2026-12-16T16:00:00.000Z"
+    },
+    {
+      "id": 21,
+      "title": "Google unveils Gemini Titanium, a cybersecurity AI model that found more than 100 critical vulnerabilities in 48 hours",
+      "url": "https://venturebeat.com/security/google-unveils-gemini-titanium-a-cybersecurity-ai-model-that-found-more-than-100-critical-vulnerabilities-in-48-hours",
+      "source": "VentureBeat",
+      "date": "2026-12-16T16:00:00.000Z"
+    },
+    {
+      "id": 22,
+      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+      "source": "Hacker News",
+      "date": "2026-12-16T15:54:59.000Z"
+    },
+    {
+      "id": 23,
+      "title": "SpaceX alum raises $10m pre-seed to launch low-cost missions to Mars",
+      "url": "https://sifted.eu/articles/lore-space-spacex-alum-pre-seed-round/",
+      "source": "Sifted",
+      "date": "2026-12-16T15:53:23.000Z"
+    },
+    {
+      "id": 24,
+      "title": "Un grupo de Estados de EE UU demanda a las grandes empresas de la IA por “actividad ultrapeligrosa” para la humanidad",
+      "url": "https://elpais.com/us/2026-12-16/un-grupo-de-estados-de-ee-uu-demanda-a-las-grandes-empresas-de-la-ia-por-actividad-ultrapeligrosa-para-la-humanidad.html",
+      "source": "El País Tecnología",
+      "date": "2026-12-16T15:43:02.000Z"
+    },
+    {
+      "id": 25,
+      "title": "Once Upon Agentic AI (Part 3): Two specialist agents and a Game Master using A2A",
+      "url": "https://dev.to/aws/once-upon-agentic-ai-part-3-two-specialist-agents-and-a-game-master-using-a2a-2eo7",
+      "source": "dev.to · IA · via TheWitcherish",
+      "date": "2026-12-16T15:36:13.000Z"
+    },
+    {
+      "id": 26,
+      "title": "TCS & Mistral test AI crash engineering for automakers",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNN29qTC04bEx4eW1CekFPNUhQU2hvSk5MMTdHaXhzTWE0SFd1MzBvUnZoLUdkWWVld1F1ZGJrRWJpTUpOUjdDYlo5RFBTNFV5UkltdlNqUDhLMXZlbnJSUklmSUJkVlVaZ3NCNDQ0cXdFMldTRTluTW52eVZaTVltX3V6TE9jNlU?oc=5",
+      "source": "Mistral AI · via IT Brief UK",
+      "date": "2026-12-16T15:28:04.000Z"
+    },
+    {
+      "id": 27,
+      "title": "Orange Collective has a new playbook for AI-native venture capital",
+      "url": "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/",
+      "source": "TechCrunch Venture",
+      "date": "2026-12-16T15:15:05.000Z"
+    },
+    {
+      "id": 28,
+      "title": "OpenAI and Microsoft are unleashing a doom-loop for news media",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQenZOMm1VbnlvYTZYZElHby10TG1feTZGdjMtdGtWRHd3clE4MnpEZkc3a2xad1hxLTVnemxxQlRDejRUNWpBczNmem9wbENMVnNkcFRlb1Y0TlhWWkxoZW0zbzgzY09sb1ZWZGRvdlVOU3ZkTjV5VE1mMktPaXBWZXNXb9IBiAFBVV95cUxOdkZIR25GNFROQUw5VzFOV3dSVUhocEp0VjdVTDdzNnRuMDljb2ZpcVpmS0FpTU5qZzY2S3o1Y0pYSXBIMDVnbk1sVHFtUk1xZnNJLW01SHlhMGZ2RlVJaXJKOGxLdWw5OXE0XzQwamNaUUZ6RU5KQmIxbnU0d3NLT0kybUh6UGJJ?oc=5",
+      "source": "Microsoft AI · via The Hill",
+      "date": "2026-12-16T14:30:00.000Z"
+    },
+    {
+      "id": 29,
+      "title": "The Download: The internet&#8217;s bot takeover and introducing AI @ Work",
+      "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
+      "source": "MIT Technology Review",
+      "date": "2026-12-16T14:10:00.000Z"
+    },
+    {
+      "id": 30,
+      "title": "New Unicorns Hit A 2026 Low In November As Anthropic’s IPO Took Nearly $1T Off The Leaderboard",
+      "url": "https://news.crunchbase.com/startups/new-unicorns-crunchbase-board-valuation-anthropic-ai-deeptech/",
+      "source": "Crunchbase News",
+      "date": "2026-12-16T12:00:45.000Z"
+    },
+    {
+      "id": 31,
+      "title": "Vanta lays off 16% of staff, CEO says company got more sluggish as it grew",
+      "url": "https://techcrunch.com/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew/",
+      "source": "TechCrunch Startups",
+      "date": "2026-12-16T06:45:18.000Z"
+    },
+    {
+      "id": 32,
+      "title": "datasette 1.0a49",
+      "url": "https://simonwillison.net/2026/Dec/16/datasette/",
+      "source": "Simon Willison",
+      "date": "2026-12-16T05:30:37.000Z"
+    },
+    {
+      "id": 33,
+      "title": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
+      "url": "https://arxiv.org/abs/2612.22966",
+      "source": "arXiv cs.AI",
+      "date": "2026-12-16T05:00:00.000Z"
+    },
+    {
+      "id": 34,
+      "title": "Artificial Intelligence for Predicting Patient Reported Outcome Measures (PROMs) Scores from Free Text: A Proof-of-Concept Study with the EuroQol-5D-3L and Transformer Models",
+      "url": "https://arxiv.org/abs/2612.23052",
+      "source": "arXiv cs.CL",
+      "date": "2026-12-16T05:00:00.000Z"
+    },
+    {
+      "id": 35,
+      "title": "OpenAI's Skydive feels like the future",
+      "url": "https://www.platformer.news/openais-skydive-feels-like-the-future/",
+      "source": "Platformer",
+      "date": "2026-12-16T01:45:46.000Z"
+    }
+  ],
+  "stats": {
+    "posts": 220,
+    "sourcesOk": 62,
+    "sourcesFailed": 1
+  },
+  "generator": "headlines"
+}

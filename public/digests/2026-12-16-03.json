@@ -1,0 +1,555 @@
+{
+  "id": "2026-12-16-03",
+  "generatedAt": "2026-12-16T03:21:40.068Z",
+  "periodStart": "2026-12-14T03:21:40.068Z",
+  "periodEnd": "2026-12-16T03:21:40.068Z",
+  "title": "Titulares del 16 de diciembre",
+  "subtitle": "220 titulares de las últimas 48 horas, agrupados por categoría y sin resumen editorial.",
+  "sections": [
+    {
+      "topic": "IA",
+      "emoji": "🤖",
+      "category": "ai",
+      "summary": "Titulares recientes de ia. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "text": "Trump, Xi and Europeans differ over global AI rules",
+          "sources": [
+            4
+          ]
+        },
+        {
+          "text": "Gemini’s computer use is now free on Mac",
+          "sources": [
+            26
+          ]
+        },
+        {
+          "text": "The Download: Teaching robots to move and the AI clone economy",
+          "sources": [
+            33
+          ]
+        },
+        {
+          "text": "Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning",
+          "sources": [
+            36
+          ]
+        },
+        {
+          "text": "The Correlation Mirage: Benchmark Dependence Collapses for Top-Performing LLMs",
+          "sources": [
+            37
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Labs IA",
+      "emoji": "🧪",
+      "category": "labs",
+      "summary": "Titulares recientes de labs ia. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "Microsoft Doubles Commercial Copilot Users as Enterprise AI Battle Heats Up",
+          "sources": [
+            10
+          ]
+        },
+        {
+          "text": "Anthropic's 43,000 AI agents at work: The takeaways",
+          "sources": [
+            21
+          ]
+        },
+        {
+          "text": "Google Research 2026: Asking bold questions, accelerating breakthroughs",
+          "sources": [
+            27
+          ]
+        },
+        {
+          "text": "France guarantees half of Mistral’s €229 million computing-facility loan",
+          "sources": [
+            28
+          ]
+        },
+        {
+          "text": "Lyria 4: Evolving music generation into co-production",
+          "sources": [
+            30
+          ]
+        },
+        {
+          "text": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+          "sources": [
+            31
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Startups",
+      "emoji": "🚀",
+      "category": "startups",
+      "summary": "Titulares recientes de startups. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
+          "sources": [
+            13
+          ]
+        },
+        {
+          "text": "Goodfire, one of OpenAI&#8217;s safety auditors, raises $200M at $2.1B valuation",
+          "sources": [
+            17
+          ]
+        },
+        {
+          "text": "Investing in Manifest | Andreessen Horowitz",
+          "sources": [
+            23
+          ]
+        },
+        {
+          "text": "Halter Corrals $255M For AI-Powered Cattle Collars In Year’s Largest Agtech Deal",
+          "sources": [
+            29
+          ]
+        },
+        {
+          "text": "Efficiency over scale: How European AI startups are rethinking sovereignty",
+          "sources": [
+            34
+          ]
+        },
+        {
+          "text": "Nuv1",
+          "sources": [
+            35
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Negocios",
+      "emoji": "💼",
+      "category": "business",
+      "summary": "Titulares recientes de negocios. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
+          "sources": [
+            5
+          ]
+        },
+        {
+          "text": "Cash cow? Halter&#8217;s smart collars now have it valued at $5.3B",
+          "sources": [
+            14
+          ]
+        },
+        {
+          "text": "A compromised software updater kept delivering malware after antivirus quarantined it. Microsoft suspects attackers used AI agents",
+          "sources": [
+            19
+          ]
+        },
+        {
+          "text": "&#8216;Avengers: Doomsday&#8217; (★★★☆☆): al caos de Marvel le pueden las prisas pero Chris Evans salva el regreso de los Vengadores",
+          "sources": [
+            20
+          ]
+        },
+        {
+          "text": "Los robots con IA parecen cada vez más capaces. Una prueba con 20 modelos revela que incluso el mejor falla más de la mitad de las veces",
+          "sources": [
+            22
+          ]
+        },
+        {
+          "text": "Did OpenAI just eat Apple’s lunch?",
+          "sources": [
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Eventos",
+      "emoji": "📅",
+      "category": "events",
+      "summary": "Titulares recientes de eventos. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "Trump says he’s open to AI guardrail talks but rejects establishing broad global regulation",
+          "sources": [
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Tech",
+      "emoji": "💻",
+      "category": "tech",
+      "summary": "Titulares recientes de tech. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "The Trump administration asked Congress to provide $50B in AI-related DOD funding; Emil Michael says it's a \"fraction\" of AI spending in the private sector (Washington Post)",
+          "sources": [
+            2
+          ]
+        },
+        {
+          "text": "Google makes Gemini's ability to do 'repetitive tasks' on Mac available to free users",
+          "sources": [
+            3
+          ]
+        },
+        {
+          "text": "Sky blue is the future of LG’s RGB LED TVs",
+          "sources": [
+            9
+          ]
+        },
+        {
+          "text": "We call upon Congress to protect open source and open-weight A.I.",
+          "sources": [
+            12
+          ]
+        },
+        {
+          "text": "OpenAI floats a technique that makes exploits become more effective as they run",
+          "sources": [
+            15
+          ]
+        },
+        {
+          "text": "FDA approves unproven blood test for multiple cancers; experts wary",
+          "sources": [
+            18
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Comunidad",
+      "emoji": "💬",
+      "category": "community",
+      "summary": "Titulares recientes de comunidad. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "OpenAI's Skydive feels like the future",
+          "sources": [
+            7
+          ]
+        },
+        {
+          "text": "The next iteration of LG’s RGB LED TV, to be shown at CES, will include a cyan LED grouped with red, green, and blue LEDs to provide the …",
+          "sources": [
+            8
+          ]
+        },
+        {
+          "text": "Why my documenter agent starts from the diff, then checks its own draft",
+          "sources": [
+            11
+          ]
+        },
+        {
+          "text": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+          "sources": [
+            16
+          ]
+        },
+        {
+          "text": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+          "sources": [
+            25
+          ]
+        },
+        {
+          "text": "Computers and feet",
+          "sources": [
+            32
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "source": "Hugging Face · Modelos",
+      "date": "2026-12-16T03:21:41.210Z"
+    },
+    {
+      "id": 2,
+      "title": "The Trump administration asked Congress to provide $50B in AI-related DOD funding; Emil Michael says it's a \"fraction\" of AI spending in the private sector (Washington Post)",
+      "url": "https://www.techmeme.com/261215/p55#a261215p55",
+      "source": "Techmeme",
+      "date": "2026-12-16T03:20:13.000Z"
+    },
+    {
+      "id": 3,
+      "title": "Google makes Gemini's ability to do 'repetitive tasks' on Mac available to free users",
+      "url": "https://www.engadget.com/2347493/google-gemini-computer-use-mac-app-free-users/",
+      "source": "Engadget",
+      "date": "2026-12-16T03:15:56.000Z"
+    },
+    {
+      "id": 4,
+      "title": "Trump, Xi and Europeans differ over global AI rules",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb081NWRjeV9RZzBUT0tiRU12Q0hoc1V6Zm5Qd3NXOEdPdkhoQkRwUERncXdQUEptQTFiTWdsdDlSQ19zRVMxOV9hLTJLdHpPb3ROREpZZkNfMEZSaXlJdnB6bGVfa01rUWRmdVozdjVhNmdUc25ST3d1MUYyUV9aNElHdG0xSUVXTUU2Uk8xUURkS2V6UzV1QU8yUnVtdjAyRXMwNjNn?oc=5",
+      "source": "Google News · IA · via Reuters",
+      "date": "2026-12-16T03:05:47.000Z"
+    },
+    {
+      "id": 5,
+      "title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
+      "url": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
+      "source": "CNBC Tech",
+      "date": "2026-12-16T02:54:29.000Z"
+    },
+    {
+      "id": 6,
+      "title": "Trump says he’s open to AI guardrail talks but rejects establishing broad global regulation",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa2ttQ1Q5RUNQOWI0cXRXcXh6RURzY19zSTlNLVpBVmdRUV9wSmZleW5Sc1BsR1ZMQUphZmVYMVd6RWFpOEFRRHMzNnBGczZhTlFxWHdaVFZuaWctZUpEMjJKaWpXYjRjeFFwbm9Jejl5Rm44OFhQOUl0LUh2ZERKMS1pMTg1c2RJSk1pM2ZyaHNvNFl4?oc=5",
+      "source": "Google News · Eventos tech · via AP News",
+      "date": "2026-12-16T02:39:00.000Z"
+    },
+    {
+      "id": 7,
+      "title": "OpenAI's Skydive feels like the future",
+      "url": "https://www.platformer.news/openais-skydive-feels-like-the-future/",
+      "source": "Platformer",
+      "date": "2026-12-16T01:45:46.000Z"
+    },
+    {
+      "id": 8,
+      "title": "The next iteration of LG’s RGB LED TV, to be shown at CES, will include a cyan LED grouped with red, green, and blue LEDs to provide the …",
+      "url": "https://bsky.app/profile/theverge.com/post/3n4qrgw7zks2j",
+      "source": "The Verge en Bluesky · via The Verge",
+      "date": "2026-12-16T01:04:00.569Z"
+    },
+    {
+      "id": 9,
+      "title": "Sky blue is the future of LG’s RGB LED TVs",
+      "url": "https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027",
+      "source": "The Verge",
+      "date": "2026-12-16T01:00:00.000Z"
+    },
+    {
+      "id": 10,
+      "title": "Microsoft Doubles Commercial Copilot Users as Enterprise AI Battle Heats Up",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOa05QSzhXQ2pzM2YtcHNpYXhfQi02dU5LNGt6N0ZCYlVlbE1DVmVqYnlSejJTZ3VjXzVxeDBuSWxnR2ZoWWotUlVWMXVMLXZ2djlMQW1semlHRG1WTjRfcU15SG1UeG1Nemp3STU4QUtvQW03RUtsN19fVUdzZ3VQWHgzdmJPNlRfc1AxOWlRRzZiLXVQVDNzUUpmT2oyZDduZ2NtWHdHZUh6cFRDNVNIU2N6Z3pYc3dPS0xFUTBLRVV3MVM0cV9xYVRETXQzdw?oc=5",
+      "source": "Microsoft AI · via PYMNTS.com",
+      "date": "2026-12-16T00:51:59.000Z"
+    },
+    {
+      "id": 11,
+      "title": "Why my documenter agent starts from the diff, then checks its own draft",
+      "url": "https://dev.to/shubham399/why-my-documenter-agent-starts-from-the-diff-then-checks-its-own-draft-3pbm",
+      "source": "dev.to · IA · via Shubham",
+      "date": "2026-12-16T00:47:17.000Z"
+    },
+    {
+      "id": 12,
+      "title": "We call upon Congress to protect open source and open-weight A.I.",
+      "url": "https://openintelligence.foundation/protect-open-models/",
+      "source": "Hacker News",
+      "date": "2026-12-16T00:36:57.000Z"
+    },
+    {
+      "id": 13,
+      "title": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
+      "url": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/",
+      "source": "TechCrunch Venture",
+      "date": "2026-12-16T00:30:00.000Z"
+    },
+    {
+      "id": 14,
+      "title": "Cash cow? Halter&#8217;s smart collars now have it valued at $5.3B",
+      "url": "https://techcrunch.com/2026/12/15/cash-cow-halters-smart-collars-now-have-it-valued-at-5-3b/",
+      "source": "TechCrunch",
+      "date": "2026-12-16T00:28:40.000Z"
+    },
+    {
+      "id": 15,
+      "title": "OpenAI floats a technique that makes exploits become more effective as they run",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/16/openai-floats-a-technique-that-makes-exploits-become-more-effective-as-they-run/5316880",
+      "source": "The Register",
+      "date": "2026-12-16T00:27:41.000Z"
+    },
+    {
+      "id": 16,
+      "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+      "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+      "source": "Simon Willison",
+      "date": "2026-12-15T23:54:07.000Z"
+    },
+    {
+      "id": 17,
+      "title": "Goodfire, one of OpenAI&#8217;s safety auditors, raises $200M at $2.1B valuation",
+      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "source": "TechCrunch Startups",
+      "date": "2026-12-15T23:35:00.000Z"
+    },
+    {
+      "id": 18,
+      "title": "FDA approves unproven blood test for multiple cancers; experts wary",
+      "url": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/",
+      "source": "Ars Technica",
+      "date": "2026-12-15T23:33:33.000Z"
+    },
+    {
+      "id": 19,
+      "title": "A compromised software updater kept delivering malware after antivirus quarantined it. Microsoft suspects attackers used AI agents",
+      "url": "https://venturebeat.com/security/a-compromised-software-updater-kept-delivering-malware-after-antivirus-quarantined-it-microsoft-suspects-attackers-used-ai-agents",
+      "source": "VentureBeat",
+      "date": "2026-12-15T23:05:06.000Z"
+    },
+    {
+      "id": 20,
+      "title": "&#8216;Avengers: Doomsday&#8217; (★★★☆☆): al caos de Marvel le pueden las prisas pero Chris Evans salva el regreso de los Vengadores",
+      "url": "https://hipertextual.com/cine-television/avengers-doomsday-critica/",
+      "source": "Hipertextual",
+      "date": "2026-12-15T23:01:00.000Z"
+    },
+    {
+      "id": 21,
+      "title": "Anthropic's 43,000 AI agents at work: The takeaways",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOXzlvTmlzUHdfMFQ5akZ3N200ZXliU2I0TlB5R2VYMlBkMFRNOFZqXzdvaDhrLUpyZzB5dUtyclZuRWFyT01teHBIZkdBRUI0T2NhZGdfY3FjU0FENmFKQ01nZmE3a2c2WDNmLUQ0djA0ZnJSZWtZNTJjMk83ay1kRjVHMHA2ZEdaMlIwRWRrYw?oc=5",
+      "source": "Anthropic · via Constellation Research",
+      "date": "2026-12-15T22:24:46.000Z"
+    },
+    {
+      "id": 22,
+      "title": "Los robots con IA parecen cada vez más capaces. Una prueba con 20 modelos revela que incluso el mejor falla más de la mitad de las veces",
+      "url": "https://www.xataka.com/robotica-e-ia/robots-ia-parecen-cada-vez-capaces-prueba-20-modelos-revela-que-incluso-mejor-falla-mitad-veces",
+      "source": "Xataka",
+      "date": "2026-12-15T22:01:59.000Z"
+    },
+    {
+      "id": 23,
+      "title": "Investing in Manifest | Andreessen Horowitz",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5LakZvbHBQMWJNX29OX0UwZ24zVU9JY0UxQ0dsX3dqakZJSXlxVXBXRFZ1RExaa3ZWbU90ekdIUjFRZmNYTzU5UXRnMkxqR1RwSUxqLXYxUFBfQ2NZN0Q2R3dn?oc=5",
+      "source": "a16z · via Andreessen Horowitz",
+      "date": "2026-12-15T21:57:06.000Z"
+    },
+    {
+      "id": 24,
+      "title": "Did OpenAI just eat Apple’s lunch?",
+      "url": "https://www.fastcompany.com/91658591/did-openai-just-eat-apples-lunch?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
+      "source": "Fast Company Tech",
+      "date": "2026-12-15T21:52:39.000Z"
+    },
+    {
+      "id": 25,
+      "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+      "url": "https://latent.space/p/harbor/",
+      "source": "Latent Space",
+      "date": "2026-12-15T21:51:03.000Z"
+    },
+    {
+      "id": 26,
+      "title": "Gemini’s computer use is now free on Mac",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+      "source": "The Verge AI",
+      "date": "2026-12-15T21:45:14.000Z"
+    },
+    {
+      "id": 27,
+      "title": "Google Research 2026: Asking bold questions, accelerating breakthroughs",
+      "url": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/",
+      "source": "Google Research",
+      "date": "2026-12-15T20:59:02.000Z"
+    },
+    {
+      "id": 28,
+      "title": "France guarantees half of Mistral’s €229 million computing-facility loan",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYkdJZExpaXpxRXVJRW96Q3lINVRMMFhIc1dJSEVBc05vMDdXSHdOSnVNZHdpVXBxelUtVjRPWkYzSVBMcHRoSTctMXNJbkFmdDJBQURENzNpUVZPZ0J3NWl0VWZPTmdkbWxETzNULWV1ZlBORlFqMGgwZEktZjR2UmF5ZkUzUFVnQjZMUm1fUDFLbC1mR2otSE82NVVvaVJ4eWFuenM4TnQ?oc=5",
+      "source": "Mistral AI · via Superpower Daily",
+      "date": "2026-12-15T20:44:20.000Z"
+    },
+    {
+      "id": 29,
+      "title": "Halter Corrals $255M For AI-Powered Cattle Collars In Year’s Largest Agtech Deal",
+      "url": "https://news.crunchbase.com/agtech-foodtech/largest-funding-deals-data-halter-smart-collar-cattle/",
+      "source": "Crunchbase News",
+      "date": "2026-12-15T19:09:00.000Z"
+    },
+    {
+      "id": 30,
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "source": "Google DeepMind",
+      "date": "2026-12-15T18:01:30.000Z"
+    },
+    {
+      "id": 31,
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "source": "Hugging Face Blog",
+      "date": "2026-12-15T18:00:53.000Z"
+    },
+    {
+      "id": 32,
+      "title": "Computers and feet",
+      "url": "https://www.bensbites.com/p/computers-and-feet",
+      "source": "Ben's Bites",
+      "date": "2026-12-15T14:19:43.000Z"
+    },
+    {
+      "id": 33,
+      "title": "The Download: Teaching robots to move and the AI clone economy",
+      "url": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/",
+      "source": "MIT Technology Review",
+      "date": "2026-12-15T13:10:00.000Z"
+    },
+    {
+      "id": 34,
+      "title": "Efficiency over scale: How European AI startups are rethinking sovereignty",
+      "url": "https://sifted.eu/articles/european-ai-startups-rethinking-sovereignty-brnd/",
+      "source": "Sifted",
+      "date": "2026-12-15T11:58:17.000Z"
+    },
+    {
+      "id": 35,
+      "title": "Nuv1",
+      "url": "https://www.producthunt.com/products/nuv1",
+      "source": "Product Hunt",
+      "date": "2026-12-15T07:53:37.000Z"
+    },
+    {
+      "id": 36,
+      "title": "Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning",
+      "url": "https://arxiv.org/abs/2612.19048",
+      "source": "arXiv cs.AI",
+      "date": "2026-12-15T05:00:00.000Z"
+    },
+    {
+      "id": 37,
+      "title": "The Correlation Mirage: Benchmark Dependence Collapses for Top-Performing LLMs",
+      "url": "https://arxiv.org/abs/2612.19047",
+      "source": "arXiv cs.CL",
+      "date": "2026-12-15T05:00:00.000Z"
+    }
+  ],
+  "stats": {
+    "posts": 220,
+    "sourcesOk": 63,
+    "sourcesFailed": 0
+  },
+  "generator": "headlines"
+}

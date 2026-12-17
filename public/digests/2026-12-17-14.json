@@ -1,0 +1,529 @@
+{
+  "id": "2026-12-17-14",
+  "generatedAt": "2026-12-17T14:46:25.562Z",
+  "periodStart": "2026-12-15T14:46:25.562Z",
+  "periodEnd": "2026-12-17T14:46:25.562Z",
+  "title": "Titulares del 17 de diciembre",
+  "subtitle": "220 titulares de las últimas 48 horas, agrupados por categoría y sin resumen editorial.",
+  "sections": [
+    {
+      "topic": "IA",
+      "emoji": "🤖",
+      "category": "ai",
+      "summary": "Titulares recientes de ia. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "text": "He Wrote ‘Artificial.’ He Thinks We’re Already Doomed.",
+          "sources": [
+            5
+          ]
+        },
+        {
+          "text": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+          "sources": [
+            14
+          ]
+        },
+        {
+          "text": "The Download: AI&#8217;s year in 10 charts and China&#8217;s grip on rare earths",
+          "sources": [
+            17
+          ]
+        },
+        {
+          "text": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
+          "sources": [
+            28
+          ]
+        },
+        {
+          "text": "TRIDENT: Post-Selection Evidence Accountability for Token-Efficient RAG",
+          "sources": [
+            29
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Labs IA",
+      "emoji": "🧪",
+      "category": "labs",
+      "summary": "Titulares recientes de labs ia. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "What artists taught us about creative tools in 2026",
+          "sources": [
+            10
+          ]
+        },
+        {
+          "text": "Tenable Adds Mistral AI as a Model Option for Hexa AI",
+          "sources": [
+            11
+          ]
+        },
+        {
+          "text": "Forget OpenAI's IPO Date: Microsoft Investors Have a Bigger Catalyst to Watch",
+          "sources": [
+            13
+          ]
+        },
+        {
+          "text": "Anthropic Stock: How It Kickstarted Another AI Rally as Sandisk and Marvell Rise",
+          "sources": [
+            22
+          ]
+        },
+        {
+          "text": "Perplexity AI Valued at $35 Billion... Nvidia Also Invests",
+          "sources": [
+            26
+          ]
+        },
+        {
+          "text": "PerfectTed is making AI everyone’s advantage",
+          "sources": [
+            33
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Startups",
+      "emoji": "🚀",
+      "category": "startups",
+      "summary": "Titulares recientes de startups. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "Why This VC Plans His Exit Before He Even Invests",
+          "sources": [
+            21
+          ]
+        },
+        {
+          "text": "Tacit Labs Raises $48M Series A Led by Sequoia, a16z to Advance AI for Drug Research",
+          "sources": [
+            23
+          ]
+        },
+        {
+          "text": "In data: the European hubs that won big in 2026",
+          "sources": [
+            27
+          ]
+        },
+        {
+          "text": "How Higgsfield built a fast-growing business around AI video",
+          "sources": [
+            30
+          ]
+        },
+        {
+          "text": "Google Maps Driving Simulator",
+          "sources": [
+            32
+          ]
+        },
+        {
+          "text": "Fintech VC Ribbit Capital eyes $1.5B across 3 new funds",
+          "sources": [
+            35
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Negocios",
+      "emoji": "💼",
+      "category": "business",
+      "summary": "Titulares recientes de negocios. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "New York City Council votes on delivery bill Amazon has fought for months",
+          "sources": [
+            3
+          ]
+        },
+        {
+          "text": "Spotify now lets users upload and stream their own audio across devices",
+          "sources": [
+            4
+          ]
+        },
+        {
+          "text": "Cinco regalos para padres primerizos (que no son ni ropita ni peluches) y les salvarán el día a día",
+          "sources": [
+            7
+          ]
+        },
+        {
+          "text": "Se acaba el año y ya tenemos firme candidato a mejor cámara en un teléfono móvil",
+          "sources": [
+            18
+          ]
+        },
+        {
+          "text": "Meet the autonomous SUV you can actually drive",
+          "sources": [
+            24
+          ]
+        },
+        {
+          "text": "¿Qué pasa con tus archivos en la nube si dejas de pagar una suscripción?",
+          "sources": [
+            31
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Eventos",
+      "emoji": "📅",
+      "category": "events",
+      "summary": "Titulares recientes de eventos. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "The G20 summit has ended. Here’s all you need to know about what it could mean",
+          "sources": [
+            19
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Tech",
+      "emoji": "💻",
+      "category": "tech",
+      "summary": "Titulares recientes de tech. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "In his opening remarks, Commerce Secretary Howard Lutnick defends his department and tries to deflect criticism from President Trump to the Biden administration (Alicia Diaz/Bloomberg)",
+          "sources": [
+            2
+          ]
+        },
+        {
+          "text": "Hands-on with Microsoft’s faster, lighter, Rust-based Xbox PC app",
+          "sources": [
+            8
+          ]
+        },
+        {
+          "text": "GTA VI has made me obsessed with virtual photography",
+          "sources": [
+            12
+          ]
+        },
+        {
+          "text": "The new Apple products and services you can expect in 2027",
+          "sources": [
+            15
+          ]
+        },
+        {
+          "text": "TikTok Hit With Record $2 Billion Fine for Addictive Design",
+          "sources": [
+            16
+          ]
+        },
+        {
+          "text": "MySQL database dump left online for anyone to download",
+          "sources": [
+            20
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Comunidad",
+      "emoji": "💬",
+      "category": "community",
+      "summary": "Titulares recientes de comunidad. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "Commerce Secretary Howard Lutnick is testifying about chip export controls before the Senate Banking Committee.",
+          "sources": [
+            6
+          ]
+        },
+        {
+          "text": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
+          "sources": [
+            9
+          ]
+        },
+        {
+          "text": "Debugging the On-Call Agent: How Sentry Agent Tracing Caught a 99% Token Explosion and Silent Retry Loop",
+          "sources": [
+            25
+          ]
+        },
+        {
+          "text": "Datasette Enrichments (Datasette Advent Day 16)",
+          "sources": [
+            34
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "source": "Hugging Face · Modelos",
+      "date": "2026-12-17T14:46:26.406Z"
+    },
+    {
+      "id": 2,
+      "title": "In his opening remarks, Commerce Secretary Howard Lutnick defends his department and tries to deflect criticism from President Trump to the Biden administration (Alicia Diaz/Bloomberg)",
+      "url": "https://www.techmeme.com/261217/p35#a261217p35",
+      "source": "Techmeme",
+      "date": "2026-12-17T14:41:02.000Z"
+    },
+    {
+      "id": 3,
+      "title": "New York City Council votes on delivery bill Amazon has fought for months",
+      "url": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
+      "source": "CNBC Tech",
+      "date": "2026-12-17T14:39:23.000Z"
+    },
+    {
+      "id": 4,
+      "title": "Spotify now lets users upload and stream their own audio across devices",
+      "url": "https://techcrunch.com/2026/12/17/spotify-now-lets-users-upload-and-stream-their-own-audio-across-devices/",
+      "source": "TechCrunch",
+      "date": "2026-12-17T14:39:21.000Z"
+    },
+    {
+      "id": 5,
+      "title": "He Wrote ‘Artificial.’ He Thinks We’re Already Doomed.",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQ0dGbURCQVRlR1EzTGxIcVFGZ3otX1FqZEpHMUtpbjFrQ2xZaF80T3hlSnN1TkJRX01vYU9OY2xCRTFpajdSNzhDWWcwbjRzRWJWQVpsdUEwWERLUURZdmdVcFJCZ2VVMl85TDhXenlWRWVUVmVnRlJncGdCanJ2UGdDWG9USGxCeUYtWDctNGJGQ3JLclVWUUM2M0Z2XzB5?oc=5",
+      "source": "Google News · IA · via The Hollywood Reporter",
+      "date": "2026-12-17T14:30:44.000Z"
+    },
+    {
+      "id": 6,
+      "title": "Commerce Secretary Howard Lutnick is testifying about chip export controls before the Senate Banking Committee.",
+      "url": "https://bsky.app/profile/theverge.com/post/3n4uonetv6s2h",
+      "source": "The Verge en Bluesky · via The Verge",
+      "date": "2026-12-17T14:24:36.687Z"
+    },
+    {
+      "id": 7,
+      "title": "Cinco regalos para padres primerizos (que no son ni ropita ni peluches) y les salvarán el día a día",
+      "url": "https://www.xataka.com/seleccion/cinco-regalos-para-padres-primerizos-que-no-ropita-peluches-les-salvaran-dia-a-dia",
+      "source": "Xataka",
+      "date": "2026-12-17T14:16:01.000Z"
+    },
+    {
+      "id": 8,
+      "title": "Hands-on with Microsoft’s faster, lighter, Rust-based Xbox PC app",
+      "url": "https://arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app/",
+      "source": "Ars Technica",
+      "date": "2026-12-17T14:10:45.000Z"
+    },
+    {
+      "id": 9,
+      "title": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
+      "url": "https://latent.space/p/langchain-agents/",
+      "source": "Latent Space",
+      "date": "2026-12-17T14:07:52.000Z"
+    },
+    {
+      "id": 10,
+      "title": "What artists taught us about creative tools in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+      "source": "Google AI",
+      "date": "2026-12-17T14:00:00.000Z"
+    },
+    {
+      "id": 11,
+      "title": "Tenable Adds Mistral AI as a Model Option for Hexa AI",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWXpzSlprNjVDNXZDS1dLVGl4VDVKUGJFNGhKZW1ZTEltcGF4OEdYLXRlREJMUEZTZGNHOEVfM3ZzcW5sTDBJbVNkQWVMeUdKejBWVl84WG9wWkRPZHpLaFpOdkRHRjlUSllXejFTTklCWGIwQ0t6VG5XU2t2UjJ3VklQX2N4dEFERnMxS2tpeS0yNDE5MTVzenlrUXhnZUR3WktWVTN3?oc=5",
+      "source": "Mistral AI · via StockTitan",
+      "date": "2026-12-17T14:00:00.000Z"
+    },
+    {
+      "id": 12,
+      "title": "GTA VI has made me obsessed with virtual photography",
+      "url": "https://www.theverge.com/entertainment/1056276/gta-6-photography-photo-mode",
+      "source": "The Verge",
+      "date": "2026-12-17T14:00:00.000Z"
+    },
+    {
+      "id": 13,
+      "title": "Forget OpenAI's IPO Date: Microsoft Investors Have a Bigger Catalyst to Watch",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMkh6cnAtZFdiU0JDTDU1MmdfLTFGeFhla3VfclEtUWlKZ0VycVZDSFZuRkdrN2NJM2hGdWpzN19hTFlVT2haVHc3SUQxYmRmWXZBeW42aUwwZWNvV1I4ZDEydU92ZWhEdlc5TGZDWExvZ184ZWhqcGJYRUU3NU85QjZ1VHZMQk1XWmNEalZmZ0N5NmZodTZiT2RhdEg1LXVsYmNVRDhwc3BUUDFsOGRtejM5Sm1GVlJoVjZ2RUpHS2xXbVo1V21NWUFQV3NmTXlfZ3hR?oc=5",
+      "source": "Microsoft AI · via TradingView",
+      "date": "2026-12-17T13:55:00.000Z"
+    },
+    {
+      "id": 14,
+      "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+      "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+      "source": "The Verge AI",
+      "date": "2026-12-17T13:30:00.000Z"
+    },
+    {
+      "id": 15,
+      "title": "The new Apple products and services you can expect in 2027",
+      "url": "https://www.engadget.com/2348841/apple-new-products-services-2027/",
+      "source": "Engadget",
+      "date": "2026-12-17T13:15:00.000Z"
+    },
+    {
+      "id": 16,
+      "title": "TikTok Hit With Record $2 Billion Fine for Addictive Design",
+      "url": "https://www.wired.com/story/tiktok-hit-with-record-eu-fine-for-addictive-design/",
+      "source": "Wired",
+      "date": "2026-12-17T13:10:27.000Z"
+    },
+    {
+      "id": 17,
+      "title": "The Download: AI&#8217;s year in 10 charts and China&#8217;s grip on rare earths",
+      "url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
+      "source": "MIT Technology Review",
+      "date": "2026-12-17T13:10:00.000Z"
+    },
+    {
+      "id": 18,
+      "title": "Se acaba el año y ya tenemos firme candidato a mejor cámara en un teléfono móvil",
+      "url": "https://hipertextual.com/brands/vivo-x500-pro-max-camara-2/",
+      "source": "Hipertextual",
+      "date": "2026-12-17T13:03:29.000Z"
+    },
+    {
+      "id": 19,
+      "title": "The G20 summit has ended. Here’s all you need to know about what it could mean",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOTEzOXZXb0RseWw2VnVpUXB0WlphVHZ3UnExYU5MYk1uMldBREVOVDJXTGxteHNBaWp0QXdzdmRwOUN5STZ5THR2VWVyZ2NRR0daaFFWWHhFU3Rwd2xOVDdWakc0SWt1SGE4c2FZZjRzdFgyemVfcVpoYzgtRUtmZm9sN3lQMUNoMUJKeEV3bS12MlZjNHl3bUxfT3lUV1R4eGFrVU9iV0NTV1nSAasBQVVfeXFMTmRLM0NCU3NYVUk3czhSYUJVZUJEbG8tSlpjMVFicEI2UzRLcGR0MGNlS04wbHdLMjN1eHlUTmVKTENNdXZ3QnE2MUdCSkFuazhpbG5nbTFLakZPbTUtYzVWLW9VS092ajNCS1NSZ3NFcWNHRHlFZWNvSkdybVJiMEx1dTdSTWlFUTI1WW54aGNndkJxa0kxLXpWWFVUazFtS3JrU2VYNlVrbHk0?oc=5",
+      "source": "Google News · Eventos tech · via South China Morning Post",
+      "date": "2026-12-17T12:45:05.000Z"
+    },
+    {
+      "id": 20,
+      "title": "MySQL database dump left online for anyone to download",
+      "url": "https://www.theregister.com/security/2026/12/17/mysql-database-dump-left-online-for-anyone-to-download/5317143",
+      "source": "The Register",
+      "date": "2026-12-17T12:27:00.000Z"
+    },
+    {
+      "id": 21,
+      "title": "Why This VC Plans His Exit Before He Even Invests",
+      "url": "https://news.crunchbase.com/venture/navigate-ventures-ivan-nikkhoo-strategy-growth-rounds-interview/",
+      "source": "Crunchbase News",
+      "date": "2026-12-17T12:00:51.000Z"
+    },
+    {
+      "id": 22,
+      "title": "Anthropic Stock: How It Kickstarted Another AI Rally as Sandisk and Marvell Rise",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYmpLNkxkdFFncjRJYzJPN0tQSkRHQ0dMRU9FU3c2Vk1QbUgwalpSbnlrTTRVRHhuM2hLRDFVVzdtS0o1S3NRaVVsVHFBeUU1RWp1bkFmUEhpanpRbmY2dDZ0TzBLRF93d0ZxekRUcFNVOUFCVUx4MEJwZXQyY0I0a3Z6c21XQno5SHc?oc=5",
+      "source": "Anthropic · via Barron's",
+      "date": "2026-12-17T11:44:00.000Z"
+    },
+    {
+      "id": 23,
+      "title": "Tacit Labs Raises $48M Series A Led by Sequoia, a16z to Advance AI for Drug Research",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQX3Q1bDVBOTBnSWNVVGFweW5PRnJXNFlIYkxaYVVFMHpDTVJEaGUtcjhuVUw3c0U2WElTbkJTLVgzNnU3NnhtSC01eElXbzEzR0JiVS1uWmlUdnh2ZjRCSmVMSmd3eXpyU3ZTaG5RQmNxWnBkeHhPQnVzOE5PVDVOeGpKM1M2dG9XRUtvNThOODQxcmpGNVY5b1l1YTItRUI2S1dpR1BDRGNpZHhkeXJYb0l2RUJPZFA2SFRHSG5R?oc=5",
+      "source": "a16z · via citybiz",
+      "date": "2026-12-17T11:18:08.000Z"
+    },
+    {
+      "id": 24,
+      "title": "Meet the autonomous SUV you can actually drive",
+      "url": "https://www.fastcompany.com/91659215/i-tried-a-self-driving-suv-you-can-own-and-still-drive-when-you-feel-like-it?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
+      "source": "Fast Company Tech",
+      "date": "2026-12-17T11:00:00.000Z"
+    },
+    {
+      "id": 25,
+      "title": "Debugging the On-Call Agent: How Sentry Agent Tracing Caught a 99% Token Explosion and Silent Retry Loop",
+      "url": "https://dev.to/robinamirbahar/debugging-the-on-call-agent-how-sentry-agent-tracing-caught-a-99-token-explosion-and-silent-retry-1ig7",
+      "source": "dev.to · IA · via Robina Mirbahar",
+      "date": "2026-12-17T07:47:07.000Z"
+    },
+    {
+      "id": 26,
+      "title": "Perplexity AI Valued at $35 Billion... Nvidia Also Invests",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBCcVJ3SWgyOC1BVXotenhpYy1TMU1ad1FOakNRN2ZLYkZ4Y2wtV3RnWWxHYlc1c21ERFBkSEdWT1F2Um8ydFoyVUVDTQ?oc=5",
+      "source": "Perplexity · via 매일경제",
+      "date": "2026-12-17T07:05:14.000Z"
+    },
+    {
+      "id": 27,
+      "title": "In data: the European hubs that won big in 2026",
+      "url": "https://sifted.eu/articles/european-hubs-that-won-in-2026/",
+      "source": "Sifted",
+      "date": "2026-12-17T05:00:56.000Z"
+    },
+    {
+      "id": 28,
+      "title": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
+      "url": "https://arxiv.org/abs/2612.25152",
+      "source": "arXiv cs.AI",
+      "date": "2026-12-17T05:00:00.000Z"
+    },
+    {
+      "id": 29,
+      "title": "TRIDENT: Post-Selection Evidence Accountability for Token-Efficient RAG",
+      "url": "https://arxiv.org/abs/2612.25259",
+      "source": "arXiv cs.CL",
+      "date": "2026-12-17T05:00:00.000Z"
+    },
+    {
+      "id": 30,
+      "title": "How Higgsfield built a fast-growing business around AI video",
+      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+      "source": "TechCrunch Startups",
+      "date": "2026-12-17T04:53:24.000Z"
+    },
+    {
+      "id": 31,
+      "title": "¿Qué pasa con tus archivos en la nube si dejas de pagar una suscripción?",
+      "url": "https://elpais.com/tecnologia/2026-12-17/que-pasa-con-tus-archivos-en-la-nube-si-dejas-de-pagar-una-suscripcion.html",
+      "source": "El País Tecnología",
+      "date": "2026-12-17T04:30:01.000Z"
+    },
+    {
+      "id": 32,
+      "title": "Google Maps Driving Simulator",
+      "url": "https://www.producthunt.com/products/google-maps-driving-simulator",
+      "source": "Product Hunt",
+      "date": "2026-12-17T01:04:35.000Z"
+    },
+    {
+      "id": 33,
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "source": "OpenAI",
+      "date": "2026-12-17T00:00:00.000Z"
+    },
+    {
+      "id": 34,
+      "title": "Datasette Enrichments (Datasette Advent Day 16)",
+      "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+      "source": "Simon Willison",
+      "date": "2026-12-16T23:54:15.000Z"
+    },
+    {
+      "id": 35,
+      "title": "Fintech VC Ribbit Capital eyes $1.5B across 3 new funds",
+      "url": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/",
+      "source": "TechCrunch Venture",
+      "date": "2026-12-16T22:40:04.000Z"
+    }
+  ],
+  "stats": {
+    "posts": 220,
+    "sourcesOk": 61,
+    "sourcesFailed": 2
+  },
+  "generator": "headlines"
+}

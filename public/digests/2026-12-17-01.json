@@ -1,0 +1,542 @@
+{
+  "id": "2026-12-17-01",
+  "generatedAt": "2026-12-17T01:13:59.430Z",
+  "periodStart": "2026-12-15T01:13:59.430Z",
+  "periodEnd": "2026-12-17T01:13:59.430Z",
+  "title": "Titulares del 17 de diciembre",
+  "subtitle": "220 titulares de las últimas 48 horas, agrupados por categoría y sin resumen editorial.",
+  "sections": [
+    {
+      "topic": "IA",
+      "emoji": "🤖",
+      "category": "ai",
+      "summary": "Titulares recientes de ia. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "text": "Warner plans to challenge Iran war, address AI concerns as Senate Intel chair",
+          "sources": [
+            19
+          ]
+        },
+        {
+          "text": "You can talk to Muse on Meta’s AI smart glasses now",
+          "sources": [
+            28
+          ]
+        },
+        {
+          "text": "The Download: The internet&#8217;s bot takeover and introducing AI @ Work",
+          "sources": [
+            31
+          ]
+        },
+        {
+          "text": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
+          "sources": [
+            34
+          ]
+        },
+        {
+          "text": "Artificial Intelligence for Predicting Patient Reported Outcome Measures (PROMs) Scores from Free Text: A Proof-of-Concept Study with the EuroQol-5D-3L and Transformer Models",
+          "sources": [
+            35
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Labs IA",
+      "emoji": "🧪",
+      "category": "labs",
+      "summary": "Titulares recientes de labs ia. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "States sue OpenAI, other AI firms alleging they launched dangerous technology",
+          "sources": [
+            3
+          ]
+        },
+        {
+          "text": "Cohere details North Code, an AI coding platform with company-wide controls",
+          "sources": [
+            16
+          ]
+        },
+        {
+          "text": "Why Banco Popular Dominicano’s Felipe Suárez asks Microsoft Copilot to challenge his thinking",
+          "sources": [
+            17
+          ]
+        },
+        {
+          "text": "Building planetary resilience against disease outbreaks",
+          "sources": [
+            21
+          ]
+        },
+        {
+          "text": "Trusting the bytes: Automated formal verification at the machine code level",
+          "sources": [
+            22
+          ]
+        },
+        {
+          "text": "Hydra 1 Flash: Perplexity's MIT-Licensed Research Model",
+          "sources": [
+            23
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Startups",
+      "emoji": "🚀",
+      "category": "startups",
+      "summary": "Titulares recientes de startups. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "Revolut launches credit cards in the UK",
+          "sources": [
+            8
+          ]
+        },
+        {
+          "text": "Big Ideas 2027: Part 2",
+          "sources": [
+            12
+          ]
+        },
+        {
+          "text": "Fintech VC Ribbit Capital eyes $1.5B across three new funds",
+          "sources": [
+            14
+          ]
+        },
+        {
+          "text": "Moonshots, money, and the minds behind Silicon Valley’s biggest bets: StrictlyVC at Google X",
+          "sources": [
+            20
+          ]
+        },
+        {
+          "text": "Announcing YC Top Companies 2026",
+          "sources": [
+            29
+          ]
+        },
+        {
+          "text": "New Unicorns Hit A 2026 Low In November As Anthropic’s IPO Took Nearly $1T Off The Leaderboard",
+          "sources": [
+            32
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Negocios",
+      "emoji": "💼",
+      "category": "business",
+      "summary": "Titulares recientes de negocios. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "Meta&#8217;s Muse can now make images and videos, so brace for holiday AI slop",
+          "sources": [
+            2
+          ]
+        },
+        {
+          "text": "Jim Cramer says he’s eyeing Anthropic — but wouldn’t pull the trigger just yet",
+          "sources": [
+            4
+          ]
+        },
+        {
+          "text": "SpaceX prepara un nuevo chip de IA y Elon Musk tiene un ambicioso plan para utilizarlo",
+          "sources": [
+            10
+          ]
+        },
+        {
+          "text": "Se enfrentó legalmente a Airbnb usando ChatGPT sin abogado. Ahora afronta sanciones por usar Codex",
+          "sources": [
+            13
+          ]
+        },
+        {
+          "text": "ANUIES impulsa a 20 universitarias para crear empresas tecnológicas con inteligencia artificial y robótica",
+          "sources": [
+            18
+          ]
+        },
+        {
+          "text": "Google unveils Gemini Titanium, a cybersecurity AI model that found more than 100 critical vulnerabilities in 48 hours",
+          "sources": [
+            30
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Eventos",
+      "emoji": "📅",
+      "category": "events",
+      "summary": "Titulares recientes de eventos. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain",
+          "sources": [
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Tech",
+      "emoji": "💻",
+      "category": "tech",
+      "summary": "Titulares recientes de tech. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "A US judge approves Character.AI's $24.7M sale of its app and business to a new company, despite an objection from a Justin Sun-backed bidder that offered $40M (Dietrich Knauth/Reuters)",
+          "sources": [
+            6
+          ]
+        },
+        {
+          "text": "Muse can now create and edit longer videos",
+          "sources": [
+            7
+          ]
+        },
+        {
+          "text": "I don't want your goddamn Claude output",
+          "sources": [
+            11
+          ]
+        },
+        {
+          "text": "My AI Agents Are Starting to Anticipate My Needs, and I’m Scared",
+          "sources": [
+            24
+          ]
+        },
+        {
+          "text": "This compact 45W power bank with two built-in cables is down to $30",
+          "sources": [
+            25
+          ]
+        },
+        {
+          "text": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
+          "sources": [
+            27
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Comunidad",
+      "emoji": "💬",
+      "category": "community",
+      "summary": "Titulares recientes de comunidad. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "Datasette Enrichments (Datasette Advent Day 16)",
+          "sources": [
+            9
+          ]
+        },
+        {
+          "text": "I Trapped an AI Agent in a Dungeon. Every Decision Costs Tokens. 🏰",
+          "sources": [
+            15
+          ]
+        },
+        {
+          "text": "According to Bloomberg, Apple store employees say the Vision Pro ‘feels like a dead product.’﻿ www.theverge.com/tech/1057759...",
+          "sources": [
+            26
+          ]
+        },
+        {
+          "text": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
+          "sources": [
+            33
+          ]
+        },
+        {
+          "text": "OpenAI's Skydive feels like the future",
+          "sources": [
+            36
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "source": "Hugging Face · Modelos",
+      "date": "2026-12-17T01:14:00.517Z"
+    },
+    {
+      "id": 2,
+      "title": "Meta&#8217;s Muse can now make images and videos, so brace for holiday AI slop",
+      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+      "source": "TechCrunch",
+      "date": "2026-12-17T01:09:22.000Z"
+    },
+    {
+      "id": 3,
+      "title": "States sue OpenAI, other AI firms alleging they launched dangerous technology",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUXpfdTRqMEJaR1pSYXg1SG5QYkZ3Zy1xblBMRlRQa1JYTXIybktGRmhTa09KNFpaSW5VYWNfOVBMOFA2bHFLTWpjNkJGUzJXOGVwZVRsSWpWMEt0c2FhNXMtNHk5dTdXbE5vNDREVm5XV1hHVFlLU0RvT1BnOTVkVThPTTJvOWE2MmwxdFlRRHJTNEpWdDB5M2E1V016eWM0VHY4TGJWeW1YNGUxbXZCakwxNkc?oc=5",
+      "source": "Anthropic · via The Washington Post",
+      "date": "2026-12-17T01:02:38.000Z"
+    },
+    {
+      "id": 4,
+      "title": "Jim Cramer says he’s eyeing Anthropic — but wouldn’t pull the trigger just yet",
+      "url": "https://www.cnbc.com/2026/12/16/jim-cramer-says-hes-eyeing-anthropic-but-wouldnt-pull-the-trigger-just-yet.html",
+      "source": "CNBC Tech",
+      "date": "2026-12-17T00:27:43.000Z"
+    },
+    {
+      "id": 5,
+      "title": "Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY194WGZXYklnU2dUekwzNWZhSHc2RlN5cFdHbXYxOTcwMFNJR0RDbnBSSkd0dXpmdnIyZWcza1A4MEFSRmxjdHFqNWItSFhMQ2phZFNKNXg3ZGhKZTlSeGRVN2tYT3REU3JtUUJMUFVzVDk0Zy16WU8yUHJ3ZElPQkM2Y01sQXp6RnhlWVVObzR3eWpGYkR3Y2NNLWQ?oc=5",
+      "source": "Google News · Eventos tech · via Reuters",
+      "date": "2026-12-17T00:15:25.000Z"
+    },
+    {
+      "id": 6,
+      "title": "A US judge approves Character.AI's $24.7M sale of its app and business to a new company, despite an objection from a Justin Sun-backed bidder that offered $40M (Dietrich Knauth/Reuters)",
+      "url": "https://www.techmeme.com/261216/p69#a261216p69",
+      "source": "Techmeme",
+      "date": "2026-12-17T00:15:00.000Z"
+    },
+    {
+      "id": 7,
+      "title": "Muse can now create and edit longer videos",
+      "url": "https://www.engadget.com/2348799/muse-can-now-create-and-edit-longer-videos/",
+      "source": "Engadget",
+      "date": "2026-12-17T00:09:42.000Z"
+    },
+    {
+      "id": 8,
+      "title": "Revolut launches credit cards in the UK",
+      "url": "https://sifted.eu/articles/revolut-launches-credit-cards-in-the-uk/",
+      "source": "Sifted",
+      "date": "2026-12-17T00:01:40.000Z"
+    },
+    {
+      "id": 9,
+      "title": "Datasette Enrichments (Datasette Advent Day 16)",
+      "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+      "source": "Simon Willison",
+      "date": "2026-12-16T23:54:15.000Z"
+    },
+    {
+      "id": 10,
+      "title": "SpaceX prepara un nuevo chip de IA y Elon Musk tiene un ambicioso plan para utilizarlo",
+      "url": "https://hipertextual.com/inteligencia-artificial/spacex-chip-inteligencia-artificial-broadcom/",
+      "source": "Hipertextual",
+      "date": "2026-12-16T23:30:41.000Z"
+    },
+    {
+      "id": 11,
+      "title": "I don't want your goddamn Claude output",
+      "url": "https://news.ycombinator.com/item?id=50927814",
+      "source": "Hacker News",
+      "date": "2026-12-16T23:28:40.000Z"
+    },
+    {
+      "id": 12,
+      "title": "Big Ideas 2027: Part 2",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAxb3Ntd0J4Mko5YjZtTDhyTVVuZ0FCaUFpcVl6YVNBTzlrTWp4dHY3R3JaS2ppaS1fbzl3SXliRzhYZmhrVFhHb011RkRZbjlZQmhaaTZ2NnA2ckNWWlJN?oc=5",
+      "source": "a16z · via Andreessen Horowitz",
+      "date": "2026-12-16T23:02:18.000Z"
+    },
+    {
+      "id": 13,
+      "title": "Se enfrentó legalmente a Airbnb usando ChatGPT sin abogado. Ahora afronta sanciones por usar Codex",
+      "url": "https://www.xataka.com/robotica-e-ia/se-enfrento-legalmente-a-airbnb-usando-chatgpt-abogado-ahora-afronta-sanciones-usar-codex",
+      "source": "Xataka",
+      "date": "2026-12-16T22:54:27.000Z"
+    },
+    {
+      "id": 14,
+      "title": "Fintech VC Ribbit Capital eyes $1.5B across three new funds",
+      "url": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/",
+      "source": "TechCrunch Venture",
+      "date": "2026-12-16T22:40:04.000Z"
+    },
+    {
+      "id": 15,
+      "title": "I Trapped an AI Agent in a Dungeon. Every Decision Costs Tokens. 🏰",
+      "url": "https://dev.to/holasoymalva/i-trapped-an-ai-agent-in-a-dungeon-every-decision-costs-tokens-18h7",
+      "source": "dev.to · IA · via Leon Martin",
+      "date": "2026-12-16T22:33:43.000Z"
+    },
+    {
+      "id": 16,
+      "title": "Cohere details North Code, an AI coding platform with company-wide controls",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdE9kVmxuSzBGdnJ5aXZUakhKQmxpc1lObWhMVXNEMk9KMklTVnBQMkh6aEYyM013cXZkLXZyOU1zLXJiLTJxVmswU21yVDAyU3o0YjFXYWFMMmszWmF1SXZscGVPbjlOVExmNHhrTVZRb2Q0T0VaQklmNjFneElXNVR5b3BLT1JQMEVSUGszVlFjOHYyT21BZGktdlViamJ2Nzlsc2thOGtWaGEy?oc=5",
+      "source": "Cohere · via Superpower Daily",
+      "date": "2026-12-16T22:29:00.000Z"
+    },
+    {
+      "id": 17,
+      "title": "Why Banco Popular Dominicano’s Felipe Suárez asks Microsoft Copilot to challenge his thinking",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQV0hsNmR2WFM3SFJiQW5VWl9pQThxRFZyYkZZRW9tODdkcUZSd2RLTlZ0aS1MTUg5SEN6Uks4R25oakhqZWUzUVp2NHdvR3JBeFlFQVB2U1RTTnpldHJtLUExUF9rWlN0c0hnUmdIZnNzSzR0dDdpbGNkajJzVUlUWG1UYnlOeW45bEFJVkQ3RW1fbmwyN1ZBMlp1NGZTY0doX09RenpsM2dEVV9MSDRrUzdQM0JiV093T0owTjdYOEdJRkU2elNQS2Vyd0h0bDZqajR4RnFXSnhZTkR5aDFieWFQNEdMMWJPUzlJVnh3WFZvbndEdnRDb0JhejcydnBKMGJN?oc=5",
+      "source": "Microsoft AI · via Microsoft Source",
+      "date": "2026-12-16T22:28:39.000Z"
+    },
+    {
+      "id": 18,
+      "title": "ANUIES impulsa a 20 universitarias para crear empresas tecnológicas con inteligencia artificial y robótica",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOcmJZV0VZdURhX09ZQkFFdVpEeHdRa1czWU5VYVZ1YjlhR2hDNmRJMjg0a0RvWlptQWdPT0UtcjRzMkNweHRLWkJJUW9YbzZpQXQxZV9kQi1wOW0zZTgzZDRfOGlCQnE1ZDRnRUJJaTFzVFJWUmtyc2xBaFgwZ2hSQVRROE5ZajJaSU5ZY0daQk1aNThtVzRfX3k2N25RaDNMS1BKdWN5MHVsS25aT1VJTktfM3RCaFA5c3ktZXdOOWNJNldWbXJ6bmpQZ2NWajduV1lmcEdEQWRDaEJkMHplcjZR?oc=5",
+      "source": "Google News · Tecnología (ES) · via Sociedad Noticias",
+      "date": "2026-12-16T22:25:00.000Z"
+    },
+    {
+      "id": 19,
+      "title": "Warner plans to challenge Iran war, address AI concerns as Senate Intel chair",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZUdDUUtMNEh5aHZENTFGd2g1YXBPX2NiaEd2Y0xkaFRteVQ2QXMtNlJycTlQQkNkMVg0SENEVmNhWXNsdFZocnhGVDZ4YWhBalQta01waWx4R3QxMjdwRHpNbGM2bmJNSmxVS1hyVC04STJhQ25LTUxGN0VCakJtaF82NG5Zbml0cGhnd1lsSUFObVRKem54U3Fn?oc=5",
+      "source": "Google News · IA · via Politico",
+      "date": "2026-12-16T21:54:35.000Z"
+    },
+    {
+      "id": 20,
+      "title": "Moonshots, money, and the minds behind Silicon Valley’s biggest bets: StrictlyVC at Google X",
+      "url": "https://techcrunch.com/2026/12/16/moonshots-money-and-the-minds-behind-silicon-valleys-biggest-bets-strictlyvc-at-google-x/",
+      "source": "TechCrunch Startups",
+      "date": "2026-12-16T21:51:20.000Z"
+    },
+    {
+      "id": 21,
+      "title": "Building planetary resilience against disease outbreaks",
+      "url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
+      "source": "Google Research",
+      "date": "2026-12-16T21:50:44.000Z"
+    },
+    {
+      "id": 22,
+      "title": "Trusting the bytes: Automated formal verification at the machine code level",
+      "url": "https://www.amazon.science/blog/trusting-the-bytes-automated-formal-verification-at-the-machine-code-level",
+      "source": "Amazon Science",
+      "date": "2026-12-16T21:39:50.000Z"
+    },
+    {
+      "id": 23,
+      "title": "Hydra 1 Flash: Perplexity's MIT-Licensed Research Model",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1OczFPaDNQUnAyVE1DSk0xVlRRYmh1Q0dCeHlPeFJoRmlMZ3RuRDB2LVVkaXhaYXRwUDNac3NxRnNpOTZGWnFRVHZxeXRyTWpVNmJPcHZMaks2dDdSU2JzbWpvaENFb1h4UkM5UWxVV0QzSVRQXzhDLWxwY25Idw?oc=5",
+      "source": "Perplexity · via OrcaRouter",
+      "date": "2026-12-16T21:09:47.000Z"
+    },
+    {
+      "id": 24,
+      "title": "My AI Agents Are Starting to Anticipate My Needs, and I’m Scared",
+      "url": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/",
+      "source": "Wired",
+      "date": "2026-12-16T20:45:00.000Z"
+    },
+    {
+      "id": 25,
+      "title": "This compact 45W power bank with two built-in cables is down to $30",
+      "url": "https://www.theverge.com/gadgets/1057643/baseus-picogo-ar11-power-bank-two-usb-c-cablesdeal-sale",
+      "source": "The Verge",
+      "date": "2026-12-16T20:30:00.000Z"
+    },
+    {
+      "id": 26,
+      "title": "According to Bloomberg, Apple store employees say the Vision Pro ‘feels like a dead product.’﻿ www.theverge.com/tech/1057759...",
+      "url": "https://bsky.app/profile/theverge.com/post/3n4ssicppgm2q",
+      "source": "The Verge en Bluesky · via The Verge",
+      "date": "2026-12-16T20:28:00.646Z"
+    },
+    {
+      "id": 27,
+      "title": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
+      "url": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/",
+      "source": "Ars Technica",
+      "date": "2026-12-16T19:46:55.000Z"
+    },
+    {
+      "id": 28,
+      "title": "You can talk to Muse on Meta’s AI smart glasses now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+      "source": "The Verge AI",
+      "date": "2026-12-16T18:30:00.000Z"
+    },
+    {
+      "id": 29,
+      "title": "Announcing YC Top Companies 2026",
+      "url": "https://www.ycombinator.com/blog/introducing-the-2026-yc-top-100-companies/",
+      "source": "Y Combinator Blog",
+      "date": "2026-12-16T17:29:00.000Z"
+    },
+    {
+      "id": 30,
+      "title": "Google unveils Gemini Titanium, a cybersecurity AI model that found more than 100 critical vulnerabilities in 48 hours",
+      "url": "https://venturebeat.com/security/google-unveils-gemini-titanium-a-cybersecurity-ai-model-that-found-more-than-100-critical-vulnerabilities-in-48-hours",
+      "source": "VentureBeat",
+      "date": "2026-12-16T16:00:00.000Z"
+    },
+    {
+      "id": 31,
+      "title": "The Download: The internet&#8217;s bot takeover and introducing AI @ Work",
+      "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
+      "source": "MIT Technology Review",
+      "date": "2026-12-16T14:10:00.000Z"
+    },
+    {
+      "id": 32,
+      "title": "New Unicorns Hit A 2026 Low In November As Anthropic’s IPO Took Nearly $1T Off The Leaderboard",
+      "url": "https://news.crunchbase.com/startups/new-unicorns-crunchbase-board-valuation-anthropic-ai-deeptech/",
+      "source": "Crunchbase News",
+      "date": "2026-12-16T12:00:45.000Z"
+    },
+    {
+      "id": 33,
+      "title": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
+      "url": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/",
+      "source": "Latent Space",
+      "date": "2026-12-16T05:10:37.000Z"
+    },
+    {
+      "id": 34,
+      "title": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
+      "url": "https://arxiv.org/abs/2612.22966",
+      "source": "arXiv cs.AI",
+      "date": "2026-12-16T05:00:00.000Z"
+    },
+    {
+      "id": 35,
+      "title": "Artificial Intelligence for Predicting Patient Reported Outcome Measures (PROMs) Scores from Free Text: A Proof-of-Concept Study with the EuroQol-5D-3L and Transformer Models",
+      "url": "https://arxiv.org/abs/2612.23052",
+      "source": "arXiv cs.CL",
+      "date": "2026-12-16T05:00:00.000Z"
+    },
+    {
+      "id": 36,
+      "title": "OpenAI's Skydive feels like the future",
+      "url": "https://www.platformer.news/openais-skydive-feels-like-the-future/",
+      "source": "Platformer",
+      "date": "2026-12-16T01:45:46.000Z"
+    }
+  ],
+  "stats": {
+    "posts": 220,
+    "sourcesOk": 62,
+    "sourcesFailed": 1
+  },
+  "generator": "headlines"
+}

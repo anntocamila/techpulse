@@ -1,5 +1,11 @@
 [
   {
+    "id": "2026-12-18-14",
+    "generatedAt": "2026-12-18T14:33:04.850Z",
+    "title": "Titulares del 18 de diciembre",
+    "generator": "headlines"
+  },
+  {
     "id": "2026-12-17-23",
     "generatedAt": "2026-12-17T23:16:57.157Z",
     "title": "Titulares del 17 de diciembre",
@@ -350,12 +356,6 @@
   {
     "id": "2026-11-12-16",
     "generatedAt": "2026-11-12T16:28:42.866Z",
-    "title": "Titulares del 12 de noviembre",
-    "generator": "headlines"
-  },
-  {
-    "id": "2026-11-12-01",
-    "generatedAt": "2026-11-12T01:44:45.418Z",
     "title": "Titulares del 12 de noviembre",
     "generator": "headlines"
   }

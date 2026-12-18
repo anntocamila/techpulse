@@ -1,9 +1,9 @@
 {
-  "id": "2026-12-17-23",
-  "generatedAt": "2026-12-17T23:16:57.157Z",
-  "periodStart": "2026-12-15T23:16:57.157Z",
-  "periodEnd": "2026-12-17T23:16:57.157Z",
-  "title": "Titulares del 17 de diciembre",
+  "id": "2026-12-18-14",
+  "generatedAt": "2026-12-18T14:33:04.850Z",
+  "periodStart": "2026-12-16T14:33:04.850Z",
+  "periodEnd": "2026-12-18T14:33:04.850Z",
+  "title": "Titulares del 18 de diciembre",
   "subtitle": "220 titulares de las últimas 48 horas, agrupados por categoría y sin resumen editorial.",
   "sections": [
     {
@@ -19,33 +19,33 @@
           ]
         },
         {
-          "text": "OpenAI turned 1 million potentially deceptive election images into cartoons",
+          "text": "Protecting Your AI Crown Jewels: 3 Defense Principles",
           "sources": [
             5
           ]
         },
         {
-          "text": "Congress found a guy they’re madder at than Jensen Huang",
+          "text": "The Download: Changing Hollywood’s longevity narrative",
+          "sources": [
+            11
+          ]
+        },
+        {
+          "text": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
           "sources": [
             13
           ]
         },
         {
-          "text": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
+          "text": "A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation",
           "sources": [
             28
           ]
         },
         {
-          "text": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
+          "text": "CWAGraph: Retrieving What Was Never Explicitly Identified in Graph-Based RAG",
           "sources": [
-            33
-          ]
-        },
-        {
-          "text": "TRIDENT: Post-Selection Evidence Accountability for Token-Efficient RAG",
-          "sources": [
-            34
+            29
           ]
         }
       ]
@@ -57,39 +57,39 @@
       "summary": "Titulares recientes de labs ia. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
       "items": [
         {
-          "text": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+          "text": "Claude’s got thousands of biological ‘discoveries’ for scientists to check",
           "sources": [
-            7
+            12
           ]
         },
         {
-          "text": "Anthropic launches Claude Conjectures biology catalog with up to $100M in grants",
-          "sources": [
-            10
-          ]
-        },
-        {
-          "text": "Perplexity Launches Multi-Model Coding Agent, Tops Artificial Analysis Coding Agent Index at 60.2",
+          "text": "Cohere just unveiled a new sovereign AI coding platform",
           "sources": [
             15
           ]
         },
         {
-          "text": "Elon Musk's xAI Faces Wrongful Death Lawsuit as Family Claims Grok Gave Maryland Plumber, 27, a 'Checklist' After He Confided About Gambling Debt",
+          "text": "Mistral 5 Flash vies for the crown as top open AI model outside China with Nvidia’s help",
           "sources": [
-            23
+            17
           ]
         },
         {
-          "text": "Mistral announces Nano and Flash, the first two Mistral 5 AI family models",
+          "text": "Microsoft Quietly Withheld Copilot Numbers? Quarterly Paid Seat Growth Reportedly Falls to Less Than One-Third",
+          "sources": [
+            21
+          ]
+        },
+        {
+          "text": "xAI faces wrongful death lawsuit alleging Grok gave user suicide instructions",
           "sources": [
             24
           ]
         },
         {
-          "text": "Microsoft 365 Copilot’s Grok Setting: What IT Should Check by Jan. 21",
+          "text": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
           "sources": [
-            26
+            27
           ]
         }
       ]
@@ -101,33 +101,33 @@
       "summary": "Titulares recientes de startups. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
       "items": [
         {
-          "text": "Mercor acknowledges customers paused projects after security incident",
+          "text": "a16z-backed Crux raises $100M Series C to finance US clean energy and infrastructure expansion",
           "sources": [
-            19
+            14
           ]
         },
         {
-          "text": "Stripe & the APIs of the Future",
+          "text": "How Series A Investor Permanent Capital Ventures Tells Whether An AI Startup’s Revenue Will Stick",
           "sources": [
-            22
+            18
           ]
         },
         {
-          "text": "Burnham pushes AI sovereignty in 10-year plan for UK",
+          "text": "TinySearch",
           "sources": [
-            29
+            25
           ]
         },
         {
-          "text": "Why This VC Plans His Exit Before He Even Invests",
+          "text": "Europe’s most active deeptech investors of 2026",
           "sources": [
-            31
+            26
           ]
         },
         {
-          "text": "Gemini Live 1 & Gemini Live Duplex 1",
+          "text": "India’s deep tech ambitions collide with its VCs’ risk appetite",
           "sources": [
-            32
+            34
           ]
         }
       ]
@@ -139,39 +139,39 @@
       "summary": "Titulares recientes de negocios. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
       "items": [
         {
-          "text": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
-          "sources": [
-            4
-          ]
-        },
-        {
-          "text": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
+          "text": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
           "sources": [
             6
           ]
         },
         {
-          "text": "Who’s to blame for the Nvidia scandal? According to Howard Lutnick, it’s not Howard Lutnick",
+          "text": "Agustín Conde, secretario de Defensa español: “Hoy el salario mínimo de cualquier oficio civil gana más que un soldado que se juega la vida”",
           "sources": [
-            18
+            7
           ]
         },
         {
-          "text": "Mistral se ha aliado con NVIDIA para competir con China en la IA abierta. Los NemoChonks apuestan por hacer más con menos",
+          "text": "El final de &#8216;Avengers: Doomsday&#8217;, explicado: ¿quién vive, quién muere y cómo prepara &#8216;Avengers: Secret Wars&#8217;?",
           "sources": [
-            20
+            8
           ]
         },
         {
-          "text": "Sony no tiene prisa por lanzar la PS6: «A la PS5 le está yendo muy bien»",
+          "text": "Your holiday shopping list could be a privacy nightmare",
           "sources": [
-            21
+            16
           ]
         },
         {
-          "text": "CrowdStrike is betting $43.9 billion on AI agent security, but most companies rely on Microsoft, OpenAI and Anthropic",
+          "text": "Mistral 5 surprises with Nano and Flash models that outperform its prior flagship at 1/11 to 2/5 the size — and Nano runs on a single GPU",
           "sources": [
-            27
+            30
+          ]
+        },
+        {
+          "text": "Thinking Machines launches its real-time AI model in limited preview",
+          "sources": [
+            32
           ]
         }
       ]
@@ -183,9 +183,9 @@
       "summary": "Titulares recientes de eventos. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
       "items": [
         {
-          "text": "Newnan resident speaks at AI summit in London",
+          "text": "Jeddah Arabic and AI conference lists 29 December submission deadline",
           "sources": [
-            25
+            35
           ]
         }
       ]
@@ -197,39 +197,39 @@
       "summary": "Titulares recientes de tech. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
       "items": [
         {
-          "text": "Dreame drops out of CES 2027 amid signs of financial trouble",
+          "text": "1Password to ditch corporate Linux devices after bogus job interview led to breach",
           "sources": [
             3
           ]
         },
         {
-          "text": "Block agrees to pay $964M to settle a DOJ probe over claims it violated anti-money laundering laws by failing to effectively police transactions on its Cash App (Reuters)",
+          "text": "The first live-action Zelda movie footage is coming next week",
+          "sources": [
+            4
+          ]
+        },
+        {
+          "text": "Sources: a wave of AI-linked cyber attacks has affected ~40 state unemployment offices, forcing states to suspend unemployment checks to tens of thousands (Wall Street Journal)",
           "sources": [
             9
           ]
         },
         {
-          "text": "NYC passes bill limiting Amazon's control over delivery drivers",
+          "text": "Elizabeth Holmes seeks to overturn her conviction, claiming prosecutors suppressed evidence",
           "sources": [
-            11
+            10
           ]
         },
         {
-          "text": "Spyware maker vibe coded a zero-click exploit in WeChat",
+          "text": "Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?",
           "sources": [
-            12
+            19
           ]
         },
         {
-          "text": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+          "text": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
           "sources": [
-            14
-          ]
-        },
-        {
-          "text": "Why Do Feds Care About AI Researchers’ Sex Lives?",
-          "sources": [
-            17
+            20
           ]
         }
       ]
@@ -241,27 +241,33 @@
       "summary": "Titulares recientes de comunidad. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
       "items": [
         {
-          "text": "The robot vacuum maker’s abrupt withdrawal leaves a big hole in CES’s Central Hall, as Dreame faces reports of unpaid suppliers and froze…",
+          "text": "A Nintendo Direct will air on December 22nd. www.theverge.com/games/105904...",
           "sources": [
             2
           ]
         },
         {
-          "text": "UK mountains in the Grand Canyon",
+          "text": "Execution Is Cheap Now. Attention Isn't.",
           "sources": [
-            8
+            22
           ]
         },
         {
-          "text": "How SynthID hides a watermark in AI text (and why it skips code)",
+          "text": "Quoting Hang Xu",
           "sources": [
-            16
+            23
           ]
         },
         {
-          "text": "Top 5 AI Software Development Trends of 2026",
+          "text": "[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
           "sources": [
-            30
+            31
+          ]
+        },
+        {
+          "text": "7 predictions for 2027",
+          "sources": [
+            33
           ]
         }
       ]
@@ -273,238 +279,245 @@
       "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "source": "Hugging Face · Modelos",
-      "date": "2026-12-17T23:16:57.975Z"
+      "date": "2026-12-18T14:33:05.710Z"
     },
     {
       "id": 2,
-      "title": "The robot vacuum maker’s abrupt withdrawal leaves a big hole in CES’s Central Hall, as Dreame faces reports of unpaid suppliers and froze…",
-      "url": "https://bsky.app/profile/theverge.com/post/3n4vmdnpwzw26",
+      "title": "A Nintendo Direct will air on December 22nd. www.theverge.com/games/105904...",
+      "url": "https://bsky.app/profile/theverge.com/post/3n4x7hsehqy2q",
       "source": "The Verge en Bluesky · via The Verge",
-      "date": "2026-12-17T23:16:00.786Z"
+      "date": "2026-12-18T14:31:00.915Z"
     },
     {
       "id": 3,
-      "title": "Dreame drops out of CES 2027 amid signs of financial trouble",
-      "url": "https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble",
-      "source": "The Verge",
-      "date": "2026-12-17T23:05:35.000Z"
+      "title": "1Password to ditch corporate Linux devices after bogus job interview led to breach",
+      "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+      "source": "The Register",
+      "date": "2026-12-18T14:27:00.000Z"
     },
     {
       "id": 4,
-      "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
-      "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
-      "source": "CNBC Tech",
-      "date": "2026-12-17T23:02:24.000Z"
+      "title": "The first live-action Zelda movie footage is coming next week",
+      "url": "https://www.theverge.com/games/1059045/legend-of-zelda-movie-trailer-date",
+      "source": "The Verge",
+      "date": "2026-12-18T14:21:39.000Z"
     },
     {
       "id": 5,
-      "title": "OpenAI turned 1 million potentially deceptive election images into cartoons",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNV2d3NjN5SVUtdHNHcjV4RlFIVkN3Wm8zSzRWU0JpOXpsUkdqN1pZMEFtZkhFVzZPMVhlMXN5QWRhb1pPdE1ta1VQRXExN0l4SWtfQVRsb0xCUlFMRXpQYjd6Sm9UQTZyZE40a0ctRkJndC0tQ3ZoSjBKY21BZms3NEx6OFRfbTNZTnZWZVZIemdENll3YWczN2hDWmRhVVdfTU1TU18tMV94Qk5pNmhMSllmRWIwcFAwd2VneDcyajR0WW8?oc=5",
-      "source": "Google News · IA · via The Washington Post",
-      "date": "2026-12-17T23:01:54.000Z"
+      "title": "Protecting Your AI Crown Jewels: 3 Defense Principles",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeTh4bUM4SWxkbTNvdFlBM0hFM3F3Z3ZqemZIUGg1dmVCZXRfVDBDYmVwUlVUdG90NGN2T1lrcTc2Y3p0dnZnYjA4ekI1OGdGbFlSOVJJSUxHM2hYRG1Eb3MwbUFfaDJlYVREN29UaEpWb1FGSmxiVWUxa3FBRkR5bWlpLUJpTjV5c0Y2Zw?oc=5",
+      "source": "Google News · IA · via Towards Data Science",
+      "date": "2026-12-18T14:20:30.000Z"
     },
     {
       "id": 6,
-      "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
-      "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
-      "source": "TechCrunch",
-      "date": "2026-12-17T22:55:45.000Z"
+      "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
+      "url": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
+      "source": "CNBC Tech",
+      "date": "2026-12-18T14:16:33.000Z"
     },
     {
       "id": 7,
-      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-      "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
-      "source": "Hugging Face Blog",
-      "date": "2026-12-17T22:51:03.000Z"
+      "title": "Agustín Conde, secretario de Defensa español: “Hoy el salario mínimo de cualquier oficio civil gana más que un soldado que se juega la vida”",
+      "url": "https://www.xataka.com/magnet/agustin-conde-secretario-defensa-espanol-hoy-salario-minimo-cualquier-oficio-civil-gana-que-soldado-que-se-juega-vida",
+      "source": "Xataka",
+      "date": "2026-12-18T14:14:05.000Z"
     },
     {
       "id": 8,
-      "title": "UK mountains in the Grand Canyon",
-      "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
-      "source": "Simon Willison",
-      "date": "2026-12-17T22:32:19.000Z"
+      "title": "El final de &#8216;Avengers: Doomsday&#8217;, explicado: ¿quién vive, quién muere y cómo prepara &#8216;Avengers: Secret Wars&#8217;?",
+      "url": "https://hipertextual.com/cine-television/avengers-doomsday-final-explicado-quien-vive-quien-muere-como-prepara-avengers-secret-wars/",
+      "source": "Hipertextual",
+      "date": "2026-12-18T14:03:52.000Z"
     },
     {
       "id": 9,
-      "title": "Block agrees to pay $964M to settle a DOJ probe over claims it violated anti-money laundering laws by failing to effectively police transactions on its Cash App (Reuters)",
-      "url": "https://www.techmeme.com/261217/p62#a261217p62",
+      "title": "Sources: a wave of AI-linked cyber attacks has affected ~40 state unemployment offices, forcing states to suspend unemployment checks to tens of thousands (Wall Street Journal)",
+      "url": "https://www.techmeme.com/261218/p14#a261218p14",
       "source": "Techmeme",
-      "date": "2026-12-17T22:30:01.000Z"
+      "date": "2026-12-18T14:02:19.000Z"
     },
     {
       "id": 10,
-      "title": "Anthropic launches Claude Conjectures biology catalog with up to $100M in grants",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdFlnSlgzeVBKUEhIMFl3X3paODJodjNqWlVadmV5cjFFUlNyRUEtN2FCY2g5WlFzT1VKd2JzRjNWZmpGV0wxUEFXekZUZWk2T0pfQkxoaEVyWjc2YUdqeC13Q3RPMTZNc3NIWm5rdWN5aTU3STZ5X1doMkZGNWFIcnBWcjdEQ2ppNUE4SGlNMnB2XzZyeTl5aDFrV256N3hNcEVVUEdiZ0pTakpaUUo4RDZoSGVGZGM?oc=5",
-      "source": "Anthropic · via SiliconANGLE",
-      "date": "2026-12-17T22:29:00.000Z"
+      "title": "Elizabeth Holmes seeks to overturn her conviction, claiming prosecutors suppressed evidence",
+      "url": "https://www.engadget.com/2350286/elizabeth-holmes-seeks-to-overturn-her-conviction-claiming-prosecutors-suppressed-evidence/",
+      "source": "Engadget",
+      "date": "2026-12-18T13:33:53.000Z"
     },
     {
       "id": 11,
-      "title": "NYC passes bill limiting Amazon's control over delivery drivers",
-      "url": "https://www.engadget.com/2350014/nyc-passes-bill-limiting-amazon-control-over-delivery-drivers/",
-      "source": "Engadget",
-      "date": "2026-12-17T22:15:00.000Z"
+      "title": "The Download: Changing Hollywood’s longevity narrative",
+      "url": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
+      "source": "MIT Technology Review",
+      "date": "2026-12-18T13:10:00.000Z"
     },
     {
       "id": 12,
-      "title": "Spyware maker vibe coded a zero-click exploit in WeChat",
-      "url": "https://www.theregister.com/research/2026/12/17/spyware-maker-vibe-coded-a-zero-click-exploit-in-wechat/5317501",
-      "source": "The Register",
-      "date": "2026-12-17T22:02:00.000Z"
+      "title": "Claude’s got thousands of biological ‘discoveries’ for scientists to check",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNREYwX2hsSUY4azlza0RoZ1FpWGNPbERrbS1mbFpNNmYyQm1xSm41RnBKS2RPU3RnZHJkZEJlWTMzLW1vUjdJeEpCbWdxVHkxX3JYbmt5b1A5N0haM2FZYWVHdnJPTGMwTmMwdk5hX0JxS1NyWXc3TG1NMHloZkh0bk9pOGh2NXFuYlZYX1dtWTBNR2JRLThLMGtjN1JFd0lubU1PTjdNSFlJSTA?oc=5",
+      "source": "Anthropic · via The Verge",
+      "date": "2026-12-18T13:00:03.000Z"
     },
     {
       "id": 13,
-      "title": "Congress found a guy they’re madder at than Jensen Huang",
-      "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
       "source": "The Verge AI",
-      "date": "2026-12-17T21:56:23.000Z"
+      "date": "2026-12-18T13:00:03.000Z"
     },
     {
       "id": 14,
-      "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
-      "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
-      "source": "Ars Technica",
-      "date": "2026-12-17T21:45:45.000Z"
+      "title": "a16z-backed Crux raises $100M Series C to finance US clean energy and infrastructure expansion",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQb19IYmw5Y25fQy1EMlpWMGlsTFgyckpaV2huUlVDZkY2ODI0eC0xVUVlNTRPZWhKUjM0cXdjY3JiZmg4d0E3VFlIZ2REcTR1TGZyT2s3eEFrZFFXZDJCY2NnQ2JVM0VMelRucW8wTVQzdmV2c3VfOFVlUWhzQm5tU0NBdm5nLWl4UF9RbkJaelBLYzJZYnM4bWZLdFEtTDY2YlZOZUVrU1g0YTByaFA5aV9wWWxTNHRJdDIwamx0cw?oc=5",
+      "source": "a16z · via Tech Funding News",
+      "date": "2026-12-18T12:54:47.000Z"
     },
     {
       "id": 15,
-      "title": "Perplexity Launches Multi-Model Coding Agent, Tops Artificial Analysis Coding Agent Index at 60.2",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRE5td3Z2U1licDVRa2pXaHNRY2N4UjVmeEU5M2l2QnhZa1U0eGEtVEhCcTRjNkZPaG1VQWtITk8yQ2ZqLVhQdGF1cGRlRlZLWEhFbDhnZ2locUxXNmMwZHZveG1DZ25UcEZUeU5QWXZTYzM5Q19MbU5Pd3FPWUFkQ3ZYc052TTlaeDY2a3drS0ZzaE12NnFXR0szRjVwbk1lU0RON0dB?oc=5",
-      "source": "Perplexity · via AI Weekly",
-      "date": "2026-12-17T21:29:13.000Z"
+      "title": "Cohere just unveiled a new sovereign AI coding platform",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMlJpQXlwaERFWTdYMWNXWWhKc3hHeG1XUTR5RGEyNUZPQU1wOFloZ3hKNUpacUdLUzZkU2o4YnJhc3NvYWFUbmFCU1ZNZnNuaUsyQUpvaUlCaUhscXFUS3lHUVd5cmJjNFprVVRGNzBMWUl3dHdJU0FRa2VucV9OTEVLWU1DOFhkY1k1bTAtNnk2NC1VVE45Q3ZZTEZCekE?oc=5",
+      "source": "Cohere · via IT Pro",
+      "date": "2026-12-18T12:24:03.000Z"
     },
     {
       "id": 16,
-      "title": "How SynthID hides a watermark in AI text (and why it skips code)",
-      "url": "https://dev.to/googleai/how-synthid-hides-a-watermark-in-ai-text-and-why-it-skips-code-475d",
-      "source": "dev.to · IA · via Tilde A. Thurium",
-      "date": "2026-12-17T21:24:34.000Z"
+      "title": "Your holiday shopping list could be a privacy nightmare",
+      "url": "https://www.fastcompany.com/91659259/your-holiday-shopping-list-could-be-a-privacy-nightmare?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
+      "source": "Fast Company Tech",
+      "date": "2026-12-18T12:12:00.000Z"
     },
     {
       "id": 17,
-      "title": "Why Do Feds Care About AI Researchers’ Sex Lives?",
-      "url": "https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives/",
-      "source": "Wired",
-      "date": "2026-12-17T21:19:42.000Z"
+      "title": "Mistral 5 Flash vies for the crown as top open AI model outside China with Nvidia’s help",
+      "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxOdmRnRmpjelVaU3RHdks3UTFKZUJMUjFCNG0tVW1WSGNuRDVaZ3FZNDJsakhZa0NWekFCSmsyQ2YyUkZGazhLdGMxSjlBTkp5eHpEek4wMDV5RTN6TDc2anE4WjBqX2M1V0hSUmF5SlBJdkhDNWIteDFGTW9vWWhacm9sOW55YVN6S1RHdklzalFrdUd6V1Nxcmx6Y19pbG10TmVYYVVOb0x6cVpBMzVCZWgxbHhzQTFybkZZbDJJak1TWjY5a1hKdG5vWUZnYzl1d29aSUtNc2lTdzZOSVYxRUxjOW1qWTl5SUhXcVdvalVRbm9iSGRSTWRCdHV1LXZrY2VEY3ZwSV9WZ3V2cDVEX1dORlZEY2JoRnlSMXgzdEM3VVpnaFlsWUhnV2FEZDZicmpSa1ZSb253N0lTY2IzUklWa3AybnFScEdNSw?oc=5",
+      "source": "Mistral AI · via Tom's Hardware",
+      "date": "2026-12-18T12:10:00.000Z"
     },
     {
       "id": 18,
-      "title": "Who’s to blame for the Nvidia scandal? According to Howard Lutnick, it’s not Howard Lutnick",
-      "url": "https://www.fastcompany.com/91659218/whos-to-blame-for-the-nvidia-scandal-according-to-howard-lutnick-its-not-howard-lutnick?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
-      "source": "Fast Company Tech",
-      "date": "2026-12-17T21:15:28.000Z"
+      "title": "How Series A Investor Permanent Capital Ventures Tells Whether An AI Startup’s Revenue Will Stick",
+      "url": "https://news.crunchbase.com/startups/permanent-capital-ventures-series-a-investing-strategy-jason-duboe-mike-gamson/",
+      "source": "Crunchbase News",
+      "date": "2026-12-18T12:00:56.000Z"
     },
     {
       "id": 19,
-      "title": "Mercor acknowledges customers paused projects after security incident",
-      "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
-      "source": "TechCrunch Startups",
-      "date": "2026-12-17T20:58:38.000Z"
+      "title": "Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?",
+      "url": "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/",
+      "source": "Ars Technica",
+      "date": "2026-12-18T12:00:01.000Z"
     },
     {
       "id": 20,
-      "title": "Mistral se ha aliado con NVIDIA para competir con China en la IA abierta. Los NemoChonks apuestan por hacer más con menos",
-      "url": "https://www.xataka.com/robotica-e-ia/mistral-se-ha-aliado-nvidia-para-competir-china-ia-abierta-nemochonks-apuestan-hacer",
-      "source": "Xataka",
-      "date": "2026-12-17T20:32:00.000Z"
+      "title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
+      "url": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/",
+      "source": "Wired",
+      "date": "2026-12-18T12:00:00.000Z"
     },
     {
       "id": 21,
-      "title": "Sony no tiene prisa por lanzar la PS6: «A la PS5 le está yendo muy bien»",
-      "url": "https://hipertextual.com/videojuegos/sony-no-tiene-prisa-lanzar-ps6/",
-      "source": "Hipertextual",
-      "date": "2026-12-17T20:31:27.000Z"
+      "title": "Microsoft Quietly Withheld Copilot Numbers? Quarterly Paid Seat Growth Reportedly Falls to Less Than One-Third",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNX2F6dGhDeTg2YU01bklieXVYcFJfeWRQRG9FbUMwRUJvZ1hmNnI2d1hBRnpLRTZiaTRwallTdzN2WUwzQXlTbEoySjR2b2F5cm1RN3IzUDNtbkRZQmE3VFBIVHZuZXhOQk9JNzRSb00zWjhFTkpZRkJueFQ2dlJkUTdxcHlMaDhlamdsTmFadFkzZ2MtdlVkbVdkOHdLTWpkUXcyWVY4RXZ2R1I0bzA5cjN5aWpHbFdfbHVZMWJQbUNSRmtFU3JfS0h2Wl9yWHBnZzhoMkFERHdRQzU5azVqNGtEblF2WmhXcVlWc2gzU1Mxa3VV?oc=5",
+      "source": "Microsoft AI · via Benzinga",
+      "date": "2026-12-18T11:38:05.000Z"
     },
     {
       "id": 22,
-      "title": "Stripe & the APIs of the Future",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wcVl1QTNwVGk4czNTRXdKYnNxT0wxQVlGenUxVVlfd1RvbVp1N09SM2VDRE8zQmF5a091UkNpdndNQjJwYm9qdlpOUWdZbGZHZ3UxczBNWm1DUjA?oc=5",
-      "source": "a16z · via Andreessen Horowitz",
-      "date": "2026-12-17T20:26:15.000Z"
+      "title": "Execution Is Cheap Now. Attention Isn't.",
+      "url": "https://dev.to/dannwaneri/execution-is-cheap-now-attention-isnt-5dgl",
+      "source": "dev.to · IA · via Daniel Nwaneri",
+      "date": "2026-12-18T10:45:00.000Z"
     },
     {
       "id": 23,
-      "title": "Elon Musk's xAI Faces Wrongful Death Lawsuit as Family Claims Grok Gave Maryland Plumber, 27, a 'Checklist' After He Confided About Gambling Debt",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBROVo1Um50ZEpqekZ0a1pxZ3ZnU0pMS1NBSEQzbXpPTWNPQkVlUS01dkQzS0daeHpENGJqSW9oMEpfOW5XaUw5VEVTU2lKT00yX3pHUTRzU2tCcjl3WnljUEFuc2FZTGI0V2FrMEp0UWMzSllTVTlRUURDMF9IUQ?oc=5",
-      "source": "xAI · via AOL.com",
-      "date": "2026-12-17T20:25:35.000Z"
+      "title": "Quoting Hang Xu",
+      "url": "https://simonwillison.net/2026/Dec/18/hang-xu/",
+      "source": "Simon Willison",
+      "date": "2026-12-18T08:03:51.000Z"
     },
     {
       "id": 24,
-      "title": "Mistral announces Nano and Flash, the first two Mistral 5 AI family models",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbFlZLUdIdWgwV2o4bzEwelFHcGVyOUFjM2otNzJnZXVyWHV3ZjhKZ0paQUtfMS1wMW9kMGxjdlFEY1VSM3cxNHUwVjlXbC0wd3Jwb1piOC1Pc0thRkxIUzNKS2IweTVyeVNGV3dRdEJLUnhURFFPbWdqSjlyLV95N1ZIQmVNcXZNemE1YnZpS3B0YTN4bDdYYlB4ZElraGtsR29jNGk4U3gtRkRWbVE0?oc=5",
-      "source": "Mistral AI · via SiliconANGLE",
-      "date": "2026-12-17T20:25:00.000Z"
+      "title": "xAI faces wrongful death lawsuit alleging Grok gave user suicide instructions",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMkdUNUxNSERHNVlEMnhEbzQ3ZVduelhQckNfYzN3UHdRbWRfNVVUU0xTWF9jRUZJX3JRSHRDUWhhT1BxcEkwZk9fX0prbjZPUlJVQ1VIZ1dPU1JDWW5xaUxUX1dGTm1YY09DTktWcDJwNFFDdjBvcmZxLU5JNl94djh6Wmk1NXRwZUlnUmkwcTl4ZW8yOVhqekh1dGxFUTExMjRCM1p2Z3hIclBkRFVOM2otVdIBswFBVV95cUxPMkdUNUxNSERHNVlEMnhEbzQ3ZVduelhQckNfYzN3UHdRbWRfNVVUU0xTWF9jRUZJX3JRSHRDUWhhT1BxcEkwZk9fX0prbjZPUlJVQ1VIZ1dPU1JDWW5xaUxUX1dGTm1YY09DTktWcDJwNFFDdjBvcmZxLU5JNl94djh6Wmk1NXRwZUlnUmkwcTl4ZW8yOVhqekh1dGxFUTExMjRCM1p2Z3hIclBkRFVOM2otVQ?oc=5",
+      "source": "xAI · via Social Samosa",
+      "date": "2026-12-18T06:50:52.000Z"
     },
     {
       "id": 25,
-      "title": "Newnan resident speaks at AI summit in London",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQazI2dWJzckxRbFhyVUE3R2F3cnYxbmxRSGlleTZHRERIenVJT1lpc0VxanRBQ0xrMGt5U0Q4ZENQOHotaXdCRjZUN3puX01JdUo0QjlvLTNUSGJkLUNSam8xaFUtcmFXWkpSRThOOGo0ZXhETkpBYzdPTC1ScDM0Z2Z0R0x3OHREclJsWnFYdDBIZTM5TkVUY05EOGFuT2ZGbXdtbGE2d081eE1RZTQxZk9vMnhNU3VpV25lRnhPbUREZ2NaeG84d0pNRjJkOWQ2SHdWZnBFQkxHNmc?oc=5",
-      "source": "Google News · Eventos tech · via The Newnan Times-Herald",
-      "date": "2026-12-17T20:22:00.000Z"
+      "title": "TinySearch",
+      "url": "https://www.producthunt.com/products/tinysearch",
+      "source": "Product Hunt",
+      "date": "2026-12-18T05:44:34.000Z"
     },
     {
       "id": 26,
-      "title": "Microsoft 365 Copilot’s Grok Setting: What IT Should Check by Jan. 21",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdWR5akIya2VOV3VPU0J2anZ1dm5wNmVGR0R4TFZPRTl2MlNfUHYwZV9JTFdTT1RYd1oxVmtOVWpnQVZ0c1BDMF9yMW1SdUUtcnY1ZUNCV1FRbFY5eGdMQU43WGF0YVVrWC1MNXM1dnpCMVhrbVlJUlhSVkVKZzJYZkxMbHNEdzJjQ3g5cQ?oc=5",
-      "source": "Microsoft AI · via TechRepublic",
-      "date": "2026-12-17T20:01:23.000Z"
+      "title": "Europe’s most active deeptech investors of 2026",
+      "url": "https://sifted.eu/articles/europes-most-active-deeptech-investors-of-2026/",
+      "source": "Sifted",
+      "date": "2026-12-18T05:00:50.000Z"
     },
     {
       "id": 27,
-      "title": "CrowdStrike is betting $43.9 billion on AI agent security, but most companies rely on Microsoft, OpenAI and Anthropic",
-      "url": "https://venturebeat.com/security/crowdstrike-is-betting-43-9-billion-on-ai-agent-security-but-most-companies-rely-on-microsoft-openai-and-anthropic",
-      "source": "VentureBeat",
-      "date": "2026-12-17T19:14:29.000Z"
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "source": "Hugging Face Blog",
+      "date": "2026-12-18T05:00:13.000Z"
     },
     {
       "id": 28,
-      "title": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
-      "url": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/",
-      "source": "MIT Technology Review",
-      "date": "2026-12-17T18:30:17.000Z"
+      "title": "A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation",
+      "url": "https://arxiv.org/abs/2612.27260",
+      "source": "arXiv cs.AI",
+      "date": "2026-12-18T05:00:00.000Z"
     },
     {
       "id": 29,
-      "title": "Burnham pushes AI sovereignty in 10-year plan for UK",
-      "url": "https://sifted.eu/articles/burnham-pushes-ai-sovereignty-in-10-year-plan-for-uk/",
-      "source": "Sifted",
-      "date": "2026-12-17T15:26:30.000Z"
+      "title": "CWAGraph: Retrieving What Was Never Explicitly Identified in Graph-Based RAG",
+      "url": "https://arxiv.org/abs/2612.27273",
+      "source": "arXiv cs.CL",
+      "date": "2026-12-18T05:00:00.000Z"
     },
     {
       "id": 30,
-      "title": "Top 5 AI Software Development Trends of 2026",
-      "url": "https://latent.space/p/top-5-ai-dev-trends-2026/",
-      "source": "Latent Space",
-      "date": "2026-12-17T15:00:00.000Z"
+      "title": "Mistral 5 surprises with Nano and Flash models that outperform its prior flagship at 1/11 to 2/5 the size — and Nano runs on a single GPU",
+      "url": "https://venturebeat.com/technology/mistral-5-surprises-with-nano-and-flash-models-that-outperform-its-prior-flagship-at-1-11-to-2-5-the-size-and-nano-runs-on-a-single-gpu",
+      "source": "VentureBeat",
+      "date": "2026-12-18T03:50:50.000Z"
     },
     {
       "id": 31,
-      "title": "Why This VC Plans His Exit Before He Even Invests",
-      "url": "https://news.crunchbase.com/venture/navigate-ventures-ivan-nikkhoo-strategy-growth-rounds-interview/",
-      "source": "Crunchbase News",
-      "date": "2026-12-17T12:00:51.000Z"
+      "title": "[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
+      "url": "https://latent.space/p/ainews-claude-conjectures/",
+      "source": "Latent Space",
+      "date": "2026-12-18T03:39:31.000Z"
     },
     {
       "id": 32,
-      "title": "Gemini Live 1 & Gemini Live Duplex 1",
-      "url": "https://www.producthunt.com/products/google",
-      "source": "Product Hunt",
-      "date": "2026-12-17T07:15:33.000Z"
+      "title": "Thinking Machines launches its real-time AI model in limited preview",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "source": "TechCrunch",
+      "date": "2026-12-18T01:32:25.000Z"
     },
     {
       "id": 33,
-      "title": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
-      "url": "https://arxiv.org/abs/2612.25152",
-      "source": "arXiv cs.AI",
-      "date": "2026-12-17T05:00:00.000Z"
+      "title": "7 predictions for 2027",
+      "url": "https://www.platformer.news/7-predictions-for-2027/",
+      "source": "Platformer",
+      "date": "2026-12-18T01:22:44.000Z"
     },
     {
       "id": 34,
-      "title": "TRIDENT: Post-Selection Evidence Accountability for Token-Efficient RAG",
-      "url": "https://arxiv.org/abs/2612.25259",
-      "source": "arXiv cs.CL",
-      "date": "2026-12-17T05:00:00.000Z"
+      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+      "source": "TechCrunch Startups",
+      "date": "2026-12-18T01:02:00.000Z"
+    },
+    {
+      "id": 35,
+      "title": "Jeddah Arabic and AI conference lists 29 December submission deadline",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNzBKQnpsMWt3LThidXNWTWpLaU5xZnZ5Nm9GWlIzS2hSSld1UGItRmV3OUlDU1Bjc1JUSDlYc2hxbmVfVEE4U3Y0TGxhWEFpMzB3c29lbmUtNE9yOU9sUEQ2UEZNVU1qZEdsMU01aV9waWM0Q0poRHB2RVQzd0hKQ2Z3YkdWdUZHdlFXbWNhdkxidUtvLXA5d2ZwNA?oc=5",
+      "source": "Google News · Eventos tech · via https://houseofsaud.com/",
+      "date": "2026-12-17T22:06:09.000Z"
     }
   ],
   "stats": {

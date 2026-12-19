@@ -1,0 +1,516 @@
+{
+  "id": "2026-12-19-22",
+  "generatedAt": "2026-12-19T22:40:25.532Z",
+  "periodStart": "2026-12-17T22:40:25.532Z",
+  "periodEnd": "2026-12-19T22:40:25.532Z",
+  "title": "Titulares del 19 de diciembre",
+  "subtitle": "220 titulares de las últimas 48 horas, agrupados por categoría y sin resumen editorial.",
+  "sections": [
+    {
+      "topic": "IA",
+      "emoji": "🤖",
+      "category": "ai",
+      "summary": "Titulares recientes de ia. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "text": "The year AI got better, and the backlash got worse",
+          "sources": [
+            21
+          ]
+        },
+        {
+          "text": "Google AI news: Neel Nanda, Google engineer, resigns amid artificial intelligence concerns following Jeff Klingner's departure",
+          "sources": [
+            22
+          ]
+        },
+        {
+          "text": "The Download: Changing Hollywood’s longevity narrative",
+          "sources": [
+            34
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Labs IA",
+      "emoji": "🧪",
+      "category": "labs",
+      "summary": "Titulares recientes de labs ia. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+          "sources": [
+            9
+          ]
+        },
+        {
+          "text": "Rumors Say “Sam Might Get Replaced” at OpenAI, per Gary Marcus. Microsoft Holders Should Brace",
+          "sources": [
+            11
+          ]
+        },
+        {
+          "text": "Perplexity for Mac can now import your Codex and Claude Code setup",
+          "sources": [
+            17
+          ]
+        },
+        {
+          "text": "Mistral 5 Nano: 95B Parameters, 1 GPU, 15x Faster",
+          "sources": [
+            18
+          ]
+        },
+        {
+          "text": "Grok Bot users burn through weekly limits in days and roast xAI on X",
+          "sources": [
+            20
+          ]
+        },
+        {
+          "text": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
+          "sources": [
+            28
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Startups",
+      "emoji": "🚀",
+      "category": "startups",
+      "summary": "Titulares recientes de startups. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "Tech Billionaire Marc Andreessen's Firm Has 92% of Its $19.89 Billion Stock Portfolio in Just One Stock",
+          "sources": [
+            6
+          ]
+        },
+        {
+          "text": "a16z star Martin Casado on why we shouldn&#8217;t fear an AI security apocalypse",
+          "sources": [
+            27
+          ]
+        },
+        {
+          "text": "The Week’s 10 Biggest Funding Rounds: Databricks, Ramp Lead A Robust Pre-Holiday Lineup",
+          "sources": [
+            29
+          ]
+        },
+        {
+          "text": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
+          "sources": [
+            31
+          ]
+        },
+        {
+          "text": "Motai, fintech de motos, levanta US$110M en LatAm",
+          "sources": [
+            32
+          ]
+        },
+        {
+          "text": "HeyGen Identity Vault",
+          "sources": [
+            33
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Negocios",
+      "emoji": "💼",
+      "category": "business",
+      "summary": "Titulares recientes de negocios. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
+          "sources": [
+            5
+          ]
+        },
+        {
+          "text": "Encuentran una papeleta de lotería de 1960 dentro de una Virgen y ahora todo un pueblo valenciano busca el mismo número para Navidad",
+          "sources": [
+            10
+          ]
+        },
+        {
+          "text": "Las mejores series del año en Prime Video que quizás no recuerdas se estrenaron este año",
+          "sources": [
+            12
+          ]
+        },
+        {
+          "text": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
+          "sources": [
+            14
+          ]
+        },
+        {
+          "text": "This free grammar checker is like Grammarly without AI",
+          "sources": [
+            25
+          ]
+        },
+        {
+          "text": "Perplexity, Google, Anthropic and others are releasing AI security models. Their testing records reveal gaps buyers need to investigate",
+          "sources": [
+            30
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Eventos",
+      "emoji": "📅",
+      "category": "events",
+      "summary": "Titulares recientes de eventos. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "Tennessee Tech forces 27 turnovers; rolls past The Citadel in SoCon victory",
+          "sources": [
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Tech",
+      "emoji": "💻",
+      "category": "tech",
+      "summary": "Titulares recientes de tech. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "What's the difference between a power strip and a surge protector?",
+          "sources": [
+            2
+          ]
+        },
+        {
+          "text": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
+          "sources": [
+            4
+          ]
+        },
+        {
+          "text": "Amazon's AI smart glasses are helping its drivers reduce navigational errors and avoid unfriendly pets; Amazon deployed 5K+ pairs in 2026 and plans 20K+ in 2027 (Esther Fung/Wall Street Journal)",
+          "sources": [
+            7
+          ]
+        },
+        {
+          "text": "SoCal cop tracked wife with Flock cameras for 2 years, prosecutors say",
+          "sources": [
+            13
+          ]
+        },
+        {
+          "text": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
+          "sources": [
+            16
+          ]
+        },
+        {
+          "text": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
+          "sources": [
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Comunidad",
+      "emoji": "💬",
+      "category": "community",
+      "summary": "Titulares recientes de comunidad. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "Quoting Maciej Cegłowski",
+          "sources": [
+            3
+          ]
+        },
+        {
+          "text": "Can you prove why your AI declined a customer?",
+          "sources": [
+            15
+          ]
+        },
+        {
+          "text": "Plug-in hybrid owners rarely actually plug in their vehicles, practically negating the climate advantages of the technology.",
+          "sources": [
+            19
+          ]
+        },
+        {
+          "text": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+          "sources": [
+            23
+          ]
+        },
+        {
+          "text": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
+          "sources": [
+            26
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "source": "Hugging Face · Modelos",
+      "date": "2026-12-19T22:40:26.173Z"
+    },
+    {
+      "id": 2,
+      "title": "What's the difference between a power strip and a surge protector?",
+      "url": "https://www.engadget.com/2345303/surge-protector-vs-power-strip-differences/",
+      "source": "Engadget",
+      "date": "2026-12-19T22:00:00.000Z"
+    },
+    {
+      "id": 3,
+      "title": "Quoting Maciej Cegłowski",
+      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+      "source": "Simon Willison",
+      "date": "2026-12-19T21:53:24.000Z"
+    },
+    {
+      "id": 4,
+      "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
+      "url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
+      "source": "Ars Technica",
+      "date": "2026-12-19T21:46:30.000Z"
+    },
+    {
+      "id": 5,
+      "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
+      "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
+      "source": "TechCrunch",
+      "date": "2026-12-19T21:26:42.000Z"
+    },
+    {
+      "id": 6,
+      "title": "Tech Billionaire Marc Andreessen's Firm Has 92% of Its $19.89 Billion Stock Portfolio in Just One Stock",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQLXFkZlJVMnRnQTBpTUhyTVdMX1haUnptTG9XMXpGOFplZndlcU8xeGVHYjhreVRRbEdDX1FDWDJvU0N2bzN3SGE0Q2o0RERYODcyTEgwaE12eEUzSG5NZWdsM2VKOXVVUlZyd0J1YkliRDdONHN2djJ2QTBsMlBPOTZsQXIwMlhPUnRZd2xJTm9OWmVqb0pqemJ4S3dycmEtbzNNVEstR3dUbEFQVHczSW8tcGJtN25sT3VwVlAtUVI1XzVabHVfeXdWMVFKczZYZGNPSEVnTHl6Um55?oc=5",
+      "source": "a16z · via 24/7 Wall St.",
+      "date": "2026-12-19T21:03:00.000Z"
+    },
+    {
+      "id": 7,
+      "title": "Amazon's AI smart glasses are helping its drivers reduce navigational errors and avoid unfriendly pets; Amazon deployed 5K+ pairs in 2026 and plans 20K+ in 2027 (Esther Fung/Wall Street Journal)",
+      "url": "https://www.techmeme.com/261219/p14#a261219p14",
+      "source": "Techmeme",
+      "date": "2026-12-19T21:00:50.000Z"
+    },
+    {
+      "id": 8,
+      "title": "Tennessee Tech forces 27 turnovers; rolls past The Citadel in SoCon victory",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPN2RXWlZyX0FrZXhheDdDVy1vY3FDdmU3VmFweVBFdVpXTHNZS2VWWGdTMy1GRG5iSGZndE1Fd3poYy03UVhPQnJJUXFWTGVtWDFnMVhLVDE0NmFUOHNacGh1NVhvYW1vTHpKVWpQS3V6OVdVN0pKZkQwb1pKTzJidS14NGJZQ0VYM3BaS1V6bHZOd3hOSnFiVWVTVGpmazY1cXdUUktfNFh6WnpGTERTTW0zRDhpZE1OWXZ4djNqWFplcGU4VzR3bGpZc0w4Yy0xcjNKVnd5Q0V0Tnk3THcwMWlJNFVScktF?oc=5",
+      "source": "Google News · Eventos tech · via Post and Courier",
+      "date": "2026-12-19T21:00:00.000Z"
+    },
+    {
+      "id": 9,
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQU25qRGVRVTF4UnVEQ3FiR1h4U2NiUmxLNkRyTkdjZ3I1SWhhb3NCTHk2UGQ4WDBSR1VUb28yc3c2VkwxUUhZWGwzTERrb3N1RmpXODhkSi1fanpMQnhPX25LeXI5czhKM3A3MkEyRHBJamNneHY4SUtvZEpGMUlOU3hFbDdOVlFsZEV3X2JycHdOeUpYTzh3a2dtZHhIa1hHb1BLNjVtaWZIaENJZlhsZjZn?oc=5",
+      "source": "Anthropic · via TechCrunch",
+      "date": "2026-12-19T20:05:57.000Z"
+    },
+    {
+      "id": 10,
+      "title": "Encuentran una papeleta de lotería de 1960 dentro de una Virgen y ahora todo un pueblo valenciano busca el mismo número para Navidad",
+      "url": "https://www.xataka.com/magnet/encuentran-papeleta-loteria-1960-dentro-virgen-ahora-todo-pueblo-valenciano-busca-numero-para-navidad",
+      "source": "Xataka",
+      "date": "2026-12-19T20:01:10.000Z"
+    },
+    {
+      "id": 11,
+      "title": "Rumors Say “Sam Might Get Replaced” at OpenAI, per Gary Marcus. Microsoft Holders Should Brace",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZlRFa05lM29wNUdHdzZOVkFQNlk4VGVEOE5KaXBXYTgxX3UxQzdpR3FpM1duY29Kdzl5WE1lN0FiZFR1b3h2RWFBNjBEdG5LNkRvQkdnVFBsZkY2LWRTV0FNNWFMQi0tRWliSGxaNmNFemcxOUFYYi0xX0lHTE5qWG5XVGpaY1NaY0M3bUR2aGdWSzVzOGpsdXBnSnE?oc=5",
+      "source": "Microsoft AI · via Yahoo Finance",
+      "date": "2026-12-19T19:21:06.000Z"
+    },
+    {
+      "id": 12,
+      "title": "Las mejores series del año en Prime Video que quizás no recuerdas se estrenaron este año",
+      "url": "https://hipertextual.com/cine-television/las-mejores-series-del-ano-en-prime-video-que-quizas-no-recuerdas-se-estrenaron-este-ano/",
+      "source": "Hipertextual",
+      "date": "2026-12-19T19:00:00.000Z"
+    },
+    {
+      "id": 13,
+      "title": "SoCal cop tracked wife with Flock cameras for 2 years, prosecutors say",
+      "url": "https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege",
+      "source": "Hacker News",
+      "date": "2026-12-19T18:23:30.000Z"
+    },
+    {
+      "id": 14,
+      "title": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
+      "url": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
+      "source": "CNBC Tech",
+      "date": "2026-12-19T18:19:58.000Z"
+    },
+    {
+      "id": 15,
+      "title": "Can you prove why your AI declined a customer?",
+      "url": "https://dev.to/startupcafe/can-you-prove-why-your-ai-declined-a-customer-2p00",
+      "source": "dev.to · IA · via Nnamdi Felix Ibe",
+      "date": "2026-12-19T18:19:54.000Z"
+    },
+    {
+      "id": 16,
+      "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
+      "url": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
+      "source": "The Verge",
+      "date": "2026-12-19T18:00:00.000Z"
+    },
+    {
+      "id": 17,
+      "title": "Perplexity for Mac can now import your Codex and Claude Code setup",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNVlfMlZLRTFGbmZfd2NYS1JTZzlNZzBIM2gwVDJXcFZCWll1Z092WW9xN2RFUDM1ckE5MjJkalR3NHQxelRIaDlYUmJlbGxzaE1EYzlhSGE5c3pVaFNPLWtZeWVreXFfTUFYWW9KQjgyN25BMzhTUE9wVUp3bDFHQQ?oc=5",
+      "source": "Perplexity · via 9to5Mac",
+      "date": "2026-12-19T17:55:00.000Z"
+    },
+    {
+      "id": 18,
+      "title": "Mistral 5 Nano: 95B Parameters, 1 GPU, 15x Faster",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNDRpNTVSYW9XaHRqajBQY0hGcmcydm8tU3Y5ei1IVnIzMU02cVdLemdGajZHekFuU2xaRkZWSERrZ3pISDBTX0E3MHRLTDdaUDVfRjZ3YUhrYlZOV3pFOTI3Q2I5eU5rOUMwdDNtWnlpRi1ha0JPTEhoOUd2cGlzcnF2OEpCcFVCVlp3aDRlVFM1YklYbFdDOQ?oc=5",
+      "source": "Mistral AI · via shattered.io",
+      "date": "2026-12-19T17:38:13.000Z"
+    },
+    {
+      "id": 19,
+      "title": "Plug-in hybrid owners rarely actually plug in their vehicles, practically negating the climate advantages of the technology.",
+      "url": "https://bsky.app/profile/theverge.com/post/3n4zzewxhgv2h",
+      "source": "The Verge en Bluesky · via The Verge",
+      "date": "2026-12-19T17:20:00.805Z"
+    },
+    {
+      "id": 20,
+      "title": "Grok Bot users burn through weekly limits in days and roast xAI on X",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSlVkQzNEYjZSb2tkb1pxbnFrNmFCd05oLUk3M1pUTWxSLXp2Z3VDU3RQdzNtcWVidjgtYUIxc29Gc2tocmxiNlMzcWtIZnZNbF9vY3pIa0lsMFRzQlRuX3R2ZUttSnNUUTc4aVRnLWZZNnNFdkVfenRnWEh6QTM3LXhBZzZ3TkI5VEJwVXNHYzJ3eVhBV0JCTkpMOEI?oc=5",
+      "source": "xAI · via Startup Fortune",
+      "date": "2026-12-19T15:16:24.000Z"
+    },
+    {
+      "id": 21,
+      "title": "The year AI got better, and the backlash got worse",
+      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "source": "The Verge AI",
+      "date": "2026-12-19T15:00:00.000Z"
+    },
+    {
+      "id": 22,
+      "title": "Google AI news: Neel Nanda, Google engineer, resigns amid artificial intelligence concerns following Jeff Klingner's departure",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxONjh0NkRBQ2x2aVBrYTF2T2RrNklVMWFSZ0hyY1QxWU45emRzLThjcmY5ME1HbGFZMnpHaUhZUWdqdjN0ajdiaFBaVTFESm1RbFdjQklBajVsX2xXakJpT3VyY2RQU3JPVy14NkNCWHg2ekgzVVJvOWxrLW9CanRiTVJBMUUxczNreVZMOGNPQ2Q1bndXR0lsNjJ6MmZWQUkzRzF0ZEJHU0pjMmxfRXExcVlYdmlfMWJpMjFUV05FWFNHTmxsSEFLM00xYjFrVThUdklPa1dSdWZTa3Z1U1FzNzJWaEdGQjgtcXfSAe8BQVVfeXFMTWc3dkNRUTJ6Ry1PQTZlSk1SR1B4bzJraHdvalpFUHpGdWtZNzFHemtYWFFhOE5hQWJsT2VVZEJJQ3VmcjlKWmMxUzlHTmhSQUZSSVgyemotN2lwY2p3VUlaZHlPdmx3UDRuRFlMV2k2NEU4YlhVclFBNDJRaXNPMkJtVEUxNnprQWZ0SEtkNkF2b0x4WFlaTk8yY1hIM2drME9UVG52cjBmVS1BdWZqdDFGVUZENTliRGdLZ3l0OUZ3R1RWdXcyZmJkeUd5RjdvQzRGdFNtaXRxTHhGNFZzY1VqRDJKeVNDLUpNUnI2OWM?oc=5",
+      "source": "Google News · IA · via ABC7 Chicago",
+      "date": "2026-12-19T14:27:25.000Z"
+    },
+    {
+      "id": 23,
+      "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+      "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+      "source": "Interconnects",
+      "date": "2026-12-19T14:24:43.000Z"
+    },
+    {
+      "id": 24,
+      "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
+      "url": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
+      "source": "Wired",
+      "date": "2026-12-19T13:00:00.000Z"
+    },
+    {
+      "id": 25,
+      "title": "This free grammar checker is like Grammarly without AI",
+      "url": "https://www.fastcompany.com/91653482/free-grammarly-alternative-no-ai?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
+      "source": "Fast Company Tech",
+      "date": "2026-12-19T10:00:00.000Z"
+    },
+    {
+      "id": 26,
+      "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
+      "url": "https://latent.space/p/ainews-gpt-live-1-2/",
+      "source": "Latent Space",
+      "date": "2026-12-19T06:17:33.000Z"
+    },
+    {
+      "id": 27,
+      "title": "a16z star Martin Casado on why we shouldn&#8217;t fear an AI security apocalypse",
+      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "source": "TechCrunch Venture",
+      "date": "2026-12-18T23:43:27.000Z"
+    },
+    {
+      "id": 28,
+      "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
+      "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
+      "source": "Google Research",
+      "date": "2026-12-18T22:05:00.000Z"
+    },
+    {
+      "id": 29,
+      "title": "The Week’s 10 Biggest Funding Rounds: Databricks, Ramp Lead A Robust Pre-Holiday Lineup",
+      "url": "https://news.crunchbase.com/venture/biggest-funding-rounds-databricks-ramp-physical-intelligence/",
+      "source": "Crunchbase News",
+      "date": "2026-12-18T20:53:14.000Z"
+    },
+    {
+      "id": 30,
+      "title": "Perplexity, Google, Anthropic and others are releasing AI security models. Their testing records reveal gaps buyers need to investigate",
+      "url": "https://venturebeat.com/security/perplexity-google-anthropic-and-others-are-releasing-ai-security-models-their-testing-records-reveal-gaps-buyers-need-to-investigate",
+      "source": "VentureBeat",
+      "date": "2026-12-18T19:58:15.000Z"
+    },
+    {
+      "id": 31,
+      "title": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
+      "url": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/",
+      "source": "TechCrunch Startups",
+      "date": "2026-12-18T19:29:10.000Z"
+    },
+    {
+      "id": 32,
+      "title": "Motai, fintech de motos, levanta US$110M en LatAm",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTUZaSmhCemxMUkgzX2pRa3F3cy1XVWV0UFB4ZnhNTFVLZjU4VTJRbTh0aFlIOGJqSGJVaGVpR3pUZ21obnd0TnpwQ0lhM3N2SGRLYjJLems0SVlLdUZGQ2FwU2pUdlo4TkktS0p4eF9hSHNDMXdWYk84d05YX2txTjNsSQ?oc=5",
+      "source": "Startups LatAm · via El Ecosistema Startup",
+      "date": "2026-12-18T18:36:31.000Z"
+    },
+    {
+      "id": 33,
+      "title": "HeyGen Identity Vault",
+      "url": "https://www.producthunt.com/products/heygen",
+      "source": "Product Hunt",
+      "date": "2026-12-18T14:53:02.000Z"
+    },
+    {
+      "id": 34,
+      "title": "The Download: Changing Hollywood’s longevity narrative",
+      "url": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
+      "source": "MIT Technology Review",
+      "date": "2026-12-18T13:10:00.000Z"
+    }
+  ],
+  "stats": {
+    "posts": 220,
+    "sourcesOk": 61,
+    "sourcesFailed": 2
+  },
+  "generator": "headlines"
+}

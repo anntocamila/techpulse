@@ -1,0 +1,503 @@
+{
+  "id": "2026-12-20-13",
+  "generatedAt": "2026-12-20T13:57:57.062Z",
+  "periodStart": "2026-12-18T13:57:57.062Z",
+  "periodEnd": "2026-12-20T13:57:57.062Z",
+  "title": "Titulares del 20 de diciembre",
+  "subtitle": "208 titulares de las últimas 48 horas, agrupados por categoría y sin resumen editorial.",
+  "sections": [
+    {
+      "topic": "IA",
+      "emoji": "🤖",
+      "category": "ai",
+      "summary": "Titulares recientes de ia. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "ACE-Music/ACE-Music-V1-Flash",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "text": "We’ve Hit the Point Where Humans Can No Longer Keep Up With AI, Anthropic Cofounder Says",
+          "sources": [
+            4
+          ]
+        },
+        {
+          "text": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+          "sources": [
+            14
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Labs IA",
+      "emoji": "🧪",
+      "category": "labs",
+      "summary": "Titulares recientes de labs ia. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "Mistral and Nvidia Launch Two AI Models With Advanced Cybersecurity Capabilities",
+          "sources": [
+            2
+          ]
+        },
+        {
+          "text": "Elon Musk's xAI Fired Engineer After He Raised Concerns About Grok, Lawsuit Claims",
+          "sources": [
+            10
+          ]
+        },
+        {
+          "text": "Copilot Pro Price: Now Microsoft 365 Premium at $19.99",
+          "sources": [
+            12
+          ]
+        },
+        {
+          "text": "Anthropic Is Worried AI Could Become Too Powerful For Humans To Control — Here's What It's Doing",
+          "sources": [
+            18
+          ]
+        },
+        {
+          "text": "Perplexity for Mac can now import your Codex and Claude Code setup",
+          "sources": [
+            25
+          ]
+        },
+        {
+          "text": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
+          "sources": [
+            29
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Startups",
+      "emoji": "🚀",
+      "category": "startups",
+      "summary": "Titulares recientes de startups. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "Tarry",
+          "sources": [
+            19
+          ]
+        },
+        {
+          "text": "A16z Requests Unstaking of 510,200 HYPE Tokens 3 Hours Ago",
+          "sources": [
+            20
+          ]
+        },
+        {
+          "text": "a16z star Martin Casado on why we shouldn&#8217;t fear an AI security apocalypse",
+          "sources": [
+            28
+          ]
+        },
+        {
+          "text": "The Week’s 10 Biggest Funding Rounds: Databricks, Ramp Lead A Robust Pre-Holiday Lineup",
+          "sources": [
+            30
+          ]
+        },
+        {
+          "text": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
+          "sources": [
+            32
+          ]
+        },
+        {
+          "text": "Motai, fintech de motos, levanta US$110M en LatAm",
+          "sources": [
+            33
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Negocios",
+      "emoji": "💼",
+      "category": "business",
+      "summary": "Titulares recientes de negocios. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "Hay una serie de Netflix que está volviendo locos a los perros. La ciencia tiene algunas pistas para explicarlo",
+          "sources": [
+            5
+          ]
+        },
+        {
+          "text": "Los 10 escándalos de la cultura pop en 2026",
+          "sources": [
+            8
+          ]
+        },
+        {
+          "text": "The mixed reaction to Skydive captures an increasingly polarized debate over AI",
+          "sources": [
+            17
+          ]
+        },
+        {
+          "text": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
+          "sources": [
+            23
+          ]
+        },
+        {
+          "text": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
+          "sources": [
+            24
+          ]
+        },
+        {
+          "text": "Perplexity, Google, Anthropic and others are releasing AI security models. Their testing records reveal gaps buyers need to investigate",
+          "sources": [
+            31
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Eventos",
+      "emoji": "📅",
+      "category": "events",
+      "summary": "Titulares recientes de eventos. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "Pakistan demands equitable access of resources at AI summit in Shanghai",
+          "sources": [
+            15
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Tech",
+      "emoji": "💻",
+      "category": "tech",
+      "summary": "Titulares recientes de tech. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "You can easily set your Apple TV to automatically update",
+          "sources": [
+            3
+          ]
+        },
+        {
+          "text": "Go vs. Rust: PlanetScale programmer helps you pick your poison",
+          "sources": [
+            6
+          ]
+        },
+        {
+          "text": "The US is supercharging car dependency",
+          "sources": [
+            9
+          ]
+        },
+        {
+          "text": "The Best AT&T iPhone Deals: Trade-Ins, Plans, and iPhone Models",
+          "sources": [
+            11
+          ]
+        },
+        {
+          "text": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
+          "sources": [
+            13
+          ]
+        },
+        {
+          "text": "A look at the Chan Zuckerberg Initiative's Biohub, which released an open-source \"world model of protein biology\" in May to advance AI-driven medical research (Harry McCracken/Fast Company)",
+          "sources": [
+            16
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Comunidad",
+      "emoji": "💬",
+      "category": "community",
+      "summary": "Titulares recientes de comunidad. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "The hidden price tag of Trump’s highway-first transit agenda. www.theverge.com/column/10574...",
+          "sources": [
+            7
+          ]
+        },
+        {
+          "text": "To Ship or Not to Ship... Not Quite",
+          "sources": [
+            21
+          ]
+        },
+        {
+          "text": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+          "sources": [
+            22
+          ]
+        },
+        {
+          "text": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+          "sources": [
+            26
+          ]
+        },
+        {
+          "text": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
+          "sources": [
+            27
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "ACE-Music/ACE-Music-V1-Flash",
+      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+      "source": "Hugging Face · Modelos",
+      "date": "2026-12-20T13:57:57.963Z"
+    },
+    {
+      "id": 2,
+      "title": "Mistral and Nvidia Launch Two AI Models With Advanced Cybersecurity Capabilities",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1TQUJmS3V6azVaRTZ4V1FvU0taODRaN0huMkJWYjgyVGN4M2V2dTZIX29lczZ2bkdpVzh3UFN3NFduc1oxdnJfZmRHNllEd2xXZDg2Z0NNOVFkTEpfOGtFaFpOa0c?oc=5",
+      "source": "Mistral AI · via The 420.in",
+      "date": "2026-12-20T13:50:56.000Z"
+    },
+    {
+      "id": 3,
+      "title": "You can easily set your Apple TV to automatically update",
+      "url": "https://www.engadget.com/2345390/set-up-automatic-apple-tv-software-updates/",
+      "source": "Engadget",
+      "date": "2026-12-20T13:45:00.000Z"
+    },
+    {
+      "id": 4,
+      "title": "We’ve Hit the Point Where Humans Can No Longer Keep Up With AI, Anthropic Cofounder Says",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOeXZjdzVhY0JEdDVGVC1pbVY3Y1ZTUGlnaWQ3eE1FUDhJT3hjeGNBWnR4SWhUTlJjWGk3UEdxTzlidzdLOXNzSnNBa2R3b0MwQUJ0bm80c3RKN0xYdUllZHJUdkRpbkRsbnYxNkREMU9UN0FCZmxJcHRkSVZhNUtfbQ?oc=5",
+      "source": "Google News · IA · via Futurism",
+      "date": "2026-12-20T13:44:00.000Z"
+    },
+    {
+      "id": 5,
+      "title": "Hay una serie de Netflix que está volviendo locos a los perros. La ciencia tiene algunas pistas para explicarlo",
+      "url": "https://www.xataka.com/magnet/hay-serie-netflix-que-esta-volviendo-locos-a-perros-ciencia-tiene-algunas-pistas-para-explicarlo",
+      "source": "Xataka",
+      "date": "2026-12-20T13:31:11.000Z"
+    },
+    {
+      "id": 6,
+      "title": "Go vs. Rust: PlanetScale programmer helps you pick your poison",
+      "url": "https://www.theregister.com/devops/2026/12/20/go-vs-rust-planetscale-programmer-helps-you-pick-your-poison/5317840",
+      "source": "The Register",
+      "date": "2026-12-20T13:30:00.000Z"
+    },
+    {
+      "id": 7,
+      "title": "The hidden price tag of Trump’s highway-first transit agenda. www.theverge.com/column/10574...",
+      "url": "https://bsky.app/profile/theverge.com/post/3n543nner7a22",
+      "source": "The Verge en Bluesky · via The Verge",
+      "date": "2026-12-20T13:06:00.827Z"
+    },
+    {
+      "id": 8,
+      "title": "Los 10 escándalos de la cultura pop en 2026",
+      "url": "https://hipertextual.com/cine-television/los-10-escandalos-de-la-cultura-pop-en-2026/",
+      "source": "Hipertextual",
+      "date": "2026-12-20T13:00:00.000Z"
+    },
+    {
+      "id": 9,
+      "title": "The US is supercharging car dependency",
+      "url": "https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit",
+      "source": "The Verge",
+      "date": "2026-12-20T13:00:00.000Z"
+    },
+    {
+      "id": 10,
+      "title": "Elon Musk's xAI Fired Engineer After He Raised Concerns About Grok, Lawsuit Claims",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeWliSWt0THM2eEVBTXdZTl9kenZEdEk3b255dWRnZ1NoMDdkMVdiWERzVmM3eWFqdW1Fc0lpOXlSX3BZNElUS21ROWNnbkdrdEdweEFaU245STdnUHVObG42ZUNUcDhJSnozSEpIMGgwMVVsVGpUaHI1Tkc5UEFVcFRuaW85X2FXcU5kbWgyRXRPS2JyZ0RzWXBocVVJYjROaGNCMk52Q1d6dEEtLXlTb0U4a3dhYXVKMUHSAcIBQVVfeXFMTzlzdlNfdldnSXZwNUk3Z0w4QzhHbDA4SGVBdThKV0R1bFFjTHJqMVB4dktlMlJmTi0wZ0lLcFd0RXlITXBVZUkxSS1qZmxRcTlVVDNLYjJjeGUwNXhTWDhlWWxBSUU0XzAtclJZUU9iWHZuUFY5NGh3OEpEdVRGY1E1SjhxejRVMUNOSWxhd1U1LWdSUG95M0dNS3piZDNqT0g1RHRjLUVETkZUNDlST2QzYVluWVhGWVdtbVR2RnQtdXc?oc=5",
+      "source": "xAI · via NDTV",
+      "date": "2026-12-20T12:52:34.000Z"
+    },
+    {
+      "id": 11,
+      "title": "The Best AT&T iPhone Deals: Trade-Ins, Plans, and iPhone Models",
+      "url": "https://www.wired.com/story/best-atandt-iphone-deal/",
+      "source": "Wired",
+      "date": "2026-12-20T12:30:00.000Z"
+    },
+    {
+      "id": 12,
+      "title": "Copilot Pro Price: Now Microsoft 365 Premium at $19.99",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1IZ2dDakFZcDk3RmphWWlNc2xGMFdYZG5zQWJrYzM5V3FxdnNDY1BoVktmcU1wcXVJVjlDblVtcXFyYjJNRzFQVnVLTkRYVERFYnktUGhkZUYwODJ3RkQ4UWVR?oc=5",
+      "source": "Microsoft AI · via Digital Boom",
+      "date": "2026-12-20T12:14:31.000Z"
+    },
+    {
+      "id": 13,
+      "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
+      "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
+      "source": "Ars Technica",
+      "date": "2026-12-20T12:05:36.000Z"
+    },
+    {
+      "id": 14,
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "source": "The Verge AI",
+      "date": "2026-12-20T11:59:15.000Z"
+    },
+    {
+      "id": 15,
+      "title": "Pakistan demands equitable access of resources at AI summit in Shanghai",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQVdJNTBMb1o4ZEthYXdod1hCbUpUbHYxU3czNnUwQUxzaVV0eG5RNGx3cGhseFAtNDd0cy0zYVFPZ3ZUUXlLcW45QkJ6SzZxSXdqbjZ2cEMxVk1LZnRtM2tJc3hENHB1emcxTS05Nnl1NXBaU1JIbmNZSEE4X0NwN2xQX0M5YzBmVl95cDVBNGJ1bGxJa0E5b043TFd1MHlVRTZySEVsdnltVGFBX3RVay1n?oc=5",
+      "source": "Google News · Eventos tech · via Arab News PK",
+      "date": "2026-12-20T11:27:28.000Z"
+    },
+    {
+      "id": 16,
+      "title": "A look at the Chan Zuckerberg Initiative's Biohub, which released an open-source \"world model of protein biology\" in May to advance AI-driven medical research (Harry McCracken/Fast Company)",
+      "url": "https://www.techmeme.com/261220/p10#a261220p10",
+      "source": "Techmeme",
+      "date": "2026-12-20T11:00:16.000Z"
+    },
+    {
+      "id": 17,
+      "title": "The mixed reaction to Skydive captures an increasingly polarized debate over AI",
+      "url": "https://www.fastcompany.com/91659475/the-great-ai-divide-is-only-getting-wider?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
+      "source": "Fast Company Tech",
+      "date": "2026-12-20T11:00:00.000Z"
+    },
+    {
+      "id": 18,
+      "title": "Anthropic Is Worried AI Could Become Too Powerful For Humans To Control — Here's What It's Doing",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPVU9zVjJpNWdDZGNlU0I1NVgyQmtpeGQ2d0tHU0Q0ZEtCTWlFU0wyZmtkV1h3X2o3NGJwazFUVHRJOHZ4UXRLTEpoYm9ka0l0OEdQdkRrNU9wQmVmNWFOWGwtY3pEaUJHbVRVeDdEejFJeWVyRHEydXZlMUJFMlNOSnlIXzl6MjBIU18xb0tFM2dteEJGOWd6eHFncG95SXlwS1h1aDJ2Yy1TTVV0YVF1djFmOXZxaG5vVDFHQlJuclJKNmJnMkxFbmRXWFRJeGw3VHo1LTVZM1lHUzZ4MXg0c29HekxvQQ?oc=5",
+      "source": "Anthropic · via Stocktwits",
+      "date": "2026-12-20T08:00:44.000Z"
+    },
+    {
+      "id": 19,
+      "title": "Tarry",
+      "url": "https://www.producthunt.com/products/tarry",
+      "source": "Product Hunt",
+      "date": "2026-12-20T06:19:19.000Z"
+    },
+    {
+      "id": 20,
+      "title": "A16z Requests Unstaking of 510,200 HYPE Tokens 3 Hours Ago",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNX2pOMVowU25RbWdSQkNoTXllelMyQ3ZXSHBoNlFXTVRZeXJ0enRTUWg5Q013OC0xMjhNazl4cmM2UmxjQjRxV0RkSVBWN08tTHRxZUF4Wk1vSGFCcjNTOGo2ekZUeDA4Y191ejc0eUlwOWhBODhqQjFnTXZzRm1rMkc3cV9Fa2x3T283akEyVDEtU1dlNXdCYV9uci0wSUxUOXJzaTRWVkNnMC1oZ0Ruc1h6Q0g3NnFYNVgxQTRn?oc=5",
+      "source": "a16z · via TradingView",
+      "date": "2026-12-20T01:25:00.000Z"
+    },
+    {
+      "id": 21,
+      "title": "To Ship or Not to Ship... Not Quite",
+      "url": "https://dev.to/earlgreyhot1701d/to-ship-or-not-to-ship-not-quite-g34",
+      "source": "dev.to · IA · via Earl Grey",
+      "date": "2026-12-20T01:02:25.000Z"
+    },
+    {
+      "id": 22,
+      "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+      "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+      "source": "Simon Willison",
+      "date": "2026-12-19T23:56:01.000Z"
+    },
+    {
+      "id": 23,
+      "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
+      "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
+      "source": "TechCrunch",
+      "date": "2026-12-19T21:26:42.000Z"
+    },
+    {
+      "id": 24,
+      "title": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
+      "url": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
+      "source": "CNBC Tech",
+      "date": "2026-12-19T18:19:58.000Z"
+    },
+    {
+      "id": 25,
+      "title": "Perplexity for Mac can now import your Codex and Claude Code setup",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNVlfMlZLRTFGbmZfd2NYS1JTZzlNZzBIM2gwVDJXcFZCWll1Z092WW9xN2RFUDM1ckE5MjJkalR3NHQxelRIaDlYUmJlbGxzaE1EYzlhSGE5c3pVaFNPLWtZeWVreXFfTUFYWW9KQjgyN25BMzhTUE9wVUp3bDFHQQ?oc=5",
+      "source": "Perplexity · via 9to5Mac",
+      "date": "2026-12-19T17:55:00.000Z"
+    },
+    {
+      "id": 26,
+      "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+      "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+      "source": "Interconnects",
+      "date": "2026-12-19T14:24:43.000Z"
+    },
+    {
+      "id": 27,
+      "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
+      "url": "https://latent.space/p/ainews-gpt-live-1-2/",
+      "source": "Latent Space",
+      "date": "2026-12-19T06:17:33.000Z"
+    },
+    {
+      "id": 28,
+      "title": "a16z star Martin Casado on why we shouldn&#8217;t fear an AI security apocalypse",
+      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "source": "TechCrunch Venture",
+      "date": "2026-12-18T23:43:27.000Z"
+    },
+    {
+      "id": 29,
+      "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
+      "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
+      "source": "Google Research",
+      "date": "2026-12-18T22:05:00.000Z"
+    },
+    {
+      "id": 30,
+      "title": "The Week’s 10 Biggest Funding Rounds: Databricks, Ramp Lead A Robust Pre-Holiday Lineup",
+      "url": "https://news.crunchbase.com/venture/biggest-funding-rounds-databricks-ramp-physical-intelligence/",
+      "source": "Crunchbase News",
+      "date": "2026-12-18T20:53:14.000Z"
+    },
+    {
+      "id": 31,
+      "title": "Perplexity, Google, Anthropic and others are releasing AI security models. Their testing records reveal gaps buyers need to investigate",
+      "url": "https://venturebeat.com/security/perplexity-google-anthropic-and-others-are-releasing-ai-security-models-their-testing-records-reveal-gaps-buyers-need-to-investigate",
+      "source": "VentureBeat",
+      "date": "2026-12-18T19:58:15.000Z"
+    },
+    {
+      "id": 32,
+      "title": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
+      "url": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/",
+      "source": "TechCrunch Startups",
+      "date": "2026-12-18T19:29:10.000Z"
+    },
+    {
+      "id": 33,
+      "title": "Motai, fintech de motos, levanta US$110M en LatAm",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTUZaSmhCemxMUkgzX2pRa3F3cy1XVWV0UFB4ZnhNTFVLZjU4VTJRbTh0aFlIOGJqSGJVaGVpR3pUZ21obnd0TnpwQ0lhM3N2SGRLYjJLems0SVlLdUZGQ2FwU2pUdlo4TkktS0p4eF9hSHNDMXdWYk84d05YX2txTjNsSQ?oc=5",
+      "source": "Startups LatAm · via El Ecosistema Startup",
+      "date": "2026-12-18T18:36:31.000Z"
+    }
+  ],
+  "stats": {
+    "posts": 208,
+    "sourcesOk": 61,
+    "sourcesFailed": 2
+  },
+  "generator": "headlines"
+}

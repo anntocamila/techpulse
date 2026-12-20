@@ -1,0 +1,438 @@
+{
+  "id": "2026-12-20-22",
+  "generatedAt": "2026-12-20T22:59:03.207Z",
+  "periodStart": "2026-12-18T22:59:03.207Z",
+  "periodEnd": "2026-12-20T22:59:03.207Z",
+  "title": "Titulares del 20 de diciembre",
+  "subtitle": "168 titulares de las últimas 48 horas, agrupados por categoría y sin resumen editorial.",
+  "sections": [
+    {
+      "topic": "IA",
+      "emoji": "🤖",
+      "category": "ai",
+      "summary": "Titulares recientes de ia. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "text": "Democrats rally around Timothée Chalamet’s SNL plea for AI guardrails",
+          "sources": [
+            6
+          ]
+        },
+        {
+          "text": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+          "sources": [
+            23
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Labs IA",
+      "emoji": "🧪",
+      "category": "labs",
+      "summary": "Titulares recientes de labs ia. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "Post and Courier and 48 other publishers sue Microsoft and OpenAI",
+          "sources": [
+            3
+          ]
+        },
+        {
+          "text": "New Claude Restrictions on AI Research Prompt ‘Declaude’ Backlash Against Anthropic",
+          "sources": [
+            7
+          ]
+        },
+        {
+          "text": "Ex-xAI Engineer Sues Musk’s Firm And SpaceX, Claims Grok Safety Warnings Got Him Fired",
+          "sources": [
+            17
+          ]
+        },
+        {
+          "text": "Mistral and Nvidia Launch Two AI Models With Advanced Cybersecurity Capabilities",
+          "sources": [
+            20
+          ]
+        },
+        {
+          "text": "Perplexity for Mac can now import your Codex and Claude Code setup",
+          "sources": [
+            26
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Startups",
+      "emoji": "🚀",
+      "category": "startups",
+      "summary": "Titulares recientes de startups. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "a16z’s Casado Gave Grok Bot $20,000 to Run His Smart Home",
+          "sources": [
+            16
+          ]
+        },
+        {
+          "text": "a16z&#8217;s Martin Casado has been so successful in AI, he&#8217;s building his own Westworld",
+          "sources": [
+            18
+          ]
+        },
+        {
+          "text": "Tarry",
+          "sources": [
+            25
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Negocios",
+      "emoji": "💼",
+      "category": "business",
+      "summary": "Titulares recientes de negocios. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "SpaceX aborts Starship test flight due to fuel leak",
+          "sources": [
+            4
+          ]
+        },
+        {
+          "text": "&#8216;Dune&#8217; director says &#8216;there’s no AI in the film’",
+          "sources": [
+            9
+          ]
+        },
+        {
+          "text": "Alguien ha utilizado tus datos para pedir un préstamo a tu nombre. La AEPD nos explica qué hacer",
+          "sources": [
+            11
+          ]
+        },
+        {
+          "text": "Las mejores series del año en Netflix que quizás no recuerdas se estrenaron este año",
+          "sources": [
+            14
+          ]
+        },
+        {
+          "text": "The mixed reaction to Skydive captures an increasingly polarized debate over AI",
+          "sources": [
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Eventos",
+      "emoji": "📅",
+      "category": "events",
+      "summary": "Titulares recientes de eventos. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "MDA 2027 Conference Preview: AI, Muscle Regeneration, and Ultra-Rare Disease Development",
+          "sources": [
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Tech",
+      "emoji": "💻",
+      "category": "tech",
+      "summary": "Titulares recientes de tech. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "Tesla's Cybertruck is winding down in production but gearing up in the used market",
+          "sources": [
+            5
+          ]
+        },
+        {
+          "text": "AI's \"new physics of cyber\" favors attackers; frontier labs should put more effort into defenses than exploits, and defenders need early, at-cost model access (Satya Nadella/sn scratchpad)",
+          "sources": [
+            8
+          ]
+        },
+        {
+          "text": "I got a live feed of everyone's Gemini chat titles",
+          "sources": [
+            13
+          ]
+        },
+        {
+          "text": "The Verge’s 2026 holiday gift guide",
+          "sources": [
+            15
+          ]
+        },
+        {
+          "text": "The Best AT&T iPhone Deals: Trade-Ins, Plans, and iPhone Models",
+          "sources": [
+            21
+          ]
+        },
+        {
+          "text": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
+          "sources": [
+            22
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Comunidad",
+      "emoji": "💬",
+      "category": "community",
+      "summary": "Titulares recientes de comunidad. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "The <datasette-lite> Web Component (Datasette Advent Day 20)",
+          "sources": [
+            2
+          ]
+        },
+        {
+          "text": "In the place of problem-solving technology, companies have jumped on successive bandwagons like NFTs, the metaverse, and large language m…",
+          "sources": [
+            12
+          ]
+        },
+        {
+          "text": "Can Modern Web Guidance Improve a Booking Dialog?",
+          "sources": [
+            19
+          ]
+        },
+        {
+          "text": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+          "sources": [
+            27
+          ]
+        },
+        {
+          "text": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
+          "sources": [
+            28
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "source": "Hugging Face · Modelos",
+      "date": "2026-12-20T22:59:04.313Z"
+    },
+    {
+      "id": 2,
+      "title": "The <datasette-lite> Web Component (Datasette Advent Day 20)",
+      "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+      "source": "Simon Willison",
+      "date": "2026-12-20T22:50:17.000Z"
+    },
+    {
+      "id": 3,
+      "title": "Post and Courier and 48 other publishers sue Microsoft and OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZ2tWdTZiUFVsWUlaUTFzejR5M3JLakprSGpqbHVMSDdlQWtSaHZkX0RyNVRJdjdQY0RjMldHWlVLZnF5U1hFSUIxWVFhNVY0Q2VFUW1CMWZFcjdqSzhOTjBRTG5UQzRSRlF1Y21IMldIU2l2TzRnUGYxeGJLMlcxTEhHeEVoS0FQNGRB?oc=5",
+      "source": "Microsoft AI · via PPC Land",
+      "date": "2026-12-20T22:46:44.000Z"
+    },
+    {
+      "id": 4,
+      "title": "SpaceX aborts Starship test flight due to fuel leak",
+      "url": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
+      "source": "CNBC Tech",
+      "date": "2026-12-20T22:39:30.000Z"
+    },
+    {
+      "id": 5,
+      "title": "Tesla's Cybertruck is winding down in production but gearing up in the used market",
+      "url": "https://www.engadget.com/2345261/tesla-cybertruck-used-market-growth/",
+      "source": "Engadget",
+      "date": "2026-12-20T22:30:00.000Z"
+    },
+    {
+      "id": 6,
+      "title": "Democrats rally around Timothée Chalamet’s SNL plea for AI guardrails",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYW5ORkgtbmFhbWhtNXRqc3l5czBWa2ZEUnVuSkFwdDNxdm1ZSkxzRFpIYVd4dlVtUzNMbVJnRExRYm1oYmEzdE1YelBOaG45UWNwSXN2VVNkOF91VmlUUHMxajMxSVpSN3UzNVJtMVh0UTM2QjJmOVBNcDZlS3BuNXJxR203S3UxdFY4VFYzN0ZySjUyUjhucUJRbnhzUDlzZWlrSVprM0lYZ2hOZkx2cVZjY0NWcnZ5OVlFNC1xVUZiSDNrek5paw?oc=5",
+      "source": "Google News · IA · via The Washington Post",
+      "date": "2026-12-20T22:16:19.000Z"
+    },
+    {
+      "id": 7,
+      "title": "New Claude Restrictions on AI Research Prompt ‘Declaude’ Backlash Against Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUnRjUC1HNFAteHdKT3ZRcENKN1JHOHhGNG9acjh6ZDNmN184MF9Pb3pETVR6MjFVQ0tYZUJCSW56cDEwQXFoNlYxN292aE9WVFJYTUpWa1N3SHd6RkkwWlVheWNjTC1hQm5MSXRaaHhxUXlNQlBycHFUVTBrNDRieWJtM2YyZ0lvTVAxNVRjdTgxSjhkMlhvMmlEdHdGdWhJV2U3bWVlbVljOTgyU1BMR3k0Vlo2ZXlKVndzRmlld0taZU1peTNXZkdWMDlvcnM?oc=5",
+      "source": "Anthropic · via Forbes",
+      "date": "2026-12-20T22:14:08.000Z"
+    },
+    {
+      "id": 8,
+      "title": "AI's \"new physics of cyber\" favors attackers; frontier labs should put more effort into defenses than exploits, and defenders need early, at-cost model access (Satya Nadella/sn scratchpad)",
+      "url": "https://www.techmeme.com/261220/p19#a261220p19",
+      "source": "Techmeme",
+      "date": "2026-12-20T22:05:00.000Z"
+    },
+    {
+      "id": 9,
+      "title": "&#8216;Dune&#8217; director says &#8216;there’s no AI in the film’",
+      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "source": "TechCrunch",
+      "date": "2026-12-20T21:48:42.000Z"
+    },
+    {
+      "id": 10,
+      "title": "MDA 2027 Conference Preview: AI, Muscle Regeneration, and Ultra-Rare Disease Development",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZWNueW44bkxvRlVmVnVIaDFMaktnVlctX1RhMW0weTdTSzBYOUQ4eXBGTTNTV1pvNWZreXVpRGVRUXpLNG5oRXZSb3ktTXhOWWFWSDN3cTJLVnhiV0RWalJMUXFXMm40SkVDaHpTTXRJLVN5NEhvOTQ3S2ZVWlRFcHRrcEFVRFdJWWZ2SnBYcUd2aVZyNEpJY0lyUDRyOUNWekQzd2NUYjEyOWJjVzdwWWYwNUNncEE?oc=5",
+      "source": "Google News · Eventos tech · via NeurologyLive",
+      "date": "2026-12-20T20:48:45.000Z"
+    },
+    {
+      "id": 11,
+      "title": "Alguien ha utilizado tus datos para pedir un préstamo a tu nombre. La AEPD nos explica qué hacer",
+      "url": "https://www.xataka.com/seguridad/alguien-ha-utilizado-tus-datos-para-pedir-prestamo-a-tu-nombre-aepd-nos-explica-que-hacer",
+      "source": "Xataka",
+      "date": "2026-12-20T20:01:12.000Z"
+    },
+    {
+      "id": 12,
+      "title": "In the place of problem-solving technology, companies have jumped on successive bandwagons like NFTs, the metaverse, and large language m…",
+      "url": "https://bsky.app/profile/theverge.com/post/3n54srxvkkd2d",
+      "source": "The Verge en Bluesky · via The Verge",
+      "date": "2026-12-20T20:00:02.152Z"
+    },
+    {
+      "id": 13,
+      "title": "I got a live feed of everyone's Gemini chat titles",
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "source": "Hacker News",
+      "date": "2026-12-20T19:52:05.000Z"
+    },
+    {
+      "id": 14,
+      "title": "Las mejores series del año en Netflix que quizás no recuerdas se estrenaron este año",
+      "url": "https://hipertextual.com/cine-television/las-mejores-series-del-ano-en-netflix-que-quizas-no-recuerdas-se-estrenaron-este-ano/",
+      "source": "Hipertextual",
+      "date": "2026-12-20T19:00:00.000Z"
+    },
+    {
+      "id": 15,
+      "title": "The Verge’s 2026 holiday gift guide",
+      "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
+      "source": "The Verge",
+      "date": "2026-12-20T18:00:00.000Z"
+    },
+    {
+      "id": 16,
+      "title": "a16z’s Casado Gave Grok Bot $20,000 to Run His Smart Home",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVjJHenNOSk03anF2cmZBX0RfaEFsVGU1OUtHdnBRODg3cEc1NFU5Qlp2ME1QeFZwTXo0cVRLbk5Ra01BUXhXYk44b3NkNVRqMURiei0tNWtNSjRHUjdxa3J5R1duZTNUWnJqY0RyNG5uVkxXclRNYWpXTUpMMkd5azMzSF8zc3BYQ0E?oc=5",
+      "source": "a16z · via FourWeekMBA",
+      "date": "2026-12-20T17:43:36.000Z"
+    },
+    {
+      "id": 17,
+      "title": "Ex-xAI Engineer Sues Musk’s Firm And SpaceX, Claims Grok Safety Warnings Got Him Fired",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRmlyNEVWcXZqVFRNQXRrbnZCeFFCMENDV3ZzaEtKeEJlYmdxajB6Q2lkN3Y2Y2k0SFV3bVF3NVgtVFlWRzZrTndyeUpnTndPOV9ZY3pkczA1bDRieGJQV1ZnSFBmNm5fd0ZXVm5sS2hDUEVPTXVlUlV2QXBpOG91dVFqSWRIS09POXZzUENQUEh6dTdyTER4WWh4eWpXbjJXT2JkX3dMdy05dDZRR1R6WFpWUzFBZU9uNmUyeTN0cm9OaEtpS3h3c3VWZjE?oc=5",
+      "source": "xAI · via NDTV Profit",
+      "date": "2026-12-20T17:14:27.000Z"
+    },
+    {
+      "id": 18,
+      "title": "a16z&#8217;s Martin Casado has been so successful in AI, he&#8217;s building his own Westworld",
+      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "source": "TechCrunch Venture",
+      "date": "2026-12-20T16:10:00.000Z"
+    },
+    {
+      "id": 19,
+      "title": "Can Modern Web Guidance Improve a Booking Dialog?",
+      "url": "https://dev.to/gde/can-modern-web-guidance-improve-a-booking-dialog-5947",
+      "source": "dev.to · IA · via Raju Dandigam",
+      "date": "2026-12-20T13:56:00.000Z"
+    },
+    {
+      "id": 20,
+      "title": "Mistral and Nvidia Launch Two AI Models With Advanced Cybersecurity Capabilities",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1TQUJmS3V6azVaRTZ4V1FvU0taODRaN0huMkJWYjgyVGN4M2V2dTZIX29lczZ2bkdpVzh3UFN3NFduc1oxdnJfZmRHNllEd2xXZDg2Z0NNOVFkTEpfOGtFaFpOa0c?oc=5",
+      "source": "Mistral AI · via The 420.in",
+      "date": "2026-12-20T13:50:56.000Z"
+    },
+    {
+      "id": 21,
+      "title": "The Best AT&T iPhone Deals: Trade-Ins, Plans, and iPhone Models",
+      "url": "https://www.wired.com/story/best-atandt-iphone-deal/",
+      "source": "Wired",
+      "date": "2026-12-20T12:30:00.000Z"
+    },
+    {
+      "id": 22,
+      "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
+      "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
+      "source": "Ars Technica",
+      "date": "2026-12-20T12:05:36.000Z"
+    },
+    {
+      "id": 23,
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "source": "The Verge AI",
+      "date": "2026-12-20T11:59:15.000Z"
+    },
+    {
+      "id": 24,
+      "title": "The mixed reaction to Skydive captures an increasingly polarized debate over AI",
+      "url": "https://www.fastcompany.com/91659475/the-great-ai-divide-is-only-getting-wider?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
+      "source": "Fast Company Tech",
+      "date": "2026-12-20T11:00:00.000Z"
+    },
+    {
+      "id": 25,
+      "title": "Tarry",
+      "url": "https://www.producthunt.com/products/tarry",
+      "source": "Product Hunt",
+      "date": "2026-12-20T06:19:19.000Z"
+    },
+    {
+      "id": 26,
+      "title": "Perplexity for Mac can now import your Codex and Claude Code setup",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNVlfMlZLRTFGbmZfd2NYS1JTZzlNZzBIM2gwVDJXcFZCWll1Z092WW9xN2RFUDM1ckE5MjJkalR3NHQxelRIaDlYUmJlbGxzaE1EYzlhSGE5c3pVaFNPLWtZeWVreXFfTUFYWW9KQjgyN25BMzhTUE9wVUp3bDFHQQ?oc=5",
+      "source": "Perplexity · via 9to5Mac",
+      "date": "2026-12-19T17:55:00.000Z"
+    },
+    {
+      "id": 27,
+      "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+      "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+      "source": "Interconnects",
+      "date": "2026-12-19T14:24:43.000Z"
+    },
+    {
+      "id": 28,
+      "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
+      "url": "https://latent.space/p/ainews-gpt-live-1-2/",
+      "source": "Latent Space",
+      "date": "2026-12-19T06:17:33.000Z"
+    }
+  ],
+  "stats": {
+    "posts": 168,
+    "sourcesOk": 60,
+    "sourcesFailed": 3
+  },
+  "generator": "headlines"
+}

@@ -1,10 +1,10 @@
 {
-  "id": "2026-12-20-22",
-  "generatedAt": "2026-12-20T22:59:03.207Z",
-  "periodStart": "2026-12-18T22:59:03.207Z",
-  "periodEnd": "2026-12-20T22:59:03.207Z",
-  "title": "Titulares del 20 de diciembre",
-  "subtitle": "168 titulares de las últimas 48 horas, agrupados por categoría y sin resumen editorial.",
+  "id": "2026-12-21-17",
+  "generatedAt": "2026-12-21T17:26:01.203Z",
+  "periodStart": "2026-12-19T17:26:01.203Z",
+  "periodEnd": "2026-12-21T17:26:01.203Z",
+  "title": "Titulares del 21 de diciembre",
+  "subtitle": "201 titulares de las últimas 48 horas, agrupados por categoría y sin resumen editorial.",
   "sections": [
     {
       "topic": "IA",
@@ -19,15 +19,33 @@
           ]
         },
         {
-          "text": "Democrats rally around Timothée Chalamet’s SNL plea for AI guardrails",
+          "text": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
           "sources": [
-            6
+            18
           ]
         },
         {
-          "text": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+          "text": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
           "sources": [
-            23
+            19
+          ]
+        },
+        {
+          "text": "The Download: AI&#8217;s hidden methane problem and our hunt for young innovators",
+          "sources": [
+            22
+          ]
+        },
+        {
+          "text": "Consilient persona induction from observed behaviour for user simulation by language models",
+          "sources": [
+            28
+          ]
+        },
+        {
+          "text": "TriAD: A Tri-Mode Autoregressive-Diffusion Language Model",
+          "sources": [
+            29
           ]
         }
       ]
@@ -39,31 +57,31 @@
       "summary": "Titulares recientes de labs ia. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
       "items": [
         {
-          "text": "Post and Courier and 48 other publishers sue Microsoft and OpenAI",
+          "text": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
           "sources": [
-            3
+            5
           ]
         },
         {
-          "text": "New Claude Restrictions on AI Research Prompt ‘Declaude’ Backlash Against Anthropic",
+          "text": "Microsoft Copilot On-Premises Connectors Sync Selected Data to the Microsoft 365 Cloud Index",
           "sources": [
-            7
+            16
           ]
         },
         {
-          "text": "Ex-xAI Engineer Sues Musk’s Firm And SpaceX, Claims Grok Safety Warnings Got Him Fired",
+          "text": "OpenAI wants perplexity to pace AI development, but researchers see blind spots",
           "sources": [
             17
           ]
         },
         {
-          "text": "Mistral and Nvidia Launch Two AI Models With Advanced Cybersecurity Capabilities",
+          "text": "Introducing OpenAI Voyager",
           "sources": [
-            20
+            21
           ]
         },
         {
-          "text": "Perplexity for Mac can now import your Codex and Claude Code setup",
+          "text": "xAI Engineer Claims He Was Fired After Warning Elon Musk’s Team About Grok’s Dangers",
           "sources": [
             26
           ]
@@ -77,21 +95,33 @@
       "summary": "Titulares recientes de startups. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
       "items": [
         {
-          "text": "a16z’s Casado Gave Grok Bot $20,000 to Run His Smart Home",
+          "text": "Crunchbase Data: Buyers Are Writing Much Bigger Checks For Startups, Especially In AI",
           "sources": [
-            16
+            23
+          ]
+        },
+        {
+          "text": "Westmag Raises $80M Series A Led by a16z, Lightspeed to Scale Production",
+          "sources": [
+            25
+          ]
+        },
+        {
+          "text": "Inside Zurich's robotics revolution",
+          "sources": [
+            27
+          ]
+        },
+        {
+          "text": "A1152 Mouse Performance",
+          "sources": [
+            30
           ]
         },
         {
           "text": "a16z&#8217;s Martin Casado has been so successful in AI, he&#8217;s building his own Westworld",
           "sources": [
-            18
-          ]
-        },
-        {
-          "text": "Tarry",
-          "sources": [
-            25
+            32
           ]
         }
       ]
@@ -103,47 +133,39 @@
       "summary": "Titulares recientes de negocios. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
       "items": [
         {
-          "text": "SpaceX aborts Starship test flight due to fuel leak",
+          "text": "La DGT sufre un ciberataque que tumba varios de sus servicios online: miDGT y Sede electrónica no funcionan",
           "sources": [
             4
           ]
         },
         {
-          "text": "&#8216;Dune&#8217; director says &#8216;there’s no AI in the film’",
+          "text": "Earendil releases Pi Roam, an open-source agentic operating system",
           "sources": [
-            9
+            6
           ]
         },
         {
-          "text": "Alguien ha utilizado tus datos para pedir un préstamo a tu nombre. La AEPD nos explica qué hacer",
+          "text": "&#8216;Puedes verlo todo&#8217; (★★★★½), la rareza imposible que va directa al Oscar",
           "sources": [
-            11
+            7
           ]
         },
         {
-          "text": "Las mejores series del año en Netflix que quizás no recuerdas se estrenaron este año",
+          "text": "Agentic AI is rewriting the economics of AI infrastructure",
           "sources": [
-            14
+            13
           ]
         },
         {
-          "text": "The mixed reaction to Skydive captures an increasingly polarized debate over AI",
+          "text": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
+          "sources": [
+            15
+          ]
+        },
+        {
+          "text": "Chinese EVs are taking over—except in the U.S.",
           "sources": [
             24
-          ]
-        }
-      ]
-    },
-    {
-      "topic": "Eventos",
-      "emoji": "📅",
-      "category": "events",
-      "summary": "Titulares recientes de eventos. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
-      "items": [
-        {
-          "text": "MDA 2027 Conference Preview: AI, Muscle Regeneration, and Ultra-Rare Disease Development",
-          "sources": [
-            10
           ]
         }
       ]
@@ -155,39 +177,39 @@
       "summary": "Titulares recientes de tech. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
       "items": [
         {
-          "text": "Tesla's Cybertruck is winding down in production but gearing up in the used market",
+          "text": "Coinbase customers’ identity verification data was exposed in a data breach",
           "sources": [
-            5
+            2
           ]
         },
         {
-          "text": "AI's \"new physics of cyber\" favors attackers; frontier labs should put more effort into defenses than exploits, and defenders need early, at-cost model access (Satya Nadella/sn scratchpad)",
+          "text": "Earendil, developer of the open-source AI model harness Pi, raised a $25M seed and releases Pi Roam, a shared space for users to build, share, and run AI agents (Tim Fernholz/TechCrunch)",
+          "sources": [
+            3
+          ]
+        },
+        {
+          "text": "We may have spotted a cluster of the Universe&#039;s first stars",
           "sources": [
             8
           ]
         },
         {
-          "text": "I got a live feed of everyone's Gemini chat titles",
+          "text": "What features should you look for when buying a vehicle phone mount?",
           "sources": [
-            13
+            9
           ]
         },
         {
-          "text": "The Verge’s 2026 holiday gift guide",
+          "text": "Chip industry raking in cash ... for now, thanks to AI. But the future looks uncertain",
           "sources": [
-            15
+            10
           ]
         },
         {
-          "text": "The Best AT&T iPhone Deals: Trade-Ins, Plans, and iPhone Models",
+          "text": "Accused ShinyHunters Hacker Allegedly Tried to Have a Google Researcher Killed",
           "sources": [
-            21
-          ]
-        },
-        {
-          "text": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
-          "sources": [
-            22
+            11
           ]
         }
       ]
@@ -199,33 +221,27 @@
       "summary": "Titulares recientes de comunidad. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
       "items": [
         {
-          "text": "The <datasette-lite> Web Component (Datasette Advent Day 20)",
-          "sources": [
-            2
-          ]
-        },
-        {
-          "text": "In the place of problem-solving technology, companies have jumped on successive bandwagons like NFTs, the metaverse, and large language m…",
+          "text": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
           "sources": [
             12
           ]
         },
         {
-          "text": "Can Modern Web Guidance Improve a Booking Dialog?",
+          "text": "Leaked renders show faceplates with Xbox 25th anniversary, Fable, and Halo-themed designs.﻿ www.theverge.com/tech/1060167...",
           "sources": [
-            19
+            14
           ]
         },
         {
-          "text": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+          "text": "My phone felt the microwave running. My agent read the numbers and said it didn't know.",
           "sources": [
-            27
+            20
           ]
         },
         {
-          "text": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
+          "text": "The <datasette-lite> Web Component (Datasette Advent Day 20)",
           "sources": [
-            28
+            31
           ]
         }
       ]
@@ -237,200 +253,228 @@
       "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "source": "Hugging Face · Modelos",
-      "date": "2026-12-20T22:59:04.313Z"
+      "date": "2026-12-21T17:26:02.346Z"
     },
     {
       "id": 2,
+      "title": "Coinbase customers’ identity verification data was exposed in a data breach",
+      "url": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
+      "source": "The Verge",
+      "date": "2026-12-21T17:22:16.000Z"
+    },
+    {
+      "id": 3,
+      "title": "Earendil, developer of the open-source AI model harness Pi, raised a $25M seed and releases Pi Roam, a shared space for users to build, share, and run AI agents (Tim Fernholz/TechCrunch)",
+      "url": "https://www.techmeme.com/261221/p31#a261221p31",
+      "source": "Techmeme",
+      "date": "2026-12-21T17:20:00.000Z"
+    },
+    {
+      "id": 4,
+      "title": "La DGT sufre un ciberataque que tumba varios de sus servicios online: miDGT y Sede electrónica no funcionan",
+      "url": "https://www.xataka.com/seguridad/dgt-sufre-ciberataque-que-tumba-varios-sus-servicios-online-midgt-sede-electronica-no-funcionan",
+      "source": "Xataka",
+      "date": "2026-12-21T17:16:00.000Z"
+    },
+    {
+      "id": 5,
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "source": "Hugging Face Blog",
+      "date": "2026-12-21T17:08:49.000Z"
+    },
+    {
+      "id": 6,
+      "title": "Earendil releases Pi Roam, an open-source agentic operating system",
+      "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+      "source": "TechCrunch",
+      "date": "2026-12-21T17:00:00.000Z"
+    },
+    {
+      "id": 7,
+      "title": "&#8216;Puedes verlo todo&#8217; (★★★★½), la rareza imposible que va directa al Oscar",
+      "url": "https://hipertextual.com/cine-television/puedes-verlo-todo-critica/",
+      "source": "Hipertextual",
+      "date": "2026-12-21T17:00:00.000Z"
+    },
+    {
+      "id": 8,
+      "title": "We may have spotted a cluster of the Universe&#039;s first stars",
+      "url": "https://arstechnica.com/science/2026/12/we-may-have-spotted-a-cluster-of-the-universes-first-stars/",
+      "source": "Ars Technica",
+      "date": "2026-12-21T16:54:31.000Z"
+    },
+    {
+      "id": 9,
+      "title": "What features should you look for when buying a vehicle phone mount?",
+      "url": "https://www.engadget.com/2345897/vehicle-phone-mount-features-what-look-for/",
+      "source": "Engadget",
+      "date": "2026-12-21T16:45:00.000Z"
+    },
+    {
+      "id": 10,
+      "title": "Chip industry raking in cash ... for now, thanks to AI. But the future looks uncertain",
+      "url": "https://www.theregister.com/systems/2026/12/21/chip-industry-raking-in-cash-for-now-thanks-to-ai-but-the-future-looks-uncertain/5317945",
+      "source": "The Register",
+      "date": "2026-12-21T16:31:00.000Z"
+    },
+    {
+      "id": 11,
+      "title": "Accused ShinyHunters Hacker Allegedly Tried to Have a Google Researcher Killed",
+      "url": "https://www.wired.com/story/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed/",
+      "source": "Wired",
+      "date": "2026-12-21T16:23:31.000Z"
+    },
+    {
+      "id": 12,
+      "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+      "url": "https://latent.space/p/yc-ai/",
+      "source": "Latent Space",
+      "date": "2026-12-21T16:00:00.000Z"
+    },
+    {
+      "id": 13,
+      "title": "Agentic AI is rewriting the economics of AI infrastructure",
+      "url": "https://venturebeat.com/infrastructure/agentic-ai-is-rewriting-the-economics-of-ai-infrastructure",
+      "source": "VentureBeat",
+      "date": "2026-12-21T16:00:00.000Z"
+    },
+    {
+      "id": 14,
+      "title": "Leaked renders show faceplates with Xbox 25th anniversary, Fable, and Halo-themed designs.﻿ www.theverge.com/tech/1060167...",
+      "url": "https://bsky.app/profile/theverge.com/post/3n56vkqsllv27",
+      "source": "The Verge en Bluesky · via The Verge",
+      "date": "2026-12-21T15:55:00.765Z"
+    },
+    {
+      "id": 15,
+      "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
+      "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+      "source": "CNBC Tech",
+      "date": "2026-12-21T15:53:48.000Z"
+    },
+    {
+      "id": 16,
+      "title": "Microsoft Copilot On-Premises Connectors Sync Selected Data to the Microsoft 365 Cloud Index",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVzlkdEQ1bEQ5NW5zZ3dZT2d6Z2JkT01sa0xMQ3FJVEdyT185SlM4NnpRdDVWZEFmLTh4Y1hPZFFQOHRaT0ppMlJ0MHNGazdPS1BDTEV5OFpKeDFOVGM0ejd4ZDBPajE2ZFVUTkliOUhxRWFxUWxHbkl5STVLX2xqQ2hGbS1BdkdKQkFJREdSNEd5enpxTHRzbmdZbk1uMjFLMjF3T2VMLXZIa2FIUUs4MWZwWFZKS0kwZE5kU2JRVjhmVGRIRGp6aENR?oc=5",
+      "source": "Microsoft AI · via Windows Forum",
+      "date": "2026-12-21T15:53:08.000Z"
+    },
+    {
+      "id": 17,
+      "title": "OpenAI wants perplexity to pace AI development, but researchers see blind spots",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBkOWVDWkNjY215MVpaTGVZbVMtQU5wRnMycmlvbmJkSDhERGdRLTktS0FQVjFQYU1LWnF5VEh3UWQybW9kVHNEd3RZcjRzTlFmTDdsV3RwVEUxei1GX2VBSW8xMmFWT2hacUM3R3dFYjhzeUp6S2hZblVLUEw?oc=5",
+      "source": "Perplexity · via Crypto Briefing",
+      "date": "2026-12-21T15:29:03.000Z"
+    },
+    {
+      "id": 18,
+      "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+      "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+      "source": "The Verge AI",
+      "date": "2026-12-21T15:00:00.000Z"
+    },
+    {
+      "id": 19,
+      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE94bG4takNDeEZCblZ0WGRXaG92Y2k4WndXWVlVRGFfWXVyN0d5Y1NKYWFIUmZUN3FwdFNLX3VkOWk2SFBCOWhiaVRGaElZN25WbzQ3a2o2Vk5GZE0?oc=5",
+      "source": "Google News · IA · via BBC",
+      "date": "2026-12-21T14:53:39.000Z"
+    },
+    {
+      "id": 20,
+      "title": "My phone felt the microwave running. My agent read the numbers and said it didn't know.",
+      "url": "https://dev.to/kakeroth/my-phone-felt-the-microwave-running-my-agent-read-the-numbers-and-said-it-didnt-know-4a1c",
+      "source": "dev.to · IA · via Kanak Waradkar",
+      "date": "2026-12-21T14:44:27.000Z"
+    },
+    {
+      "id": 21,
+      "title": "Introducing OpenAI Voyager",
+      "url": "https://openai.com/index/voyager",
+      "source": "OpenAI",
+      "date": "2026-12-21T14:00:00.000Z"
+    },
+    {
+      "id": 22,
+      "title": "The Download: AI&#8217;s hidden methane problem and our hunt for young innovators",
+      "url": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/",
+      "source": "MIT Technology Review",
+      "date": "2026-12-21T13:10:00.000Z"
+    },
+    {
+      "id": 23,
+      "title": "Crunchbase Data: Buyers Are Writing Much Bigger Checks For Startups, Especially In AI",
+      "url": "https://news.crunchbase.com/ma/ai-startup-acquisitions-size-deal-volume-data-2026/",
+      "source": "Crunchbase News",
+      "date": "2026-12-21T12:00:37.000Z"
+    },
+    {
+      "id": 24,
+      "title": "Chinese EVs are taking over—except in the U.S.",
+      "url": "https://www.fastcompany.com/91659486/chinese-evs-are-taking-over-the-world-except-the-u-s?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
+      "source": "Fast Company Tech",
+      "date": "2026-12-21T12:00:00.000Z"
+    },
+    {
+      "id": 25,
+      "title": "Westmag Raises $80M Series A Led by a16z, Lightspeed to Scale Production",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWGdRRm5YVENLWVhGNGZnOWZ1cHdlOUhGcVBpZzV3aHBKZkcxWkROeHNGWGpOWk1Kd3ZRcl9jcURhXzBCVENMSkNVd3YzVnplSnBwcDZlYU5ldHU0d1FHTUVoMi1GMGE1Y24wTElpOXRlNjloNU9Mdmc5TERQR1pSYWtDTFZreU83UElUWU9TQm4yZUdzQ3I3ZVZsYnFaX3BiNnlyZVJTZnlnWEowX0E?oc=5",
+      "source": "a16z · via citybiz",
+      "date": "2026-12-21T11:01:01.000Z"
+    },
+    {
+      "id": 26,
+      "title": "xAI Engineer Claims He Was Fired After Warning Elon Musk’s Team About Grok’s Dangers",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOUJxUDdRbWlxWHdOUElRbEtZQ1BkTHk5dDI0di1rakFNUXJEbW5jTUlxYWg4b2RudkNJS3FnWnBaZ25NRDBIMDhDZVBDc3hQU3hDc1psa0RMeHl1MERkN2ZCWkF3eUVMVUktRTlrTHRudDc5akdyXzZwbl9kdkVndEVJZFFBY0gxWG1nMVplaHQ?oc=5",
+      "source": "xAI · via www.techtimes.co.uk",
+      "date": "2026-12-21T09:06:03.000Z"
+    },
+    {
+      "id": 27,
+      "title": "Inside Zurich's robotics revolution",
+      "url": "https://sifted.eu/articles/inside-zurichs-robotics-revolution/",
+      "source": "Sifted",
+      "date": "2026-12-21T08:48:28.000Z"
+    },
+    {
+      "id": 28,
+      "title": "Consilient persona induction from observed behaviour for user simulation by language models",
+      "url": "https://arxiv.org/abs/2612.29581",
+      "source": "arXiv cs.AI",
+      "date": "2026-12-21T05:00:00.000Z"
+    },
+    {
+      "id": 29,
+      "title": "TriAD: A Tri-Mode Autoregressive-Diffusion Language Model",
+      "url": "https://arxiv.org/abs/2612.29567",
+      "source": "arXiv cs.CL",
+      "date": "2026-12-21T05:00:00.000Z"
+    },
+    {
+      "id": 30,
+      "title": "A1152 Mouse Performance",
+      "url": "https://www.producthunt.com/products/a1152-mouse-performance",
+      "source": "Product Hunt",
+      "date": "2026-12-21T04:19:55.000Z"
+    },
+    {
+      "id": 31,
       "title": "The <datasette-lite> Web Component (Datasette Advent Day 20)",
       "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
       "source": "Simon Willison",
       "date": "2026-12-20T22:50:17.000Z"
     },
     {
-      "id": 3,
-      "title": "Post and Courier and 48 other publishers sue Microsoft and OpenAI",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZ2tWdTZiUFVsWUlaUTFzejR5M3JLakprSGpqbHVMSDdlQWtSaHZkX0RyNVRJdjdQY0RjMldHWlVLZnF5U1hFSUIxWVFhNVY0Q2VFUW1CMWZFcjdqSzhOTjBRTG5UQzRSRlF1Y21IMldIU2l2TzRnUGYxeGJLMlcxTEhHeEVoS0FQNGRB?oc=5",
-      "source": "Microsoft AI · via PPC Land",
-      "date": "2026-12-20T22:46:44.000Z"
-    },
-    {
-      "id": 4,
-      "title": "SpaceX aborts Starship test flight due to fuel leak",
-      "url": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
-      "source": "CNBC Tech",
-      "date": "2026-12-20T22:39:30.000Z"
-    },
-    {
-      "id": 5,
-      "title": "Tesla's Cybertruck is winding down in production but gearing up in the used market",
-      "url": "https://www.engadget.com/2345261/tesla-cybertruck-used-market-growth/",
-      "source": "Engadget",
-      "date": "2026-12-20T22:30:00.000Z"
-    },
-    {
-      "id": 6,
-      "title": "Democrats rally around Timothée Chalamet’s SNL plea for AI guardrails",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYW5ORkgtbmFhbWhtNXRqc3l5czBWa2ZEUnVuSkFwdDNxdm1ZSkxzRFpIYVd4dlVtUzNMbVJnRExRYm1oYmEzdE1YelBOaG45UWNwSXN2VVNkOF91VmlUUHMxajMxSVpSN3UzNVJtMVh0UTM2QjJmOVBNcDZlS3BuNXJxR203S3UxdFY4VFYzN0ZySjUyUjhucUJRbnhzUDlzZWlrSVprM0lYZ2hOZkx2cVZjY0NWcnZ5OVlFNC1xVUZiSDNrek5paw?oc=5",
-      "source": "Google News · IA · via The Washington Post",
-      "date": "2026-12-20T22:16:19.000Z"
-    },
-    {
-      "id": 7,
-      "title": "New Claude Restrictions on AI Research Prompt ‘Declaude’ Backlash Against Anthropic",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUnRjUC1HNFAteHdKT3ZRcENKN1JHOHhGNG9acjh6ZDNmN184MF9Pb3pETVR6MjFVQ0tYZUJCSW56cDEwQXFoNlYxN292aE9WVFJYTUpWa1N3SHd6RkkwWlVheWNjTC1hQm5MSXRaaHhxUXlNQlBycHFUVTBrNDRieWJtM2YyZ0lvTVAxNVRjdTgxSjhkMlhvMmlEdHdGdWhJV2U3bWVlbVljOTgyU1BMR3k0Vlo2ZXlKVndzRmlld0taZU1peTNXZkdWMDlvcnM?oc=5",
-      "source": "Anthropic · via Forbes",
-      "date": "2026-12-20T22:14:08.000Z"
-    },
-    {
-      "id": 8,
-      "title": "AI's \"new physics of cyber\" favors attackers; frontier labs should put more effort into defenses than exploits, and defenders need early, at-cost model access (Satya Nadella/sn scratchpad)",
-      "url": "https://www.techmeme.com/261220/p19#a261220p19",
-      "source": "Techmeme",
-      "date": "2026-12-20T22:05:00.000Z"
-    },
-    {
-      "id": 9,
-      "title": "&#8216;Dune&#8217; director says &#8216;there’s no AI in the film’",
-      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
-      "source": "TechCrunch",
-      "date": "2026-12-20T21:48:42.000Z"
-    },
-    {
-      "id": 10,
-      "title": "MDA 2027 Conference Preview: AI, Muscle Regeneration, and Ultra-Rare Disease Development",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZWNueW44bkxvRlVmVnVIaDFMaktnVlctX1RhMW0weTdTSzBYOUQ4eXBGTTNTV1pvNWZreXVpRGVRUXpLNG5oRXZSb3ktTXhOWWFWSDN3cTJLVnhiV0RWalJMUXFXMm40SkVDaHpTTXRJLVN5NEhvOTQ3S2ZVWlRFcHRrcEFVRFdJWWZ2SnBYcUd2aVZyNEpJY0lyUDRyOUNWekQzd2NUYjEyOWJjVzdwWWYwNUNncEE?oc=5",
-      "source": "Google News · Eventos tech · via NeurologyLive",
-      "date": "2026-12-20T20:48:45.000Z"
-    },
-    {
-      "id": 11,
-      "title": "Alguien ha utilizado tus datos para pedir un préstamo a tu nombre. La AEPD nos explica qué hacer",
-      "url": "https://www.xataka.com/seguridad/alguien-ha-utilizado-tus-datos-para-pedir-prestamo-a-tu-nombre-aepd-nos-explica-que-hacer",
-      "source": "Xataka",
-      "date": "2026-12-20T20:01:12.000Z"
-    },
-    {
-      "id": 12,
-      "title": "In the place of problem-solving technology, companies have jumped on successive bandwagons like NFTs, the metaverse, and large language m…",
-      "url": "https://bsky.app/profile/theverge.com/post/3n54srxvkkd2d",
-      "source": "The Verge en Bluesky · via The Verge",
-      "date": "2026-12-20T20:00:02.152Z"
-    },
-    {
-      "id": 13,
-      "title": "I got a live feed of everyone's Gemini chat titles",
-      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-      "source": "Hacker News",
-      "date": "2026-12-20T19:52:05.000Z"
-    },
-    {
-      "id": 14,
-      "title": "Las mejores series del año en Netflix que quizás no recuerdas se estrenaron este año",
-      "url": "https://hipertextual.com/cine-television/las-mejores-series-del-ano-en-netflix-que-quizas-no-recuerdas-se-estrenaron-este-ano/",
-      "source": "Hipertextual",
-      "date": "2026-12-20T19:00:00.000Z"
-    },
-    {
-      "id": 15,
-      "title": "The Verge’s 2026 holiday gift guide",
-      "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
-      "source": "The Verge",
-      "date": "2026-12-20T18:00:00.000Z"
-    },
-    {
-      "id": 16,
-      "title": "a16z’s Casado Gave Grok Bot $20,000 to Run His Smart Home",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVjJHenNOSk03anF2cmZBX0RfaEFsVGU1OUtHdnBRODg3cEc1NFU5Qlp2ME1QeFZwTXo0cVRLbk5Ra01BUXhXYk44b3NkNVRqMURiei0tNWtNSjRHUjdxa3J5R1duZTNUWnJqY0RyNG5uVkxXclRNYWpXTUpMMkd5azMzSF8zc3BYQ0E?oc=5",
-      "source": "a16z · via FourWeekMBA",
-      "date": "2026-12-20T17:43:36.000Z"
-    },
-    {
-      "id": 17,
-      "title": "Ex-xAI Engineer Sues Musk’s Firm And SpaceX, Claims Grok Safety Warnings Got Him Fired",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRmlyNEVWcXZqVFRNQXRrbnZCeFFCMENDV3ZzaEtKeEJlYmdxajB6Q2lkN3Y2Y2k0SFV3bVF3NVgtVFlWRzZrTndyeUpnTndPOV9ZY3pkczA1bDRieGJQV1ZnSFBmNm5fd0ZXVm5sS2hDUEVPTXVlUlV2QXBpOG91dVFqSWRIS09POXZzUENQUEh6dTdyTER4WWh4eWpXbjJXT2JkX3dMdy05dDZRR1R6WFpWUzFBZU9uNmUyeTN0cm9OaEtpS3h3c3VWZjE?oc=5",
-      "source": "xAI · via NDTV Profit",
-      "date": "2026-12-20T17:14:27.000Z"
-    },
-    {
-      "id": 18,
+      "id": 32,
       "title": "a16z&#8217;s Martin Casado has been so successful in AI, he&#8217;s building his own Westworld",
       "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
       "source": "TechCrunch Venture",
       "date": "2026-12-20T16:10:00.000Z"
-    },
-    {
-      "id": 19,
-      "title": "Can Modern Web Guidance Improve a Booking Dialog?",
-      "url": "https://dev.to/gde/can-modern-web-guidance-improve-a-booking-dialog-5947",
-      "source": "dev.to · IA · via Raju Dandigam",
-      "date": "2026-12-20T13:56:00.000Z"
-    },
-    {
-      "id": 20,
-      "title": "Mistral and Nvidia Launch Two AI Models With Advanced Cybersecurity Capabilities",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1TQUJmS3V6azVaRTZ4V1FvU0taODRaN0huMkJWYjgyVGN4M2V2dTZIX29lczZ2bkdpVzh3UFN3NFduc1oxdnJfZmRHNllEd2xXZDg2Z0NNOVFkTEpfOGtFaFpOa0c?oc=5",
-      "source": "Mistral AI · via The 420.in",
-      "date": "2026-12-20T13:50:56.000Z"
-    },
-    {
-      "id": 21,
-      "title": "The Best AT&T iPhone Deals: Trade-Ins, Plans, and iPhone Models",
-      "url": "https://www.wired.com/story/best-atandt-iphone-deal/",
-      "source": "Wired",
-      "date": "2026-12-20T12:30:00.000Z"
-    },
-    {
-      "id": 22,
-      "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
-      "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
-      "source": "Ars Technica",
-      "date": "2026-12-20T12:05:36.000Z"
-    },
-    {
-      "id": 23,
-      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-      "source": "The Verge AI",
-      "date": "2026-12-20T11:59:15.000Z"
-    },
-    {
-      "id": 24,
-      "title": "The mixed reaction to Skydive captures an increasingly polarized debate over AI",
-      "url": "https://www.fastcompany.com/91659475/the-great-ai-divide-is-only-getting-wider?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
-      "source": "Fast Company Tech",
-      "date": "2026-12-20T11:00:00.000Z"
-    },
-    {
-      "id": 25,
-      "title": "Tarry",
-      "url": "https://www.producthunt.com/products/tarry",
-      "source": "Product Hunt",
-      "date": "2026-12-20T06:19:19.000Z"
-    },
-    {
-      "id": 26,
-      "title": "Perplexity for Mac can now import your Codex and Claude Code setup",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNVlfMlZLRTFGbmZfd2NYS1JTZzlNZzBIM2gwVDJXcFZCWll1Z092WW9xN2RFUDM1ckE5MjJkalR3NHQxelRIaDlYUmJlbGxzaE1EYzlhSGE5c3pVaFNPLWtZeWVreXFfTUFYWW9KQjgyN25BMzhTUE9wVUp3bDFHQQ?oc=5",
-      "source": "Perplexity · via 9to5Mac",
-      "date": "2026-12-19T17:55:00.000Z"
-    },
-    {
-      "id": 27,
-      "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
-      "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
-      "source": "Interconnects",
-      "date": "2026-12-19T14:24:43.000Z"
-    },
-    {
-      "id": 28,
-      "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
-      "url": "https://latent.space/p/ainews-gpt-live-1-2/",
-      "source": "Latent Space",
-      "date": "2026-12-19T06:17:33.000Z"
     }
   ],
   "stats": {
-    "posts": 168,
+    "posts": 201,
     "sourcesOk": 60,
     "sourcesFailed": 3
   },

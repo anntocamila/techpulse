@@ -1,0 +1,529 @@
+{
+  "id": "2026-12-22-15",
+  "generatedAt": "2026-12-22T15:27:37.749Z",
+  "periodStart": "2026-12-20T15:27:37.749Z",
+  "periodEnd": "2026-12-22T15:27:37.749Z",
+  "title": "Titulares del 22 de diciembre",
+  "subtitle": "220 titulares de las últimas 48 horas, agrupados por categoría y sin resumen editorial.",
+  "sections": [
+    {
+      "topic": "IA",
+      "emoji": "🤖",
+      "category": "ai",
+      "summary": "Titulares recientes de ia. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "text": "White House AI task force says US already has laws to protect Americans",
+          "sources": [
+            18
+          ]
+        },
+        {
+          "text": "Google admits AI search is making ‘far fewer people’ visit websites",
+          "sources": [
+            20
+          ]
+        },
+        {
+          "text": "The Download: The year&#8217;s worst tech and biology&#8217;s AI reckoning",
+          "sources": [
+            22
+          ]
+        },
+        {
+          "text": "AI-resistance of materials science: the ch\\^ateau fort in the AI era",
+          "sources": [
+            27
+          ]
+        },
+        {
+          "text": "Automating a Systematic Review of Large Language Models in Ophthalmology Using LLM Agents",
+          "sources": [
+            28
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Labs IA",
+      "emoji": "🧪",
+      "category": "labs",
+      "summary": "Titulares recientes de labs ia. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "Mistral says Flash takes p0’s search crown at roughly 1/24 of Claude Fable 5.2’s cost",
+          "sources": [
+            11
+          ]
+        },
+        {
+          "text": "Perplexity’s updated Search APIs win the speed round in Artificial Analysis’s test",
+          "sources": [
+            13
+          ]
+        },
+        {
+          "text": "How to audit your Microsoft Copilot renewal quote before signing",
+          "sources": [
+            14
+          ]
+        },
+        {
+          "text": "Bringing real-time security oversight to AI agents",
+          "sources": [
+            19
+          ]
+        },
+        {
+          "text": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+          "sources": [
+            25
+          ]
+        },
+        {
+          "text": "Opening an OpenAI Office in Canada",
+          "sources": [
+            32
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Startups",
+      "emoji": "🚀",
+      "category": "startups",
+      "summary": "Titulares recientes de startups. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "All the decacorns in Europe: listed",
+          "sources": [
+            17
+          ]
+        },
+        {
+          "text": "5 Interesting Startup Deals You May Have Missed: Factory-Built Fusion, A Phone For Kids And Smarter Wildfire Detection",
+          "sources": [
+            26
+          ]
+        },
+        {
+          "text": "String",
+          "sources": [
+            29
+          ]
+        },
+        {
+          "text": "a16z Frontier Research Partner Introduces Dovetail for Aggregating ML-DSA Signatures",
+          "sources": [
+            30
+          ]
+        },
+        {
+          "text": "Less diligence, smaller stakes — how VC has changed in the last decade",
+          "sources": [
+            34
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Negocios",
+      "emoji": "💼",
+      "category": "business",
+      "summary": "Titulares recientes de negocios. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "Harry Reis, psicólogo: \"La mayoría cree que para sentirse querido tiene que mostrarse lo más atractivo y exitoso posible, pero eso solo logra que te admiren\"",
+          "sources": [
+            5
+          ]
+        },
+        {
+          "text": "Chip stocks fall after House passes bill tightening AI export controls",
+          "sources": [
+            6
+          ]
+        },
+        {
+          "text": "Emocionante primer tráiler de &#8216;The Legend of Zelda&#8217;: la adorada saga de Nintendo cobra vida en la gran pantalla",
+          "sources": [
+            7
+          ]
+        },
+        {
+          "text": "La ciencia según la IA: la máquina hace las preguntas y ofrece 100 millones para que científicos humanos las respondan",
+          "sources": [
+            8
+          ]
+        },
+        {
+          "text": "Are we in the middle of the next crypto war?",
+          "sources": [
+            9
+          ]
+        },
+        {
+          "text": "The Pentagon is fast-tracking its plans for airborne laser weapons",
+          "sources": [
+            23
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Eventos",
+      "emoji": "📅",
+      "category": "events",
+      "summary": "Titulares recientes de eventos. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "Co-ops and AI: Bangkok conference looks to build solidarity",
+          "sources": [
+            21
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Tech",
+      "emoji": "💻",
+      "category": "tech",
+      "summary": "Titulares recientes de tech. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "Congress is no longer reaffirming the Space Launch System",
+          "sources": [
+            2
+          ]
+        },
+        {
+          "text": "FTC sues Roblox for allegedly misleading parents about child safety",
+          "sources": [
+            4
+          ]
+        },
+        {
+          "text": "Why and how <span data-lab-italic_desktop=\"italic\" class=\"italic m-italic\">The Register</span> created new hardware benchmarks to test CPUs, laptops, and workstations for the AI age",
+          "sources": [
+            10
+          ]
+        },
+        {
+          "text": "How your iPhone can help you save money on app subscriptions",
+          "sources": [
+            12
+          ]
+        },
+        {
+          "text": "The US DOJ unseals a grand jury indictment charging two French nationals for their involvement in ShinyHunters and operating the BreachForums cybercrime forum (Sergiu Gatlan/BleepingComputer)",
+          "sources": [
+            16
+          ]
+        },
+        {
+          "text": "6 Best Android Tablets in 2026: Samsung, TCL, Amazon, and More",
+          "sources": [
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Comunidad",
+      "emoji": "💬",
+      "category": "community",
+      "summary": "Titulares recientes de comunidad. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "The FTC claims Roblox’s safety protections for kids were ‘empty promises.’﻿ www.theverge.com/policy/10609...",
+          "sources": [
+            3
+          ]
+        },
+        {
+          "text": "Can a Policy Rewrite Keep Every Number and Still Change Who May Book?",
+          "sources": [
+            15
+          ]
+        },
+        {
+          "text": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
+          "sources": [
+            31
+          ]
+        },
+        {
+          "text": "Quoting Artificial Analysis",
+          "sources": [
+            33
+          ]
+        },
+        {
+          "text": "Machines I Built in My Sleep",
+          "sources": [
+            35
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "source": "Hugging Face · Modelos",
+      "date": "2026-12-22T15:27:38.571Z"
+    },
+    {
+      "id": 2,
+      "title": "Congress is no longer reaffirming the Space Launch System",
+      "url": "https://arstechnica.com/space/2026/12/congress-is-no-longer-reaffirming-the-space-launch-system/",
+      "source": "Ars Technica",
+      "date": "2026-12-22T15:22:25.000Z"
+    },
+    {
+      "id": 3,
+      "title": "The FTC claims Roblox’s safety protections for kids were ‘empty promises.’﻿ www.theverge.com/policy/10609...",
+      "url": "https://bsky.app/profile/theverge.com/post/3n5be6o2ngm22",
+      "source": "The Verge en Bluesky · via The Verge",
+      "date": "2026-12-22T15:22:00.660Z"
+    },
+    {
+      "id": 4,
+      "title": "FTC sues Roblox for allegedly misleading parents about child safety",
+      "url": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit",
+      "source": "The Verge",
+      "date": "2026-12-22T15:19:40.000Z"
+    },
+    {
+      "id": 5,
+      "title": "Harry Reis, psicólogo: \"La mayoría cree que para sentirse querido tiene que mostrarse lo más atractivo y exitoso posible, pero eso solo logra que te admiren\"",
+      "url": "https://www.xataka.com/medicina-y-salud/harry-reis-psicologo-mayoria-cree-que-para-sentirse-querido-tiene-que-mostrarse-atractivo-exitoso-posible-eso-solo-logra-que-te-admiren",
+      "source": "Xataka",
+      "date": "2026-12-22T15:05:28.000Z"
+    },
+    {
+      "id": 6,
+      "title": "Chip stocks fall after House passes bill tightening AI export controls",
+      "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+      "source": "CNBC Tech",
+      "date": "2026-12-22T15:04:08.000Z"
+    },
+    {
+      "id": 7,
+      "title": "Emocionante primer tráiler de &#8216;The Legend of Zelda&#8217;: la adorada saga de Nintendo cobra vida en la gran pantalla",
+      "url": "https://hipertextual.com/cine-television/the-legend-of-zelda/",
+      "source": "Hipertextual",
+      "date": "2026-12-22T15:02:38.000Z"
+    },
+    {
+      "id": 8,
+      "title": "La ciencia según la IA: la máquina hace las preguntas y ofrece 100 millones para que científicos humanos las respondan",
+      "url": "https://elpais.com/ciencia/2026-12-22/la-ia-pone-a-trabajar-a-los-cientificos-100-millones-de-dolares-para-investigar-sus-ideas.html",
+      "source": "El País Tecnología",
+      "date": "2026-12-22T15:02:00.000Z"
+    },
+    {
+      "id": 9,
+      "title": "Are we in the middle of the next crypto war?",
+      "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+      "source": "TechCrunch",
+      "date": "2026-12-22T15:00:00.000Z"
+    },
+    {
+      "id": 10,
+      "title": "Why and how <span data-lab-italic_desktop=\"italic\" class=\"italic m-italic\">The Register</span> created new hardware benchmarks to test CPUs, laptops, and workstations for the AI age",
+      "url": "https://www.theregister.com/systems/2026/12/22/why-and-how-the-register-created-new-hardware-benchmarks-to-test-cpus-laptops-and-workstations-for-the-ai-age/5318029",
+      "source": "The Register",
+      "date": "2026-12-22T15:00:00.000Z"
+    },
+    {
+      "id": 11,
+      "title": "Mistral says Flash takes p0’s search crown at roughly 1/24 of Claude Fable 5.2’s cost",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9kZ2NyYU5GTDUtdHVDeFM3czRIb0x4NWpnRWc4V1MtNmhIcFhtOG5iejFnTkZkZVJBM0xVcWhlZndjQQ?oc=5",
+      "source": "Mistral AI · via Digg",
+      "date": "2026-12-22T14:46:44.000Z"
+    },
+    {
+      "id": 12,
+      "title": "How your iPhone can help you save money on app subscriptions",
+      "url": "https://www.engadget.com/2347116/how-iphone-helps-cut-app-subscription-costs/",
+      "source": "Engadget",
+      "date": "2026-12-22T14:45:00.000Z"
+    },
+    {
+      "id": 13,
+      "title": "Perplexity’s updated Search APIs win the speed round in Artificial Analysis’s test",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBDeWlaaXFLVFhXXzFSdVpFbEZOZENiQXByOGcxNHgzQ3hrQmdDRDRpLU80cUVSc0Mtc0RfaU1fcEFwQQ?oc=5",
+      "source": "Perplexity · via Digg",
+      "date": "2026-12-22T14:44:28.000Z"
+    },
+    {
+      "id": 14,
+      "title": "How to audit your Microsoft Copilot renewal quote before signing",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZEhEZjItOUlpdHJPT29RSHpKOFdxd3I5ZHNzTzg2SXY3VVZLY2hfVXA2NTRyaDNZY2lKa3R1U09OdHF2QzdiQVExMDRPZFBJX1pZdFNsbVJYUFNxeUR3TU5fVHd3bFpfWkI3TDhHTHh5elJsdTBCTnRCLWpNX2Noa1dBRUhvZkhNdXg1NDdpLS1MSHk3c3lSMFJRRWM5NTU0eXJn?oc=5",
+      "source": "Microsoft AI · via Spiceworks",
+      "date": "2026-12-22T14:40:30.000Z"
+    },
+    {
+      "id": 15,
+      "title": "Can a Policy Rewrite Keep Every Number and Still Change Who May Book?",
+      "url": "https://dev.to/gde/can-a-policy-rewrite-keep-every-number-and-still-change-who-may-book-3ji2",
+      "source": "dev.to · IA · via Raju Dandigam",
+      "date": "2026-12-22T14:40:00.000Z"
+    },
+    {
+      "id": 16,
+      "title": "The US DOJ unseals a grand jury indictment charging two French nationals for their involvement in ShinyHunters and operating the BreachForums cybercrime forum (Sergiu Gatlan/BleepingComputer)",
+      "url": "https://www.techmeme.com/261222/p28#a261222p28",
+      "source": "Techmeme",
+      "date": "2026-12-22T14:35:04.000Z"
+    },
+    {
+      "id": 17,
+      "title": "All the decacorns in Europe: listed",
+      "url": "https://sifted.eu/articles/all-the-decacorns-in-europe-listed/",
+      "source": "Sifted",
+      "date": "2026-12-22T14:32:25.000Z"
+    },
+    {
+      "id": 18,
+      "title": "White House AI task force says US already has laws to protect Americans",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSEZWeDBUZlQ4WmpjWWtLT1BDVkI5dy1GWTBIdzY5S0owbkNXOUlDU0hod1dIOHlxYUhaQk5EM24xbXEwWUwwOU02eGx3cDVrM01tc0FWc0N0Z1BwaGViWjkxOGNIbkVwZUpRaGthSTFPbE4wUm8wb09WN0k5RVhfZzhzVXpsVnRVNnFwU01hSWpKNGREUGtTLVFud21FdmVJV2tqRE5fWlJWWmN5dm5XMG9QanVubUhKYUVzQldR?oc=5",
+      "source": "Google News · IA · via Reuters",
+      "date": "2026-12-22T14:13:43.000Z"
+    },
+    {
+      "id": 19,
+      "title": "Bringing real-time security oversight to AI agents",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "source": "Google DeepMind",
+      "date": "2026-12-22T14:02:46.000Z"
+    },
+    {
+      "id": 20,
+      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+      "source": "The Verge AI",
+      "date": "2026-12-22T13:27:18.000Z"
+    },
+    {
+      "id": 21,
+      "title": "Co-ops and AI: Bangkok conference looks to build solidarity",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTUJTU0JqZ3NPWF9vTEYzTWg0TlZFaWRiVmZ1clROaHM0RnlNei1pSnVrRDcyQjRERXZqZEU5RWZIVjhHOW9ITmRNNzNMbTJZeHNTUDFQYnpZWjZ2WEZjaEJfVVNWLXZVc0dhUTJrYXlEYmdHVFdJMEJWMnlOc0ZXNVNNN28xOWEzdEVGNw?oc=5",
+      "source": "Google News · Eventos tech · via Co-operative News",
+      "date": "2026-12-22T13:17:56.000Z"
+    },
+    {
+      "id": 22,
+      "title": "The Download: The year&#8217;s worst tech and biology&#8217;s AI reckoning",
+      "url": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
+      "source": "MIT Technology Review",
+      "date": "2026-12-22T13:10:00.000Z"
+    },
+    {
+      "id": 23,
+      "title": "The Pentagon is fast-tracking its plans for airborne laser weapons",
+      "url": "https://www.fastcompany.com/91661715/the-pentagon-is-fast-tracking-its-plans-for-airborne-laser-weapons?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
+      "source": "Fast Company Tech",
+      "date": "2026-12-22T13:01:00.000Z"
+    },
+    {
+      "id": 24,
+      "title": "6 Best Android Tablets in 2026: Samsung, TCL, Amazon, and More",
+      "url": "https://www.wired.com/story/the-best-android-tablets/",
+      "source": "Wired",
+      "date": "2026-12-22T12:30:00.000Z"
+    },
+    {
+      "id": 25,
+      "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Nek9Zd0RQNVdwcEszRGxOTmU5cmV6RjU4elNmb3dpRjVabnhpTGgydmhnbVJPUmhiNEw1Z3ZmRnFRWWVjVU1LdS1DZUhEa2laMVQ2OGQzRFNwZm8wencwTXFFd2c2UHYxTXBaMy1RU0NGNHBwWjgwS2RfX2hiZw?oc=5",
+      "source": "Anthropic · via The Hacker News",
+      "date": "2026-12-22T12:01:00.000Z"
+    },
+    {
+      "id": 26,
+      "title": "5 Interesting Startup Deals You May Have Missed: Factory-Built Fusion, A Phone For Kids And Smarter Wildfire Detection",
+      "url": "https://news.crunchbase.com/startups/interesting-deals-wildfire-detection-starforge-fusion-energy-better-smarphone-for-kids/",
+      "source": "Crunchbase News",
+      "date": "2026-12-22T12:00:40.000Z"
+    },
+    {
+      "id": 27,
+      "title": "AI-resistance of materials science: the ch\\^ateau fort in the AI era",
+      "url": "https://arxiv.org/abs/2612.31364",
+      "source": "arXiv cs.AI",
+      "date": "2026-12-22T05:00:00.000Z"
+    },
+    {
+      "id": 28,
+      "title": "Automating a Systematic Review of Large Language Models in Ophthalmology Using LLM Agents",
+      "url": "https://arxiv.org/abs/2612.31549",
+      "source": "arXiv cs.CL",
+      "date": "2026-12-22T05:00:00.000Z"
+    },
+    {
+      "id": 29,
+      "title": "String",
+      "url": "https://www.producthunt.com/products/string-3",
+      "source": "Product Hunt",
+      "date": "2026-12-22T04:08:05.000Z"
+    },
+    {
+      "id": 30,
+      "title": "a16z Frontier Research Partner Introduces Dovetail for Aggregating ML-DSA Signatures",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPeG1kQjVvQjBURXhwNUxwazVlX0VtQ25lM1RDcTF0Nm1qeVZJeEYyNDhSNlF3Z05mXzQ3cm43Ry1uaUx2bEJ6YlVtNW1OeXFMel94Slp6czdZaXdNOHJiUmFGZHBscmUzNE5pcG5BZWVCaVY0ZkVnak14ZUlXQXhzR3MtNGd6bnZPZDY1T3VOQnFHcXZkc1BPanB5T3lLTDFycmFQa0ZYeTBLQ19NYXBVd2JpUUhnRHpOYTVQUlktRVQweDZ6ZWhLQVQzaUR1cUwtVW5LMl8yZjRVQVJJVDRUTA?oc=5",
+      "source": "a16z · via TradingView",
+      "date": "2026-12-22T03:58:00.000Z"
+    },
+    {
+      "id": 31,
+      "title": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
+      "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
+      "source": "Latent Space",
+      "date": "2026-12-22T03:18:21.000Z"
+    },
+    {
+      "id": 32,
+      "title": "Opening an OpenAI Office in Canada",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "source": "OpenAI",
+      "date": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": 33,
+      "title": "Quoting Artificial Analysis",
+      "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+      "source": "Simon Willison",
+      "date": "2026-12-21T23:59:32.000Z"
+    },
+    {
+      "id": 34,
+      "title": "Less diligence, smaller stakes — how VC has changed in the last decade",
+      "url": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/",
+      "source": "TechCrunch Venture",
+      "date": "2026-12-21T21:41:00.000Z"
+    },
+    {
+      "id": 35,
+      "title": "Machines I Built in My Sleep",
+      "url": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
+      "source": "One Useful Thing",
+      "date": "2026-12-21T19:38:51.000Z"
+    }
+  ],
+  "stats": {
+    "posts": 220,
+    "sourcesOk": 63,
+    "sourcesFailed": 0
+  },
+  "generator": "headlines"
+}

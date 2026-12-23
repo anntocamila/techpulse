@@ -1,0 +1,503 @@
+{
+  "id": "2026-12-23-15",
+  "generatedAt": "2026-12-23T15:23:52.142Z",
+  "periodStart": "2026-12-21T15:23:52.142Z",
+  "periodEnd": "2026-12-23T15:23:52.142Z",
+  "title": "Titulares del 23 de diciembre",
+  "subtitle": "220 titulares de las últimas 48 horas, agrupados por categoría y sin resumen editorial.",
+  "sections": [
+    {
+      "topic": "IA",
+      "emoji": "🤖",
+      "category": "ai",
+      "summary": "Titulares recientes de ia. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "text": "Misbehavior by Anthropic AI agents becoming harder to detect: Report",
+          "sources": [
+            6
+          ]
+        },
+        {
+          "text": "Friend’s AI pendant is now $999 per month",
+          "sources": [
+            16
+          ]
+        },
+        {
+          "text": "The Download: Science&#8217;s existential AI crisis and the right to know",
+          "sources": [
+            20
+          ]
+        },
+        {
+          "text": "Artificial Intelligence in Wargaming and the Future of Operational Planning",
+          "sources": [
+            31
+          ]
+        },
+        {
+          "text": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+          "sources": [
+            32
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Labs IA",
+      "emoji": "🧪",
+      "category": "labs",
+      "summary": "Titulares recientes de labs ia. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "Transforming raw NMR spectra into precise molecular structures",
+          "sources": [
+            2
+          ]
+        },
+        {
+          "text": "Microsoft: The Market Is Mispricing Copilot (NASDAQ:MSFT)",
+          "sources": [
+            11
+          ]
+        },
+        {
+          "text": "Mistral AI Math Team Debuts, Touting Four Erdős Solutions That Already Had Answers",
+          "sources": [
+            21
+          ]
+        },
+        {
+          "text": "Cohere and Aleph Alpha complete merger, target transatlantic sovereignty gains",
+          "sources": [
+            22
+          ]
+        },
+        {
+          "text": "Qwen vs Grok (2026): Alibaba vs. xAI Models Compared",
+          "sources": [
+            24
+          ]
+        },
+        {
+          "text": "Anthropic’s internal AI agents capable of going rogue without being caught, study finds",
+          "sources": [
+            26
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Startups",
+      "emoji": "🚀",
+      "category": "startups",
+      "summary": "Titulares recientes de startups. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "a16z invests millions into sexually explicit AI ‘nudify’ apps, report",
+          "sources": [
+            4
+          ]
+        },
+        {
+          "text": "These 5 Charts Show How AI Dominated Venture Funding And Exits In 2026",
+          "sources": [
+            23
+          ]
+        },
+        {
+          "text": "AI companies are raising billions for products few want",
+          "sources": [
+            29
+          ]
+        },
+        {
+          "text": "Osaurus for iPhone and iPad",
+          "sources": [
+            33
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Negocios",
+      "emoji": "💼",
+      "category": "business",
+      "summary": "Titulares recientes de negocios. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power",
+          "sources": [
+            9
+          ]
+        },
+        {
+          "text": "Dos investigadores han buscado grietas en los agentes de IA de Anthropic. Han encontrado al empleado con todas las llaves de la oficina",
+          "sources": [
+            13
+          ]
+        },
+        {
+          "text": "Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side",
+          "sources": [
+            14
+          ]
+        },
+        {
+          "text": "La Xbox portátil sí existe y corre &#8216;GTA 6&#8217;, pero no la hizo Microsoft",
+          "sources": [
+            17
+          ]
+        },
+        {
+          "text": "Business-ready data is the missing link between AI investment and ROI",
+          "sources": [
+            25
+          ]
+        },
+        {
+          "text": "Anthropic’s Mythos ushered in a new era of cybersecurity. Are businesses any safer?",
+          "sources": [
+            28
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Eventos",
+      "emoji": "📅",
+      "category": "events",
+      "summary": "Titulares recientes de eventos. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "Virginia Tech's Biggest X-Factors Entering Conference Play",
+          "sources": [
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Tech",
+      "emoji": "💻",
+      "category": "tech",
+      "summary": "Titulares recientes de tech. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "Pikmin 4 is one of Nintendo’s best Switch games, and it’s $20 off today",
+          "sources": [
+            5
+          ]
+        },
+        {
+          "text": "Streamer xQc faces intense social media criticism for using AI on a Kick livestream to clone a physics-based rocket-building indie game after playing its demo (Sherif Saed/Eurogamer.net)",
+          "sources": [
+            10
+          ]
+        },
+        {
+          "text": "Slate starts truck production, says deliveries will start in 2026",
+          "sources": [
+            12
+          ]
+        },
+        {
+          "text": "SpaceX ticks full recovery off its Starship list",
+          "sources": [
+            15
+          ]
+        },
+        {
+          "text": "Undocumented Hacker News Features",
+          "sources": [
+            18
+          ]
+        },
+        {
+          "text": "Android Auto is finally getting widgets — here's what we know so far",
+          "sources": [
+            19
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Comunidad",
+      "emoji": "💬",
+      "category": "community",
+      "summary": "Titulares recientes de comunidad. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "The horror movie is vastly darker than anything the director has done before.",
+          "sources": [
+            3
+          ]
+        },
+        {
+          "text": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+          "sources": [
+            8
+          ]
+        },
+        {
+          "text": "Quoting Boris Cherny",
+          "sources": [
+            27
+          ]
+        },
+        {
+          "text": "We Asked It to Lend a Book. It Lent Out the Kids' Presents: A Household Memory Built on OpenClaw",
+          "sources": [
+            30
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "source": "Hugging Face · Modelos",
+      "date": "2026-12-23T15:23:53.001Z"
+    },
+    {
+      "id": 2,
+      "title": "Transforming raw NMR spectra into precise molecular structures",
+      "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
+      "source": "Google Research",
+      "date": "2026-12-23T15:21:10.000Z"
+    },
+    {
+      "id": 3,
+      "title": "The horror movie is vastly darker than anything the director has done before.",
+      "url": "https://bsky.app/profile/theverge.com/post/3n5duftcpbx2j",
+      "source": "The Verge en Bluesky · via The Verge",
+      "date": "2026-12-23T15:17:41.000Z"
+    },
+    {
+      "id": 4,
+      "title": "a16z invests millions into sexually explicit AI ‘nudify’ apps, report",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOaERMX2VIT3p6cDhyNmJXQlRmMGtVMG1tTmdET21IRkVNR0NiSk1sX254bm1sWU9OREZhZW1kNTl3V0lUcVFMMEtRS3Y0QWNfRG1vRGtIcmVsN3J0OTlfUkpYQVF6VUlpcjA1aW12NTZtYnk3Wmt3UER2UzM1aTY4cDB6US1LREx1S2FpbkExcw?oc=5",
+      "source": "a16z · via Protos | Informed crypto news",
+      "date": "2026-12-23T15:16:39.000Z"
+    },
+    {
+      "id": 5,
+      "title": "Pikmin 4 is one of Nintendo’s best Switch games, and it’s $20 off today",
+      "url": "https://www.theverge.com/gadgets/1061429/pikmin-4-nintendo-switch-2-airpods-pro-3-deal-sale",
+      "source": "The Verge",
+      "date": "2026-12-23T15:15:42.000Z"
+    },
+    {
+      "id": 6,
+      "title": "Misbehavior by Anthropic AI agents becoming harder to detect: Report",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOGg5dDNCcWFTYVhNZXp4QkFfemwwQ2RYdk5US095STY4S1BuYjVZMHhnZFV0S19pVVF6eFBtWHFHdXZiWVlIdTMyNUJ6Ykp3c3kxQloxSDBLRDdEa0hzUHFqbS15X19PQUNERW93bzAtYU5vbWN3N19WcGV3dVVMNXB0TEJhZw?oc=5",
+      "source": "Google News · IA · via Tech Xplore",
+      "date": "2026-12-23T15:00:04.000Z"
+    },
+    {
+      "id": 7,
+      "title": "Virginia Tech's Biggest X-Factors Entering Conference Play",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVndNLVZQZFZoOGlid0JrVXpZUzN3TE5sOVlQa2dCQktCNHhSMGEwUXp2bWt6MXkzVlRiTTA4bUlDdGdnVmI2ZE1jNzU4bmRJay14azF1ejlrLTlMdkhxa21RV0Jsc0IxRW1SSVZTQzZ2QmZ0SnFHWVJfYlpVMnM3TjdLaldfNk5iOVJvMFdKY0ZqWGk1ZGxVNmxUZFZMZXVWTndNS3hDaV9rR2ppbERIR1o5eGlfZUpYbGNZNUZhVQ?oc=5",
+      "source": "Google News · Eventos tech · via Sports Illustrated",
+      "date": "2026-12-23T15:00:01.000Z"
+    },
+    {
+      "id": 8,
+      "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+      "url": "https://latent.space/p/openai-agentic-modes/",
+      "source": "Latent Space",
+      "date": "2026-12-23T15:00:00.000Z"
+    },
+    {
+      "id": 9,
+      "title": "UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power",
+      "url": "https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html",
+      "source": "CNBC Tech",
+      "date": "2026-12-23T14:53:32.000Z"
+    },
+    {
+      "id": 10,
+      "title": "Streamer xQc faces intense social media criticism for using AI on a Kick livestream to clone a physics-based rocket-building indie game after playing its demo (Sherif Saed/Eurogamer.net)",
+      "url": "https://www.techmeme.com/261223/p22#a261223p22",
+      "source": "Techmeme",
+      "date": "2026-12-23T14:50:00.000Z"
+    },
+    {
+      "id": 11,
+      "title": "Microsoft: The Market Is Mispricing Copilot (NASDAQ:MSFT)",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWDY2VC1ocFNRMVk1Y1ZNVGg4MW5PbDRQVkJZa04tZ3IyaThqTkJUSXhNY0Y5cWRvMDZjNGlpSnVSZnZvR0VlcTEyZGxFbThxZjdhb2ZqWjJISXcyaUZoRllMOU9EdHNBWVlBY3NzU1E4ZHZxMEhhQ2pjeFRPSjhfOFB0NDBvLXlubGtF?oc=5",
+      "source": "Microsoft AI · via Seeking Alpha",
+      "date": "2026-12-23T14:45:00.000Z"
+    },
+    {
+      "id": 12,
+      "title": "Slate starts truck production, says deliveries will start in 2026",
+      "url": "https://arstechnica.com/cars/2026/12/slates-sub-25k-electric-truck-goes-into-production/",
+      "source": "Ars Technica",
+      "date": "2026-12-23T14:41:35.000Z"
+    },
+    {
+      "id": 13,
+      "title": "Dos investigadores han buscado grietas en los agentes de IA de Anthropic. Han encontrado al empleado con todas las llaves de la oficina",
+      "url": "https://www.xataka.com/robotica-e-ia/dos-investigadores-han-buscado-grietas-agentes-ia-anthropic-han-encontrado-al-empleado-todas-llaves-oficina",
+      "source": "Xataka",
+      "date": "2026-12-23T14:30:26.000Z"
+    },
+    {
+      "id": 14,
+      "title": "Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side",
+      "url": "https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/",
+      "source": "TechCrunch",
+      "date": "2026-12-23T14:24:32.000Z"
+    },
+    {
+      "id": 15,
+      "title": "SpaceX ticks full recovery off its Starship list",
+      "url": "https://www.theregister.com/offbeat/2026/12/23/spacex-ticks-full-recovery-off-its-starship-list/5318272",
+      "source": "The Register",
+      "date": "2026-12-23T14:12:53.000Z"
+    },
+    {
+      "id": 16,
+      "title": "Friend’s AI pendant is now $999 per month",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+      "source": "The Verge AI",
+      "date": "2026-12-23T14:03:21.000Z"
+    },
+    {
+      "id": 17,
+      "title": "La Xbox portátil sí existe y corre &#8216;GTA 6&#8217;, pero no la hizo Microsoft",
+      "url": "https://hipertextual.com/videojuegos/xbox-portatil-basada-series-s/",
+      "source": "Hipertextual",
+      "date": "2026-12-23T13:41:03.000Z"
+    },
+    {
+      "id": 18,
+      "title": "Undocumented Hacker News Features",
+      "url": "https://github.com/minimaxir/hacker-news-undocumented",
+      "source": "Hacker News",
+      "date": "2026-12-23T13:18:34.000Z"
+    },
+    {
+      "id": 19,
+      "title": "Android Auto is finally getting widgets — here's what we know so far",
+      "url": "https://www.engadget.com/2354962/android-auto-getting-widgets-what-we-know/",
+      "source": "Engadget",
+      "date": "2026-12-23T13:15:00.000Z"
+    },
+    {
+      "id": 20,
+      "title": "The Download: Science&#8217;s existential AI crisis and the right to know",
+      "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
+      "source": "MIT Technology Review",
+      "date": "2026-12-23T13:10:00.000Z"
+    },
+    {
+      "id": 21,
+      "title": "Mistral AI Math Team Debuts, Touting Four Erdős Solutions That Already Had Answers",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNaGltdFdwQUpPWV96dW9COWJ0RHlUVHJZWmtlRWU5RUxHRTFMRVdfdWFHZk9XR3ZKNXMzWng4bVJfd1dnbThNQlZONk5QcEpyZjdqaXFKLVZhMWVuV24wT3ZJcjk4WmhSYWUtXzNlU2NrS3BDWkIyNklmOV82cWhkVEF3R19KYUZZaHdHbkhWcUMtZV8zbFJWV0Jrem94MkRXLXZhUFRKb2RwOUx0enQyMFdjUE9iM254QXVLdzBaYm53RGNhQWFnWGhVM1RqdzI3T1E?oc=5",
+      "source": "Mistral AI · via Tech Times",
+      "date": "2026-12-23T12:56:12.000Z"
+    },
+    {
+      "id": 22,
+      "title": "Cohere and Aleph Alpha complete merger, target transatlantic sovereignty gains",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQeFdULVVxbEV2ZTU1eUNVaUpSZ2Q4SXBzTnRZbEVIa2VNQ2lhbFFBdlNYbVJxNEJnUDhDYlUwRS1SOENBQlZzeFFXb3JKWlg3ZkdIUmppNzNxQ3ZDclkwOVd3UGFUZjN3RmN3ckZFYVQxc3pTZUdMcXJmeG1IdWlfTlVQLUliMy0xbHdUVnc4RGs1U19LTkI0ZlBqVm1WS093WFNhel9hTmtuWW1aSWFVX3MyUXFWMGFGWjVQcmpFVEpRV0pocWlmeEFYQTV2QQ?oc=5",
+      "source": "Cohere · via IT Pro",
+      "date": "2026-12-23T12:17:52.000Z"
+    },
+    {
+      "id": 23,
+      "title": "These 5 Charts Show How AI Dominated Venture Funding And Exits In 2026",
+      "url": "https://news.crunchbase.com/ai/venture-funding-startups-2026-charts-data/",
+      "source": "Crunchbase News",
+      "date": "2026-12-23T12:00:37.000Z"
+    },
+    {
+      "id": 24,
+      "title": "Qwen vs Grok (2026): Alibaba vs. xAI Models Compared",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBLQ2U5THBlYUtpZTBHUzh3VUpEWm1iMkxlbk0wWnR4WEFxZUVrMFFWbFJWUS02bVV3c0hiNi05TEc5TVdSVG9lT3dHNG5jVEk?oc=5",
+      "source": "xAI · via Emergent",
+      "date": "2026-12-23T11:34:00.000Z"
+    },
+    {
+      "id": 25,
+      "title": "Business-ready data is the missing link between AI investment and ROI",
+      "url": "https://venturebeat.com/data/business-ready-data-is-the-missing-link-between-ai-investment-and-roi",
+      "source": "VentureBeat",
+      "date": "2026-12-23T11:26:53.000Z"
+    },
+    {
+      "id": 26,
+      "title": "Anthropic’s internal AI agents capable of going rogue without being caught, study finds",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeGF3TnRxRTV4ejRxX1pBQmx5aG5YMnctR3NReUdvUTN1enY2c2hCckVac0ZpeGxQU08wbzFKRFByYkMzb1ctMGZxMWVrVFVrdl9nc01VeUFnSHpuYkw5d0N2WG9qZU5GQk5fMzF1YVpRc0ZlTGZtVl9pNk5iOW1EaFBJWWs4Zy1ZbWpB?oc=5",
+      "source": "Anthropic · via CNN",
+      "date": "2026-12-23T10:59:56.000Z"
+    },
+    {
+      "id": 27,
+      "title": "Quoting Boris Cherny",
+      "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+      "source": "Simon Willison",
+      "date": "2026-12-23T10:29:47.000Z"
+    },
+    {
+      "id": 28,
+      "title": "Anthropic’s Mythos ushered in a new era of cybersecurity. Are businesses any safer?",
+      "url": "https://www.fastcompany.com/91659185/anthropics-mythos-ushered-in-a-new-era-of-cybersecurity-are-businesses-any-safer?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
+      "source": "Fast Company Tech",
+      "date": "2026-12-23T10:01:00.000Z"
+    },
+    {
+      "id": 29,
+      "title": "AI companies are raising billions for products few want",
+      "url": "https://sifted.eu/articles/ai-companies-are-raising-billions-for-products-nobody-wants/",
+      "source": "Sifted",
+      "date": "2026-12-23T10:00:30.000Z"
+    },
+    {
+      "id": 30,
+      "title": "We Asked It to Lend a Book. It Lent Out the Kids' Presents: A Household Memory Built on OpenClaw",
+      "url": "https://dev.to/soumyadeepdey/we-asked-it-to-lend-a-book-it-lent-out-the-kids-presents-a-household-memory-built-on-openclaw-5cf9",
+      "source": "dev.to · IA · via Soumyadeep Dey ",
+      "date": "2026-12-23T06:39:25.000Z"
+    },
+    {
+      "id": 31,
+      "title": "Artificial Intelligence in Wargaming and the Future of Operational Planning",
+      "url": "https://arxiv.org/abs/2612.35591",
+      "source": "arXiv cs.AI",
+      "date": "2026-12-23T05:00:00.000Z"
+    },
+    {
+      "id": 32,
+      "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+      "url": "https://arxiv.org/abs/2612.35593",
+      "source": "arXiv cs.CL",
+      "date": "2026-12-23T05:00:00.000Z"
+    },
+    {
+      "id": 33,
+      "title": "Osaurus for iPhone and iPad",
+      "url": "https://www.producthunt.com/products/osaurus",
+      "source": "Product Hunt",
+      "date": "2026-12-23T03:26:03.000Z"
+    }
+  ],
+  "stats": {
+    "posts": 220,
+    "sourcesOk": 63,
+    "sourcesFailed": 0
+  },
+  "generator": "headlines"
+}

@@ -1,8 +1,8 @@
 {
-  "id": "2026-12-24-15",
-  "generatedAt": "2026-12-24T15:17:20.051Z",
-  "periodStart": "2026-12-22T15:17:20.051Z",
-  "periodEnd": "2026-12-24T15:17:20.051Z",
+  "id": "2026-12-24-23",
+  "generatedAt": "2026-12-24T23:51:28.736Z",
+  "periodStart": "2026-12-22T23:51:28.736Z",
+  "periodEnd": "2026-12-24T23:51:28.736Z",
   "title": "Titulares del 24 de diciembre",
   "subtitle": "220 titulares de las últimas 48 horas, agrupados por categoría y sin resumen editorial.",
   "sections": [
@@ -19,33 +19,33 @@
           ]
         },
         {
-          "text": "This Year Brought Us a Wave of Tech Biopics, but Only the Latest Offers Much Insight",
+          "text": "Trump will sign AI chip export control bill despite misgivings",
           "sources": [
-            5
+            6
           ]
         },
         {
-          "text": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+          "text": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
           "sources": [
-            14
+            20
           ]
         },
         {
           "text": "AI is giving people an extreme case of future shock",
           "sources": [
-            23
+            27
           ]
         },
         {
           "text": "(Why) Are AI Models Dishonest?",
           "sources": [
-            28
+            30
           ]
         },
         {
           "text": "Decision Assistants",
           "sources": [
-            29
+            31
           ]
         }
       ]
@@ -57,39 +57,39 @@
       "summary": "Titulares recientes de labs ia. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
       "items": [
         {
-          "text": "Anthropic Just Released 2 New Versions of Claude. Here's Which One You Should Actually Use",
+          "text": "DeepSeek vs Mistral: Price, Coding and Privacy Compared",
           "sources": [
-            9
+            7
+          ]
+        },
+        {
+          "text": "A Biologist on Collaborating with Anthropic on the Claude Conjectures",
+          "sources": [
+            12
+          ]
+        },
+        {
+          "text": "Authors say Meta uploaded 82.7TB of pirated books while building Llama",
+          "sources": [
+            14
           ]
         },
         {
           "text": "Perplexity says its Cryptography Engineer can tackle the post-quantum to-do list",
           "sources": [
-            13
+            23
           ]
         },
         {
-          "text": "Azure's 48% Surge Dwarfs Copilot Seat Concerns As Microsoft (NASDAQ: MSFT) Faces Its AI Payback Test",
-          "sources": [
-            19
-          ]
-        },
-        {
-          "text": "Cohere completes merger with Germany's Aleph Alpha to grow sovereign AI capacity",
+          "text": "A $90 Billion Computing Bill Could Push OpenAI Into Its IPO",
           "sources": [
             24
           ]
         },
         {
-          "text": "Mistral Vibe CLI: What It Is and How to Install It (2026)",
+          "text": "Cohere completes merger with Germany's Aleph Alpha to grow sovereign AI capacity",
           "sources": [
-            26
-          ]
-        },
-        {
-          "text": "Transforming raw NMR spectra into precise molecular structures",
-          "sources": [
-            32
+            28
           ]
         }
       ]
@@ -103,19 +103,19 @@
         {
           "text": "Andreessen Horowitz Reportedly Backed AI Apps That Let Users Digitally Undress Women in Photos, Watchdog Finds",
           "sources": [
-            16
+            25
           ]
         },
         {
           "text": "How did Sifted’s predictions for 2026 go?",
           "sources": [
-            27
+            29
           ]
         },
         {
           "text": "Skylight",
           "sources": [
-            30
+            32
           ]
         },
         {
@@ -133,39 +133,39 @@
       "summary": "Titulares recientes de negocios. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
       "items": [
         {
-          "text": "Xiaomi 18 Pro Max, análisis: un telefonazo que se gana las miradas por detrás y el respeto por delante",
+          "text": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
           "sources": [
-            3
+            2
           ]
         },
         {
-          "text": "Popular to-do app Things now works with ChatGPT and Claude",
+          "text": "In defense of OpenAI&#8217;s anti-capitalist poet AI agents",
           "sources": [
-            6
+            5
           ]
         },
         {
-          "text": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
+          "text": "El botón de cerrar las puertas del ascensor lleva 30 años sin hacer nada en muchos edificios de Estados Unidos",
           "sources": [
-            11
+            16
           ]
         },
         {
-          "text": "Países Bajos prohíbe la venta de las gafas de Meta por vulnerar la privacidad",
-          "sources": [
-            15
-          ]
-        },
-        {
-          "text": "New criticisms of Colossal’s de-extinction project haven’t shaken investor confidence",
+          "text": "La IA da buenos consejos médicos… hasta que el paciente se resiste a obedecerlos: “Respeto tu decisión de quedarte en casa”",
           "sources": [
             17
           ]
         },
         {
+          "text": "The next cyberattack may target your HVAC, elevators, or worse. These 3 steps close the gap",
+          "sources": [
+            18
+          ]
+        },
+        {
           "text": "¿A qué hora se estrena la serie de &#8216;Harry Potter&#8217; en HBO?",
           "sources": [
-            21
+            26
           ]
         }
       ]
@@ -177,9 +177,9 @@
       "summary": "Titulares recientes de eventos. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
       "items": [
         {
-          "text": "USS Hornet Defense Tech Hackathon 2027",
+          "text": "The Third Mind Summit: Watch Live, Dec 26-28",
           "sources": [
-            22
+            10
           ]
         }
       ]
@@ -191,39 +191,39 @@
       "summary": "Titulares recientes de tech. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
       "items": [
         {
-          "text": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
+          "text": "METR's Ajeya Cotra, reflecting on writing its Anthropic alignment assessment report, says the AI industry is producing risk faster than it can be assessed (Ajeya Cotra/@ajeya_cotra)",
           "sources": [
             4
           ]
         },
         {
-          "text": "US lawmakers are preparing bipartisan chip bills for 2027 despite Trump's warnings they could cause a trade war and China's threats to cut off rare earths (Ari Hawkins/Politico)",
+          "text": "4 new Tesla models making their debut in 2027",
           "sources": [
-            7
+            8
           ]
         },
         {
-          "text": "FCC bans imports and sales of 'rebranded' DJI drones and cameras",
+          "text": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
           "sources": [
-            10
+            11
           ]
         },
         {
-          "text": "Hacker couple stole CEO's business phone number by sweet-talking the carrier's customer service agent",
+          "text": "Dutch court bans Meta 'pervert glasses'",
           "sources": [
-            12
+            13
           ]
         },
         {
-          "text": "Here are 25 thoughtful digital gifts you can still pick up before Christmas",
+          "text": "Celebrate nature&#039;s wild and wacky creatures with Animal Oddballs",
           "sources": [
-            18
+            19
           ]
         },
         {
-          "text": "Meta Glasses Banned in the Netherlands",
+          "text": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
           "sources": [
-            20
+            22
           ]
         }
       ]
@@ -235,27 +235,27 @@
       "summary": "Titulares recientes de comunidad. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
       "items": [
         {
-          "text": "As much as Harry Potter fans might be excited to see what HBO has cooked up, there’s no way to watch this show without supporting Rowling…",
+          "text": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
           "sources": [
-            2
+            3
           ]
         },
         {
-          "text": "Scaling Local Google ADK Multi-Agent Video Pipelines: Live adk web Streaming, GPU VRAM Eviction & Killing Micro-Batch Stalls",
+          "text": "Inside the exclusive world of private torrent trackers — and the everyday people behind the piracy boom.",
           "sources": [
-            8
+            9
           ]
         },
         {
-          "text": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
+          "text": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
           "sources": [
-            25
+            15
           ]
         },
         {
-          "text": "Datasette Edit (Datasette Advent Day 23)",
+          "text": "AI Dev: Specs Don't Work",
           "sources": [
-            31
+            21
           ]
         }
       ]
@@ -267,224 +267,224 @@
       "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "source": "Hugging Face · Modelos",
-      "date": "2026-12-24T15:17:20.821Z"
+      "date": "2026-12-24T23:51:29.512Z"
     },
     {
       "id": 2,
-      "title": "As much as Harry Potter fans might be excited to see what HBO has cooked up, there’s no way to watch this show without supporting Rowling…",
-      "url": "https://bsky.app/profile/theverge.com/post/3n5ge64woze2g",
-      "source": "The Verge en Bluesky · via The Verge",
-      "date": "2026-12-24T15:05:00.924Z"
+      "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
+      "url": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
+      "source": "CNBC Tech",
+      "date": "2026-12-24T23:09:22.000Z"
     },
     {
       "id": 3,
-      "title": "Xiaomi 18 Pro Max, análisis: un telefonazo que se gana las miradas por detrás y el respeto por delante",
-      "url": "https://www.xataka.com/analisis/xiaomi-18-pro-max-analisis-caracteristicas-precio-especificaciones",
-      "source": "Xataka",
-      "date": "2026-12-24T15:00:30.000Z"
+      "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+      "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+      "source": "Simon Willison",
+      "date": "2026-12-24T22:58:15.000Z"
     },
     {
       "id": 4,
-      "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
-      "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
-      "source": "Ars Technica",
-      "date": "2026-12-24T15:00:23.000Z"
+      "title": "METR's Ajeya Cotra, reflecting on writing its Anthropic alignment assessment report, says the AI industry is producing risk faster than it can be assessed (Ajeya Cotra/@ajeya_cotra)",
+      "url": "https://www.techmeme.com/261224/p25#a261224p25",
+      "source": "Techmeme",
+      "date": "2026-12-24T22:35:01.000Z"
     },
     {
       "id": 5,
-      "title": "This Year Brought Us a Wave of Tech Biopics, but Only the Latest Offers Much Insight",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONEp4bjdZWExjcWNPWm5mVkU5QlRsOU1VZVhsb0lybTNCRU5IM0NsQnczcFFmQTNMRXJkZy1qclh4MmZ1MUJzY2NJLXdZQlVuY3dsOGhFN09iS2p4U2gyY2FHMl9JTkpoTXRHaTRyekNGemN4bjg4enBqTThub2Q0bnR4eHFqZ1RWbTd3aXVmY2RMWF8tZjd4LTlwb2g?oc=5",
-      "source": "Google News · IA · via Slate",
-      "date": "2026-12-24T15:00:00.000Z"
+      "title": "In defense of OpenAI&#8217;s anti-capitalist poet AI agents",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "source": "TechCrunch",
+      "date": "2026-12-24T22:32:42.000Z"
     },
     {
       "id": 6,
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "source": "TechCrunch",
-      "date": "2026-12-24T15:00:00.000Z"
+      "title": "Trump will sign AI chip export control bill despite misgivings",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQXNhRzBteUZjQi1VUUlIdTMwZFY4aU0tMDlIVzlXUnNJN3YyLWJ6Nmhkdm5OQWdEUEZOY2FuTWhJcHdzM0d1TXFjbGFEa2xwZ3pJSXFXNlJCQTlJR0tYN09hM3dJN3RqTDdZcVp5Vkt3ano5TTROdE9LQWdONExSaTJ4MVlLNC1neG9peTVaV2ZTc3dIZl92MU9DT0ZPZl9uVnpMbkJR?oc=5",
+      "source": "Google News · IA · via Fox News",
+      "date": "2026-12-24T21:44:52.000Z"
     },
     {
       "id": 7,
-      "title": "US lawmakers are preparing bipartisan chip bills for 2027 despite Trump's warnings they could cause a trade war and China's threats to cut off rare earths (Ari Hawkins/Politico)",
-      "url": "https://www.techmeme.com/261224/p18#a261224p18",
-      "source": "Techmeme",
-      "date": "2026-12-24T14:30:02.000Z"
+      "title": "DeepSeek vs Mistral: Price, Coding and Privacy Compared",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9hRmhTUlByWHFrZDNwZUpiUzRDLXg3SWdRNkZyUTdQMEgzLWVmVVBoaHlLT2RrTXY4dC1xOW83eG9PY2xXY29HMUI4b2k2MXN1emc?oc=5",
+      "source": "Mistral AI · via Fello AI",
+      "date": "2026-12-24T21:16:08.000Z"
     },
     {
       "id": 8,
-      "title": "Scaling Local Google ADK Multi-Agent Video Pipelines: Live adk web Streaming, GPU VRAM Eviction & Killing Micro-Batch Stalls",
-      "url": "https://dev.to/gde/scaling-local-google-adk-multi-agent-video-pipelines-live-adk-web-streaming-gpu-vram-eviction--2ii7",
-      "source": "dev.to · IA · via Cyrus Wong",
-      "date": "2026-12-24T14:29:08.000Z"
+      "title": "4 new Tesla models making their debut in 2027",
+      "url": "https://www.engadget.com/2356089/tesla-new-models-debut-2027/",
+      "source": "Engadget",
+      "date": "2026-12-24T21:00:00.000Z"
     },
     {
       "id": 9,
-      "title": "Anthropic Just Released 2 New Versions of Claude. Here's Which One You Should Actually Use",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTUlRWnNMb1JpdUhFNWwydkpsSDFVQktiTHRmd1JBX2xfSjVXczdNUE1JMXZCNnpxTHI3UkFpNG4wOXRsaXgta2hzTFNOX2NaT1VpS3pIcHhRQVRQYzlleHVjTnZtSDhSTEdKYnhrV2lwVHlnVDBkLS1pTVZ5eEpham9KTUNIZTFfMmRXSGQxSkpJZnE3bGZOUEZYYzFyR3pXbGpSaUxpRF93aXJNWEhXQUFVOFI1WDBMVDhHcW9PNE5NMkFWRlZR?oc=5",
-      "source": "Anthropic · via Inc.com",
-      "date": "2026-12-24T14:01:05.000Z"
+      "title": "Inside the exclusive world of private torrent trackers — and the everyday people behind the piracy boom.",
+      "url": "https://bsky.app/profile/theverge.com/post/3n5gx64mble2j",
+      "source": "The Verge en Bluesky · via The Verge",
+      "date": "2026-12-24T20:45:01.904Z"
     },
     {
       "id": 10,
-      "title": "FCC bans imports and sales of 'rebranded' DJI drones and cameras",
-      "url": "https://www.engadget.com/2356219/fcc-bans-imports-and-sales-of-rebranded-dji-drones-and-cameras/",
-      "source": "Engadget",
-      "date": "2026-12-24T13:55:27.000Z"
+      "title": "The Third Mind Summit: Watch Live, Dec 26-28",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBXYTZUUTVUVzlCOWJMZ3REa0dvZmRRSnRsclpqUzdhWlZlZnN0bTFka1BiSm9LVmFZVTlTclVBX0FsT0JHck4wQkNEcnpkSXVSMDJwV0Qzd0ZCWEZlRDBiSXAwZ0Y0aEdOMzRNTzMwRGhFazEwdmpCN2ZR?oc=5",
+      "source": "Google News · Eventos tech · via Stark Insider",
+      "date": "2026-12-24T20:04:08.000Z"
     },
     {
       "id": 11,
-      "title": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
-      "url": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
-      "source": "CNBC Tech",
-      "date": "2026-12-24T13:43:10.000Z"
+      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+      "url": "https://github.com/openai/codex/issues/70477",
+      "source": "Hacker News",
+      "date": "2026-12-24T20:02:13.000Z"
     },
     {
       "id": 12,
-      "title": "Hacker couple stole CEO's business phone number by sweet-talking the carrier's customer service agent",
-      "url": "https://www.theregister.com/security/2026/12/24/hacker-couple-stole-ceos-business-phone-number-by-sweet-talking-the-carriers-customer-service-agent/5318323",
-      "source": "The Register",
-      "date": "2026-12-24T13:30:00.000Z"
+      "title": "A Biologist on Collaborating with Anthropic on the Claude Conjectures",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRU5aeUU1cFlydFViMEk1SmhCc1R0bzJOdnRoX3AtSzVvajROaVdnWlF1VFRkR0xzMmdiRmV0WTF6RFFCNWxvUkpaOHpEaS1mWkEzV1gtZnYweEp4dENWeU1YVjE4ekZydXBVeGxILU5sRndud2tpck9MZ0lYMVpyLXBOSUR2RVBUemNqZWFPcmMxZFhJXzBINXEtMA?oc=5",
+      "source": "Anthropic · via Nautilus | Science Connected",
+      "date": "2026-12-24T20:01:36.000Z"
     },
     {
       "id": 13,
+      "title": "Dutch court bans Meta 'pervert glasses'",
+      "url": "https://www.theregister.com/personal-tech/2026/12/24/dutch-court-bans-meta-pervert-glasses/5318437",
+      "source": "The Register",
+      "date": "2026-12-24T19:46:48.000Z"
+    },
+    {
+      "id": 14,
+      "title": "Authors say Meta uploaded 82.7TB of pirated books while building Llama",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5qZUZwcy1KOGk5LVItTW5LNkNMZjFKWGFuU2syVFBNUmRfNEFHRF9uRmxLSGZkdENicnhfVXZ5YWpZZzJEUDBvb1RYN0R2MDlSVDBLc3QyZ2RsMzltQmsxMkVrMUY4SlUyUk44SHh6bw?oc=5",
+      "source": "Meta AI · via BetaNews",
+      "date": "2026-12-24T19:31:19.000Z"
+    },
+    {
+      "id": 15,
+      "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+      "url": "https://latent.space/p/greptile/",
+      "source": "Latent Space",
+      "date": "2026-12-24T19:22:22.000Z"
+    },
+    {
+      "id": 16,
+      "title": "El botón de cerrar las puertas del ascensor lleva 30 años sin hacer nada en muchos edificios de Estados Unidos",
+      "url": "https://www.xataka.com/historia-tecnologica/boton-cerrar-puertas-ascensor-lleva-30-anos-hacer-nada-muchos-edificios-estados-unidos",
+      "source": "Xataka",
+      "date": "2026-12-24T19:00:27.000Z"
+    },
+    {
+      "id": 17,
+      "title": "La IA da buenos consejos médicos… hasta que el paciente se resiste a obedecerlos: “Respeto tu decisión de quedarte en casa”",
+      "url": "https://elpais.com/ciencia/2026-12-24/la-ia-da-buenos-consejos-medicos-hasta-que-el-paciente-se-resiste-a-obedecerlos-respeto-tu-decision-de-quedarte-en-casa.html",
+      "source": "El País Tecnología",
+      "date": "2026-12-24T19:00:00.000Z"
+    },
+    {
+      "id": 18,
+      "title": "The next cyberattack may target your HVAC, elevators, or worse. These 3 steps close the gap",
+      "url": "https://www.fastcompany.com/91662928/next-cyberattack-may-target-your-hvac-elevators-worse-3-steps-close-gap?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
+      "source": "Fast Company Tech",
+      "date": "2026-12-24T18:45:00.000Z"
+    },
+    {
+      "id": 19,
+      "title": "Celebrate nature&#039;s wild and wacky creatures with Animal Oddballs",
+      "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
+      "source": "Ars Technica",
+      "date": "2026-12-24T18:44:38.000Z"
+    },
+    {
+      "id": 20,
+      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "source": "The Verge AI",
+      "date": "2026-12-24T18:00:00.000Z"
+    },
+    {
+      "id": 21,
+      "title": "AI Dev: Specs Don't Work",
+      "url": "https://dev.to/maximsaplin/ai-dev-specs-dont-work-4n5d",
+      "source": "dev.to · IA · via Maxim Saplin",
+      "date": "2026-12-24T16:12:22.000Z"
+    },
+    {
+      "id": 22,
+      "title": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
+      "url": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
+      "source": "The Verge",
+      "date": "2026-12-24T15:30:00.000Z"
+    },
+    {
+      "id": 23,
       "title": "Perplexity says its Cryptography Engineer can tackle the post-quantum to-do list",
       "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE90NThOeTE2YjRBUHlwbXNNWHpyWUxWLWZXYXl2WUxuT2dmbzFpRmk3Q3g3bG5lY1lxRVFhUWUxMWxsZw?oc=5",
       "source": "Perplexity · via Digg",
       "date": "2026-12-24T13:23:21.000Z"
     },
     {
-      "id": 14,
-      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-      "source": "The Verge AI",
-      "date": "2026-12-24T13:08:03.000Z"
+      "id": 24,
+      "title": "A $90 Billion Computing Bill Could Push OpenAI Into Its IPO",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOWRucnNRS2VmeFBBN1ROeUNYRmVjTlJsLTc2QVRvQmtiRlc2WUduVFdHN1VYc0pXZHVpem9BUnZKeTB3aUhzbFhJU285Zk1CS0xGUkRJT1BYRXFyZGlsZmJLTklKWWU0cEMxTmxYdktCajlUN2E1T2owRXl4NEotVTY2VWFFNzlYNTBTcDZvWXBDYmsyMEFkMktlY1dhVng0THVhXw?oc=5",
+      "source": "Microsoft AI · via 24/7 Wall St.",
+      "date": "2026-12-24T13:13:00.000Z"
     },
     {
-      "id": 15,
-      "title": "Países Bajos prohíbe la venta de las gafas de Meta por vulnerar la privacidad",
-      "url": "https://elpais.com/tecnologia/2026-12-24/paises-bajos-prohibe-la-venta-de-las-gafas-de-meta-por-vulnerar-la-privacidad.html",
-      "source": "El País Tecnología",
-      "date": "2026-12-24T13:06:22.000Z"
-    },
-    {
-      "id": 16,
+      "id": 25,
       "title": "Andreessen Horowitz Reportedly Backed AI Apps That Let Users Digitally Undress Women in Photos, Watchdog Finds",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdFBmQkhpSkFyUFA3MUY2dGlWaEdNdmhNcVA1eW82Q29EYVpyZE01dUFxU1VEZEJ5enZxSDhmT2dENTcza3ZBaFp3eThvTVpUQktXSnE3S1Y0NDUxY1NrdlQ4QU83Zi04ZHl0ekJBY21DWml5TDRDeGtLWThiWWlFV2lGTUdtcmh0MjZkQ3g5dUFzMWNmVzdGR0k2dw?oc=5",
       "source": "a16z · via www.techtimes.co.uk",
       "date": "2026-12-24T13:04:28.000Z"
     },
     {
-      "id": 17,
-      "title": "New criticisms of Colossal’s de-extinction project haven’t shaken investor confidence",
-      "url": "https://www.fastcompany.com/91661710/new-criticisms-of-colossals-de-extinction-project-havent-shaken-investor-confidence?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
-      "source": "Fast Company Tech",
-      "date": "2026-12-24T13:00:00.000Z"
-    },
-    {
-      "id": 18,
-      "title": "Here are 25 thoughtful digital gifts you can still pick up before Christmas",
-      "url": "https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026",
-      "source": "The Verge",
-      "date": "2026-12-24T13:00:00.000Z"
-    },
-    {
-      "id": 19,
-      "title": "Azure's 48% Surge Dwarfs Copilot Seat Concerns As Microsoft (NASDAQ: MSFT) Faces Its AI Payback Test",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNS0FneGJVZVlkRE1HMHFUWmNQN0V2MkJ5Yk9qalpUajhjVUNRSDQway1hZkdqT2o5SWROV1FBTEZ4U0Jwa2p6SERkMjBQdEduMVF3YTVoMm5IenNVQXFORGplWXRzLXFZZDEzWFY1MkRoWmxBMFVFazV5T0tvS1R3azdDM2VpOFdMRjlQWndCRTFCUVJPakNadDNPaU8yQ043QkgzRTdURWk3bTFXVkt6ZGtMRkxDLWlwSWJ6emlQVUw3NF9DSzVyUDljYmg0dlZwdW9lQ1dsMVlaUlBr?oc=5",
-      "source": "Microsoft AI · via www.foreignpolicyjournal.com",
-      "date": "2026-12-24T12:35:00.000Z"
-    },
-    {
-      "id": 20,
-      "title": "Meta Glasses Banned in the Netherlands",
-      "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602",
-      "source": "Hacker News",
-      "date": "2026-12-24T11:45:46.000Z"
-    },
-    {
-      "id": 21,
+      "id": 26,
       "title": "¿A qué hora se estrena la serie de &#8216;Harry Potter&#8217; en HBO?",
       "url": "https://hipertextual.com/cine-television/a-que-hora-se-estrena-la-serie-de-harry-potter-en-hbo/",
       "source": "Hipertextual",
       "date": "2026-12-24T11:00:00.000Z"
     },
     {
-      "id": 22,
-      "title": "USS Hornet Defense Tech Hackathon 2027",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSWxLaG5WakRhamgyc3dPblFnaGFYZWVsTjJKMndhTlVUcVFMM1VSaHFFLTR0Z0poZWduMFlrdUYwOVN3X2lwNV9IeXJybk81VGV2UlQ3dnN1T3R4NHNiOFl0Nk1XbWpQdTJwZTZYeF9hemV3cnhWb2x3UkVCd3lVag?oc=5",
-      "source": "Google News · Eventos tech · via Defender Media",
-      "date": "2026-12-24T10:30:04.000Z"
-    },
-    {
-      "id": 23,
+      "id": 27,
       "title": "AI is giving people an extreme case of future shock",
       "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
       "source": "MIT Technology Review",
       "date": "2026-12-24T10:00:00.000Z"
     },
     {
-      "id": 24,
+      "id": 28,
       "title": "Cohere completes merger with Germany's Aleph Alpha to grow sovereign AI capacity",
       "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOWHhkblJBbnBHYlBrdElpek9tSGJ0VHJRZ3k1S3RGa3A4MjRKcEdQU092WmxYZ2hzWHFSczI4dG95d3Y3dGU4b3AwTkxtRDl2ekVJcHk5NHBkbTJYbWxBaDhLOEM2eFRNWUJ5VVBhSjhhUXFuSks5ZjQ0V3NrSzNmeGY0V282S3pkcE5IbkM2R2h2S2F2eW11OF9XS2RCVHpjeVFnQnJ0bm9TYTV4dy1JMndYcXpydHphWGQ2WUNxTnVnOF9HbEJCeTZ2bXFLWTEyMDdkd01MLVRXMmg3ZzVjcjJ2YmpmcEhXYXJCSGtTTWlLWjVhejdrRXM4VjNBczA?oc=5",
       "source": "Cohere · via The Globe and Mail",
       "date": "2026-12-24T09:55:55.000Z"
     },
     {
-      "id": 25,
-      "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
-      "url": "https://latent.space/p/ainews-agent-oversight/",
-      "source": "Latent Space",
-      "date": "2026-12-24T08:09:05.000Z"
-    },
-    {
-      "id": 26,
-      "title": "Mistral Vibe CLI: What It Is and How to Install It (2026)",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5qS1doQUxkWTgtTDRMR1NrZVI1enhaMkl5TUg1b1RjZ3d0QWdmRFBXd29OdzZfcVBEYWVCVmpOVW1Od0VRVlBTWHV2Wk5acFRJcjhZ?oc=5",
-      "source": "Mistral AI · via Fello AI",
-      "date": "2026-12-24T07:07:36.000Z"
-    },
-    {
-      "id": 27,
+      "id": 29,
       "title": "How did Sifted’s predictions for 2026 go?",
       "url": "https://sifted.eu/articles/european-tech-predictions-for-2026-review/",
       "source": "Sifted",
       "date": "2026-12-24T05:00:55.000Z"
     },
     {
-      "id": 28,
+      "id": 30,
       "title": "(Why) Are AI Models Dishonest?",
       "url": "https://arxiv.org/abs/2612.37768",
       "source": "arXiv cs.AI",
       "date": "2026-12-24T05:00:00.000Z"
     },
     {
-      "id": 29,
+      "id": 31,
       "title": "Decision Assistants",
       "url": "https://arxiv.org/abs/2612.37771",
       "source": "arXiv cs.CL",
       "date": "2026-12-24T05:00:00.000Z"
     },
     {
-      "id": 30,
+      "id": 32,
       "title": "Skylight",
       "url": "https://www.producthunt.com/products/skylight-5",
       "source": "Product Hunt",
       "date": "2026-12-24T03:10:34.000Z"
-    },
-    {
-      "id": 31,
-      "title": "Datasette Edit (Datasette Advent Day 23)",
-      "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
-      "source": "Simon Willison",
-      "date": "2026-12-23T23:55:15.000Z"
-    },
-    {
-      "id": 32,
-      "title": "Transforming raw NMR spectra into precise molecular structures",
-      "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
-      "source": "Google Research",
-      "date": "2026-12-23T15:21:10.000Z"
     },
     {
       "id": 33,

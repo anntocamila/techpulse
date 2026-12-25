@@ -1,9 +1,9 @@
 {
-  "id": "2026-12-24-23",
-  "generatedAt": "2026-12-24T23:51:28.736Z",
-  "periodStart": "2026-12-22T23:51:28.736Z",
-  "periodEnd": "2026-12-24T23:51:28.736Z",
-  "title": "Titulares del 24 de diciembre",
+  "id": "2026-12-25-15",
+  "generatedAt": "2026-12-25T15:22:34.491Z",
+  "periodStart": "2026-12-23T15:22:34.491Z",
+  "periodEnd": "2026-12-25T15:22:34.491Z",
+  "title": "Titulares del 25 de diciembre",
   "subtitle": "220 titulares de las últimas 48 horas, agrupados por categoría y sin resumen editorial.",
   "sections": [
     {
@@ -13,39 +13,39 @@
       "summary": "Titulares recientes de ia. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
       "items": [
         {
-          "text": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+          "text": "meta-models/Muse-Glimmer-1.5-30B",
           "sources": [
             1
           ]
         },
         {
-          "text": "Trump will sign AI chip export control bill despite misgivings",
+          "text": "Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message",
           "sources": [
-            6
+            3
           ]
         },
         {
-          "text": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+          "text": "Jensen Huang and the dark side of the founder myth",
           "sources": [
-            20
+            14
           ]
         },
         {
-          "text": "AI is giving people an extreme case of future shock",
+          "text": "Tiny trackers are unlocking the lives of insects",
           "sources": [
-            27
+            19
           ]
         },
         {
-          "text": "(Why) Are AI Models Dishonest?",
+          "text": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
           "sources": [
-            30
+            22
           ]
         },
         {
-          "text": "Decision Assistants",
+          "text": "PeerEval: An Open Toolkit and Leaderboard for Ranking LLMs by Peer Review",
           "sources": [
-            31
+            23
           ]
         }
       ]
@@ -57,39 +57,39 @@
       "summary": "Titulares recientes de labs ia. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
       "items": [
         {
-          "text": "DeepSeek vs Mistral: Price, Coding and Privacy Compared",
+          "text": "Resonance, backed by Anthropic and Hg, sells £20.2M of shares",
           "sources": [
-            7
+            2
           ]
         },
         {
-          "text": "A Biologist on Collaborating with Anthropic on the Claude Conjectures",
+          "text": "Mistral Discovery AI Science Team",
           "sources": [
             12
           ]
         },
         {
-          "text": "Authors say Meta uploaded 82.7TB of pirated books while building Llama",
+          "text": "Aravind Srinivas AI brief",
           "sources": [
-            14
+            21
           ]
         },
         {
-          "text": "Perplexity says its Cryptography Engineer can tackle the post-quantum to-do list",
+          "text": "Meta employees said AI answers could drive traffic away from publishers",
           "sources": [
-            23
+            26
           ]
         },
         {
-          "text": "A $90 Billion Computing Bill Could Push OpenAI Into Its IPO",
+          "text": "NFL Week 16 predictions by Microsoft Copilot AI for every game",
           "sources": [
-            24
+            30
           ]
         },
         {
           "text": "Cohere completes merger with Germany's Aleph Alpha to grow sovereign AI capacity",
           "sources": [
-            28
+            31
           ]
         }
       ]
@@ -101,27 +101,21 @@
       "summary": "Titulares recientes de startups. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
       "items": [
         {
-          "text": "Andreessen Horowitz Reportedly Backed AI Apps That Let Users Digitally Undress Women in Photos, Watchdog Finds",
+          "text": "Neutrino-2",
           "sources": [
             25
           ]
         },
         {
-          "text": "How did Sifted’s predictions for 2026 go?",
+          "text": "Andreessen Horowitz Reportedly Backed AI Apps That Let Users Digitally Undress Women in Photos, Watchdog Finds",
           "sources": [
             29
           ]
         },
         {
-          "text": "Skylight",
+          "text": "How did Sifted’s predictions for 2026 go?",
           "sources": [
             32
-          ]
-        },
-        {
-          "text": "These 5 Charts Show How AI Dominated Venture Funding And Exits In 2026",
-          "sources": [
-            33
           ]
         }
       ]
@@ -133,39 +127,39 @@
       "summary": "Titulares recientes de negocios. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
       "items": [
         {
-          "text": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
+          "text": "El \"síndrome del corazón festivo\" existe, y justo es en Navidad donde es más probable que se sufra",
           "sources": [
-            2
+            4
           ]
         },
         {
-          "text": "In defense of OpenAI&#8217;s anti-capitalist poet AI agents",
+          "text": "&#8216;Harry Potter y la Piedra Filosofal&#8217; (★★★★☆): la serie de HBO recupera la magia a la altura de su legado",
           "sources": [
-            5
+            10
           ]
         },
         {
-          "text": "El botón de cerrar las puertas del ascensor lleva 30 años sin hacer nada en muchos edificios de Estados Unidos",
+          "text": "AI is accelerating cyberattacks. The playbook looks familiar",
           "sources": [
-            16
+            13
           ]
         },
         {
-          "text": "La IA da buenos consejos médicos… hasta que el paciente se resiste a obedecerlos: “Respeto tu decisión de quedarte en casa”",
+          "text": "This year’s most embarrassing AI oopsies",
           "sources": [
             17
           ]
         },
         {
-          "text": "The next cyberattack may target your HVAC, elevators, or worse. These 3 steps close the gap",
+          "text": "Australia, campo de ensayo de los ciberataques que vienen: supermercados en apuros, compras suspendidas y emergencia nacional",
           "sources": [
-            18
+            24
           ]
         },
         {
-          "text": "¿A qué hora se estrena la serie de &#8216;Harry Potter&#8217; en HBO?",
+          "text": "In defense of OpenAI&#8217;s anti-capitalist poet AI agents",
           "sources": [
-            26
+            27
           ]
         }
       ]
@@ -177,9 +171,9 @@
       "summary": "Titulares recientes de eventos. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
       "items": [
         {
-          "text": "The Third Mind Summit: Watch Live, Dec 26-28",
+          "text": "Miramar To Host Beyond Ai Summit 2027, Bringing Technology And Business Innovation To South Florida",
           "sources": [
-            10
+            7
           ]
         }
       ]
@@ -191,39 +185,39 @@
       "summary": "Titulares recientes de tech. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
       "items": [
         {
-          "text": "METR's Ajeya Cotra, reflecting on writing its Anthropic alignment assessment report, says the AI industry is producing risk faster than it can be assessed (Ajeya Cotra/@ajeya_cotra)",
+          "text": "Coinbase says attackers exploited a bug to steal a \"small amount\" of corporate cash, not customer funds, after an analyst flagged ~$80M in withdrawals (Helen Partz/Cointelegraph)",
           "sources": [
-            4
+            6
           ]
         },
         {
-          "text": "4 new Tesla models making their debut in 2027",
+          "text": "5 ways Apple's accessibility features have updated with iOS 27",
           "sources": [
-            8
+            9
           ]
         },
         {
-          "text": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+          "text": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
           "sources": [
             11
           ]
         },
         {
-          "text": "Dutch court bans Meta 'pervert glasses'",
+          "text": "4 Tips to Get the Most Out of Your New OLED Touchscreen MacBook Pro",
           "sources": [
-            13
+            15
           ]
         },
         {
-          "text": "Celebrate nature&#039;s wild and wacky creatures with Animal Oddballs",
+          "text": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
           "sources": [
-            19
+            18
           ]
         },
         {
-          "text": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
+          "text": "BOFH: O Christmas tree, O Christmas tree, how lethal are your branches",
           "sources": [
-            22
+            20
           ]
         }
       ]
@@ -235,27 +229,27 @@
       "summary": "Titulares recientes de comunidad. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
       "items": [
         {
-          "text": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+          "text": "This year, there have been plenty of other new and returning shows that are filled with the kind of magic and mystery that gets fantasies…",
           "sources": [
-            3
+            5
           ]
         },
         {
-          "text": "Inside the exclusive world of private torrent trackers — and the everyday people behind the piracy boom.",
+          "text": "Elon Musk's Advice on Learning Finally Made Sense to Me.",
           "sources": [
-            9
+            8
+          ]
+        },
+        {
+          "text": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+          "sources": [
+            16
           ]
         },
         {
           "text": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
           "sources": [
-            15
-          ]
-        },
-        {
-          "text": "AI Dev: Specs Don't Work",
-          "sources": [
-            21
+            28
           ]
         }
       ]
@@ -264,234 +258,227 @@
   "sources": [
     {
       "id": 1,
-      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "title": "meta-models/Muse-Glimmer-1.5-30B",
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "source": "Hugging Face · Modelos",
-      "date": "2026-12-24T23:51:29.512Z"
+      "date": "2026-12-25T15:22:35.122Z"
     },
     {
       "id": 2,
-      "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
-      "url": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
-      "source": "CNBC Tech",
-      "date": "2026-12-24T23:09:22.000Z"
+      "title": "Resonance, backed by Anthropic and Hg, sells £20.2M of shares",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTHl6cExLNlRCVTlMLURFSmZQSEFYLVNhSnJBWFBfUldHYkFBdkVRSlREZHFENkc4RG9QSXVvZEhXNXV0Q2ZnTWJOSlpoVEI4RksybVgwemhGNWc4VGxfWUd1cnpnSUJpdl83eVhUTU85THM5djdFVDY4V21JaFlhRVJVX3ZPRnVFRnJtbQ?oc=5",
+      "source": "Anthropic · via The Next Web",
+      "date": "2026-12-25T15:09:19.000Z"
     },
     {
       "id": 3,
-      "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
-      "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
-      "source": "Simon Willison",
-      "date": "2026-12-24T22:58:15.000Z"
+      "title": "Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRW1qXzlXY2RNRS1HNmVJQmt2UWhTdTVOSTZlb1NWZzB3Y1BVT2pnQkdxYWtUcG1IZDgtQ2NxT0ljbDRGV2hKZ3FZcm5OQ18wYkZvVU53LUV3cjZyUU5iYWJMUE9UeFlWMFRyalUxS3IwczRTaTV2OTZlMEhCeHVJcGlJUWJ2VW9PQzd5SGlwcU5JUktlNHMtUnloY01TVVZ3a3VDb1FwbEwwNUxielk3eVNR?oc=5",
+      "source": "Google News · IA · via The Guardian",
+      "date": "2026-12-25T15:04:00.000Z"
     },
     {
       "id": 4,
-      "title": "METR's Ajeya Cotra, reflecting on writing its Anthropic alignment assessment report, says the AI industry is producing risk faster than it can be assessed (Ajeya Cotra/@ajeya_cotra)",
-      "url": "https://www.techmeme.com/261224/p25#a261224p25",
-      "source": "Techmeme",
-      "date": "2026-12-24T22:35:01.000Z"
+      "title": "El \"síndrome del corazón festivo\" existe, y justo es en Navidad donde es más probable que se sufra",
+      "url": "https://www.xataka.com/medicina-y-salud/sindrome-corazon-festivo-existe-justo-navidad-donde-probable-que-se-sufra",
+      "source": "Xataka",
+      "date": "2026-12-25T15:00:31.000Z"
     },
     {
       "id": 5,
+      "title": "This year, there have been plenty of other new and returning shows that are filled with the kind of magic and mystery that gets fantasies…",
+      "url": "https://bsky.app/profile/theverge.com/post/3n5iue5uipe2b",
+      "source": "The Verge en Bluesky · via The Verge",
+      "date": "2026-12-25T15:00:02.020Z"
+    },
+    {
+      "id": 6,
+      "title": "Coinbase says attackers exploited a bug to steal a \"small amount\" of corporate cash, not customer funds, after an analyst flagged ~$80M in withdrawals (Helen Partz/Cointelegraph)",
+      "url": "https://www.techmeme.com/261225/p9#a261225p9",
+      "source": "Techmeme",
+      "date": "2026-12-25T14:35:00.000Z"
+    },
+    {
+      "id": 7,
+      "title": "Miramar To Host Beyond Ai Summit 2027, Bringing Technology And Business Innovation To South Florida",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbVdpTFZOOEJKcnBFWVE0alFDSEFyVktsaVdWSG1HcXJpU3NnNERDeUl6ZjRsTzVZb0NTdW00VXIxR3NfNTNnSjJUVTFwWXZLWjZUTl9JS1JsejBVZVBIbktqcE9nXzl2X2xVXzJVVnM3bjBIWVFwamVjdlJ3SUFib2JHNDFGQXhQUHZPRXRWcG84MnJCeDJremRJdFVRdEFwSFMzdUlTdGZ0cWh0SXJ2QW8zVFFWNC0zU0lwckQtTXgyMk90cUg5V0F3bGR4NUNnT2tXYV9NWWhzaXJ0?oc=5",
+      "source": "Google News · Eventos tech · via Caribbean National Weekly",
+      "date": "2026-12-25T14:12:54.000Z"
+    },
+    {
+      "id": 8,
+      "title": "Elon Musk's Advice on Learning Finally Made Sense to Me.",
+      "url": "https://dev.to/taqui/elon-musks-advice-on-learning-finally-made-sense-to-me-2hhh",
+      "source": "dev.to · IA · via Taqui",
+      "date": "2026-12-25T13:44:20.000Z"
+    },
+    {
+      "id": 9,
+      "title": "5 ways Apple's accessibility features have updated with iOS 27",
+      "url": "https://www.engadget.com/2356414/apple-accessibility-features-updated-with-ios-27/",
+      "source": "Engadget",
+      "date": "2026-12-25T13:15:00.000Z"
+    },
+    {
+      "id": 10,
+      "title": "&#8216;Harry Potter y la Piedra Filosofal&#8217; (★★★★☆): la serie de HBO recupera la magia a la altura de su legado",
+      "url": "https://hipertextual.com/cine-television/serie-harry-potter-y-la-piedra-filosofal-critica/",
+      "source": "Hipertextual",
+      "date": "2026-12-25T13:00:39.000Z"
+    },
+    {
+      "id": 11,
+      "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
+      "url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
+      "source": "The Verge",
+      "date": "2026-12-25T13:00:00.000Z"
+    },
+    {
+      "id": 12,
+      "title": "Mistral Discovery AI Science Team",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE41VjhMUjdWYVVid2VycUhYZzRWRWpMN2ZXUlFZU282SlljUURpbDZiQTJJbXItaXlidnN4WVZkWUJjMy1Ga0pvRFZjSno0cjBKYkxJc3ljRmdCQVh1M19yWWRiSE1WbkttcmlNNms5M29HLXBoNmc?oc=5",
+      "source": "Mistral AI · via App Developer Magazine",
+      "date": "2026-12-25T12:00:07.000Z"
+    },
+    {
+      "id": 13,
+      "title": "AI is accelerating cyberattacks. The playbook looks familiar",
+      "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+      "source": "CNBC Tech",
+      "date": "2026-12-25T12:00:01.000Z"
+    },
+    {
+      "id": 14,
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "source": "The Verge AI",
+      "date": "2026-12-25T12:00:00.000Z"
+    },
+    {
+      "id": 15,
+      "title": "4 Tips to Get the Most Out of Your New OLED Touchscreen MacBook Pro",
+      "url": "https://www.wired.com/story/4-tips-to-get-the-most-out-of-your-new-oled-touchscreen-macbook-pro/",
+      "source": "Wired",
+      "date": "2026-12-25T12:00:00.000Z"
+    },
+    {
+      "id": 16,
+      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+      "source": "Simon Willison",
+      "date": "2026-12-25T11:31:54.000Z"
+    },
+    {
+      "id": 17,
+      "title": "This year’s most embarrassing AI oopsies",
+      "url": "https://www.fastcompany.com/91659269/this-years-most-embarrassing-ai-oopsies?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
+      "source": "Fast Company Tech",
+      "date": "2026-12-25T11:06:00.000Z"
+    },
+    {
+      "id": 18,
+      "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
+      "url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
+      "source": "Ars Technica",
+      "date": "2026-12-25T11:00:28.000Z"
+    },
+    {
+      "id": 19,
+      "title": "Tiny trackers are unlocking the lives of insects",
+      "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+      "source": "MIT Technology Review",
+      "date": "2026-12-25T10:00:00.000Z"
+    },
+    {
+      "id": 20,
+      "title": "BOFH: O Christmas tree, O Christmas tree, how lethal are your branches",
+      "url": "https://www.theregister.com/bofh/2026/12/25/bofh-o-christmas-tree-o-christmas-tree-how-lethal-are-your-branches/5316958",
+      "source": "The Register",
+      "date": "2026-12-25T08:31:00.000Z"
+    },
+    {
+      "id": 21,
+      "title": "Aravind Srinivas AI brief",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB2eC1NZF9FLUFRckUzM3dqY0RRQlBNVFlVQWdsZG50WV9vWllGUHJmYkhfd2d1REJDTjMwa29lU1BKVnNXVFQ1MkE2bjk4Q1c0ZFJCXzhWRlRPbUJlemdvR2t1eGhUMmxtU0xpNm9n?oc=5",
+      "source": "Perplexity · via finance.biggo.com",
+      "date": "2026-12-25T07:09:06.000Z"
+    },
+    {
+      "id": 22,
+      "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
+      "url": "https://arxiv.org/abs/2612.39780",
+      "source": "arXiv cs.AI",
+      "date": "2026-12-25T05:00:00.000Z"
+    },
+    {
+      "id": 23,
+      "title": "PeerEval: An Open Toolkit and Leaderboard for Ranking LLMs by Peer Review",
+      "url": "https://arxiv.org/abs/2612.39779",
+      "source": "arXiv cs.CL",
+      "date": "2026-12-25T05:00:00.000Z"
+    },
+    {
+      "id": 24,
+      "title": "Australia, campo de ensayo de los ciberataques que vienen: supermercados en apuros, compras suspendidas y emergencia nacional",
+      "url": "https://elpais.com/tecnologia/2026-12-25/australia-campo-de-ensayo-de-los-ciberataques-que-vienen-supermercados-en-apuros-compras-suspendidas-y-emergencia-nacional.html",
+      "source": "El País Tecnología",
+      "date": "2026-12-25T04:30:01.000Z"
+    },
+    {
+      "id": 25,
+      "title": "Neutrino-2",
+      "url": "https://www.producthunt.com/products/neutrino-2",
+      "source": "Product Hunt",
+      "date": "2026-12-25T03:25:06.000Z"
+    },
+    {
+      "id": 26,
+      "title": "Meta employees said AI answers could drive traffic away from publishers",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSU9fWnhUQVA0aUZVS0tYdG1pa3o3OVZBaEpaanR6M29LdTV2UkFPTEJlUXp6b1lQUGZ3bV9Uck5vd0VhaHhMS0tQeDhJUU92WmtJUjc3aFZNdUdPUjFUdHdoYWZ3bG5mY2RIRWFCd3ZTTEVtemhBSUNFWFpTRGF0WDNxLTg2X29tRFNaVnpJbjZOa1lfMlVQXzhUbU5BeFdrV0E?oc=5",
+      "source": "Meta AI · via news.lavx.hu",
+      "date": "2026-12-25T01:45:53.000Z"
+    },
+    {
+      "id": 27,
       "title": "In defense of OpenAI&#8217;s anti-capitalist poet AI agents",
       "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
       "source": "TechCrunch",
       "date": "2026-12-24T22:32:42.000Z"
     },
     {
-      "id": 6,
-      "title": "Trump will sign AI chip export control bill despite misgivings",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQXNhRzBteUZjQi1VUUlIdTMwZFY4aU0tMDlIVzlXUnNJN3YyLWJ6Nmhkdm5OQWdEUEZOY2FuTWhJcHdzM0d1TXFjbGFEa2xwZ3pJSXFXNlJCQTlJR0tYN09hM3dJN3RqTDdZcVp5Vkt3ano5TTROdE9LQWdONExSaTJ4MVlLNC1neG9peTVaV2ZTc3dIZl92MU9DT0ZPZl9uVnpMbkJR?oc=5",
-      "source": "Google News · IA · via Fox News",
-      "date": "2026-12-24T21:44:52.000Z"
-    },
-    {
-      "id": 7,
-      "title": "DeepSeek vs Mistral: Price, Coding and Privacy Compared",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9hRmhTUlByWHFrZDNwZUpiUzRDLXg3SWdRNkZyUTdQMEgzLWVmVVBoaHlLT2RrTXY4dC1xOW83eG9PY2xXY29HMUI4b2k2MXN1emc?oc=5",
-      "source": "Mistral AI · via Fello AI",
-      "date": "2026-12-24T21:16:08.000Z"
-    },
-    {
-      "id": 8,
-      "title": "4 new Tesla models making their debut in 2027",
-      "url": "https://www.engadget.com/2356089/tesla-new-models-debut-2027/",
-      "source": "Engadget",
-      "date": "2026-12-24T21:00:00.000Z"
-    },
-    {
-      "id": 9,
-      "title": "Inside the exclusive world of private torrent trackers — and the everyday people behind the piracy boom.",
-      "url": "https://bsky.app/profile/theverge.com/post/3n5gx64mble2j",
-      "source": "The Verge en Bluesky · via The Verge",
-      "date": "2026-12-24T20:45:01.904Z"
-    },
-    {
-      "id": 10,
-      "title": "The Third Mind Summit: Watch Live, Dec 26-28",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBXYTZUUTVUVzlCOWJMZ3REa0dvZmRRSnRsclpqUzdhWlZlZnN0bTFka1BiSm9LVmFZVTlTclVBX0FsT0JHck4wQkNEcnpkSXVSMDJwV0Qzd0ZCWEZlRDBiSXAwZ0Y0aEdOMzRNTzMwRGhFazEwdmpCN2ZR?oc=5",
-      "source": "Google News · Eventos tech · via Stark Insider",
-      "date": "2026-12-24T20:04:08.000Z"
-    },
-    {
-      "id": 11,
-      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-      "url": "https://github.com/openai/codex/issues/70477",
-      "source": "Hacker News",
-      "date": "2026-12-24T20:02:13.000Z"
-    },
-    {
-      "id": 12,
-      "title": "A Biologist on Collaborating with Anthropic on the Claude Conjectures",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRU5aeUU1cFlydFViMEk1SmhCc1R0bzJOdnRoX3AtSzVvajROaVdnWlF1VFRkR0xzMmdiRmV0WTF6RFFCNWxvUkpaOHpEaS1mWkEzV1gtZnYweEp4dENWeU1YVjE4ekZydXBVeGxILU5sRndud2tpck9MZ0lYMVpyLXBOSUR2RVBUemNqZWFPcmMxZFhJXzBINXEtMA?oc=5",
-      "source": "Anthropic · via Nautilus | Science Connected",
-      "date": "2026-12-24T20:01:36.000Z"
-    },
-    {
-      "id": 13,
-      "title": "Dutch court bans Meta 'pervert glasses'",
-      "url": "https://www.theregister.com/personal-tech/2026/12/24/dutch-court-bans-meta-pervert-glasses/5318437",
-      "source": "The Register",
-      "date": "2026-12-24T19:46:48.000Z"
-    },
-    {
-      "id": 14,
-      "title": "Authors say Meta uploaded 82.7TB of pirated books while building Llama",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5qZUZwcy1KOGk5LVItTW5LNkNMZjFKWGFuU2syVFBNUmRfNEFHRF9uRmxLSGZkdENicnhfVXZ5YWpZZzJEUDBvb1RYN0R2MDlSVDBLc3QyZ2RsMzltQmsxMkVrMUY4SlUyUk44SHh6bw?oc=5",
-      "source": "Meta AI · via BetaNews",
-      "date": "2026-12-24T19:31:19.000Z"
-    },
-    {
-      "id": 15,
+      "id": 28,
       "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
       "url": "https://latent.space/p/greptile/",
       "source": "Latent Space",
       "date": "2026-12-24T19:22:22.000Z"
     },
     {
-      "id": 16,
-      "title": "El botón de cerrar las puertas del ascensor lleva 30 años sin hacer nada en muchos edificios de Estados Unidos",
-      "url": "https://www.xataka.com/historia-tecnologica/boton-cerrar-puertas-ascensor-lleva-30-anos-hacer-nada-muchos-edificios-estados-unidos",
-      "source": "Xataka",
-      "date": "2026-12-24T19:00:27.000Z"
-    },
-    {
-      "id": 17,
-      "title": "La IA da buenos consejos médicos… hasta que el paciente se resiste a obedecerlos: “Respeto tu decisión de quedarte en casa”",
-      "url": "https://elpais.com/ciencia/2026-12-24/la-ia-da-buenos-consejos-medicos-hasta-que-el-paciente-se-resiste-a-obedecerlos-respeto-tu-decision-de-quedarte-en-casa.html",
-      "source": "El País Tecnología",
-      "date": "2026-12-24T19:00:00.000Z"
-    },
-    {
-      "id": 18,
-      "title": "The next cyberattack may target your HVAC, elevators, or worse. These 3 steps close the gap",
-      "url": "https://www.fastcompany.com/91662928/next-cyberattack-may-target-your-hvac-elevators-worse-3-steps-close-gap?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
-      "source": "Fast Company Tech",
-      "date": "2026-12-24T18:45:00.000Z"
-    },
-    {
-      "id": 19,
-      "title": "Celebrate nature&#039;s wild and wacky creatures with Animal Oddballs",
-      "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
-      "source": "Ars Technica",
-      "date": "2026-12-24T18:44:38.000Z"
-    },
-    {
-      "id": 20,
-      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-      "source": "The Verge AI",
-      "date": "2026-12-24T18:00:00.000Z"
-    },
-    {
-      "id": 21,
-      "title": "AI Dev: Specs Don't Work",
-      "url": "https://dev.to/maximsaplin/ai-dev-specs-dont-work-4n5d",
-      "source": "dev.to · IA · via Maxim Saplin",
-      "date": "2026-12-24T16:12:22.000Z"
-    },
-    {
-      "id": 22,
-      "title": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
-      "url": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
-      "source": "The Verge",
-      "date": "2026-12-24T15:30:00.000Z"
-    },
-    {
-      "id": 23,
-      "title": "Perplexity says its Cryptography Engineer can tackle the post-quantum to-do list",
-      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE90NThOeTE2YjRBUHlwbXNNWHpyWUxWLWZXYXl2WUxuT2dmbzFpRmk3Q3g3bG5lY1lxRVFhUWUxMWxsZw?oc=5",
-      "source": "Perplexity · via Digg",
-      "date": "2026-12-24T13:23:21.000Z"
-    },
-    {
-      "id": 24,
-      "title": "A $90 Billion Computing Bill Could Push OpenAI Into Its IPO",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOWRucnNRS2VmeFBBN1ROeUNYRmVjTlJsLTc2QVRvQmtiRlc2WUduVFdHN1VYc0pXZHVpem9BUnZKeTB3aUhzbFhJU285Zk1CS0xGUkRJT1BYRXFyZGlsZmJLTklKWWU0cEMxTmxYdktCajlUN2E1T2owRXl4NEotVTY2VWFFNzlYNTBTcDZvWXBDYmsyMEFkMktlY1dhVng0THVhXw?oc=5",
-      "source": "Microsoft AI · via 24/7 Wall St.",
-      "date": "2026-12-24T13:13:00.000Z"
-    },
-    {
-      "id": 25,
+      "id": 29,
       "title": "Andreessen Horowitz Reportedly Backed AI Apps That Let Users Digitally Undress Women in Photos, Watchdog Finds",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdFBmQkhpSkFyUFA3MUY2dGlWaEdNdmhNcVA1eW82Q29EYVpyZE01dUFxU1VEZEJ5enZxSDhmT2dENTcza3ZBaFp3eThvTVpUQktXSnE3S1Y0NDUxY1NrdlQ4QU83Zi04ZHl0ekJBY21DWml5TDRDeGtLWThiWWlFV2lGTUdtcmh0MjZkQ3g5dUFzMWNmVzdGR0k2dw?oc=5",
       "source": "a16z · via www.techtimes.co.uk",
       "date": "2026-12-24T13:04:28.000Z"
     },
     {
-      "id": 26,
-      "title": "¿A qué hora se estrena la serie de &#8216;Harry Potter&#8217; en HBO?",
-      "url": "https://hipertextual.com/cine-television/a-que-hora-se-estrena-la-serie-de-harry-potter-en-hbo/",
-      "source": "Hipertextual",
-      "date": "2026-12-24T11:00:00.000Z"
+      "id": 30,
+      "title": "NFL Week 16 predictions by Microsoft Copilot AI for every game",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYVliMVJ0Q1piZkt4cDIzLVJzM0oweTdiRzJZQXVvVGpIV3RtQkJtRV84aHRGSGV1QS1oclhPX0RiU0tJbDdDaENMTjN1ODhMREYyWGIwQU5IWE1kSzlEREV6c19rWUFSb09KelhQZnJWblluRmNKYl9oaFBmYjNaZVg3dzRhbFBVeEdnVEdRRlBTYXBYV2JQTWFSRlEwRExORDBoNkFkUXdRRnltVy1jNlk4Zw?oc=5",
+      "source": "Microsoft AI · via USA Today",
+      "date": "2026-12-24T11:03:00.000Z"
     },
     {
-      "id": 27,
-      "title": "AI is giving people an extreme case of future shock",
-      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-      "source": "MIT Technology Review",
-      "date": "2026-12-24T10:00:00.000Z"
-    },
-    {
-      "id": 28,
+      "id": 31,
       "title": "Cohere completes merger with Germany's Aleph Alpha to grow sovereign AI capacity",
       "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOWHhkblJBbnBHYlBrdElpek9tSGJ0VHJRZ3k1S3RGa3A4MjRKcEdQU092WmxYZ2hzWHFSczI4dG95d3Y3dGU4b3AwTkxtRDl2ekVJcHk5NHBkbTJYbWxBaDhLOEM2eFRNWUJ5VVBhSjhhUXFuSks5ZjQ0V3NrSzNmeGY0V282S3pkcE5IbkM2R2h2S2F2eW11OF9XS2RCVHpjeVFnQnJ0bm9TYTV4dy1JMndYcXpydHphWGQ2WUNxTnVnOF9HbEJCeTZ2bXFLWTEyMDdkd01MLVRXMmg3ZzVjcjJ2YmpmcEhXYXJCSGtTTWlLWjVhejdrRXM4VjNBczA?oc=5",
       "source": "Cohere · via The Globe and Mail",
       "date": "2026-12-24T09:55:55.000Z"
     },
     {
-      "id": 29,
+      "id": 32,
       "title": "How did Sifted’s predictions for 2026 go?",
       "url": "https://sifted.eu/articles/european-tech-predictions-for-2026-review/",
       "source": "Sifted",
       "date": "2026-12-24T05:00:55.000Z"
-    },
-    {
-      "id": 30,
-      "title": "(Why) Are AI Models Dishonest?",
-      "url": "https://arxiv.org/abs/2612.37768",
-      "source": "arXiv cs.AI",
-      "date": "2026-12-24T05:00:00.000Z"
-    },
-    {
-      "id": 31,
-      "title": "Decision Assistants",
-      "url": "https://arxiv.org/abs/2612.37771",
-      "source": "arXiv cs.CL",
-      "date": "2026-12-24T05:00:00.000Z"
-    },
-    {
-      "id": 32,
-      "title": "Skylight",
-      "url": "https://www.producthunt.com/products/skylight-5",
-      "source": "Product Hunt",
-      "date": "2026-12-24T03:10:34.000Z"
-    },
-    {
-      "id": 33,
-      "title": "These 5 Charts Show How AI Dominated Venture Funding And Exits In 2026",
-      "url": "https://news.crunchbase.com/ai/venture-funding-startups-2026-charts-data/",
-      "source": "Crunchbase News",
-      "date": "2026-12-23T12:00:37.000Z"
     }
   ],
   "stats": {

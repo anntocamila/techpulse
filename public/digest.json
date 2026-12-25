@@ -1,10 +1,10 @@
 {
-  "id": "2026-12-25-15",
-  "generatedAt": "2026-12-25T15:22:34.491Z",
-  "periodStart": "2026-12-23T15:22:34.491Z",
-  "periodEnd": "2026-12-25T15:22:34.491Z",
+  "id": "2026-12-25-23",
+  "generatedAt": "2026-12-25T23:38:29.148Z",
+  "periodStart": "2026-12-23T23:38:29.148Z",
+  "periodEnd": "2026-12-25T23:38:29.148Z",
   "title": "Titulares del 25 de diciembre",
-  "subtitle": "220 titulares de las últimas 48 horas, agrupados por categoría y sin resumen editorial.",
+  "subtitle": "209 titulares de las últimas 48 horas, agrupados por categoría y sin resumen editorial.",
   "sections": [
     {
       "topic": "IA",
@@ -13,39 +13,39 @@
       "summary": "Titulares recientes de ia. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
       "items": [
         {
-          "text": "meta-models/Muse-Glimmer-1.5-30B",
+          "text": "zai-org/GLM-5.4",
           "sources": [
             1
           ]
         },
         {
-          "text": "Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message",
+          "text": "Faith leaders warn AI personhood would harm society",
           "sources": [
-            3
+            7
           ]
         },
         {
           "text": "Jensen Huang and the dark side of the founder myth",
           "sources": [
-            14
+            22
           ]
         },
         {
           "text": "Tiny trackers are unlocking the lives of insects",
           "sources": [
-            19
+            26
           ]
         },
         {
           "text": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
           "sources": [
-            22
+            27
           ]
         },
         {
           "text": "PeerEval: An Open Toolkit and Leaderboard for Ranking LLMs by Peer Review",
           "sources": [
-            23
+            28
           ]
         }
       ]
@@ -57,39 +57,39 @@
       "summary": "Titulares recientes de labs ia. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
       "items": [
         {
-          "text": "Resonance, backed by Anthropic and Hg, sells £20.2M of shares",
+          "text": "Microsoft wants Copilot to turn your boring PowerPoint slides into \"engaging\" videos",
           "sources": [
-            2
+            3
           ]
         },
         {
-          "text": "Mistral Discovery AI Science Team",
+          "text": "OpenAI vs. Anthropic: Which AI Model Offers Better Value?",
           "sources": [
-            12
+            5
+          ]
+        },
+        {
+          "text": "Open Model Licences: 3 of 7 Limit API Resale, Mistral at $0",
+          "sources": [
+            6
+          ]
+        },
+        {
+          "text": "Musk says xAI will rush out Grok 4.8 beta after disclosing huge new training run",
+          "sources": [
+            8
+          ]
+        },
+        {
+          "text": "Cohere completes Aleph Alpha merger, names Ilhan Scheer COO",
+          "sources": [
+            13
           ]
         },
         {
           "text": "Aravind Srinivas AI brief",
           "sources": [
-            21
-          ]
-        },
-        {
-          "text": "Meta employees said AI answers could drive traffic away from publishers",
-          "sources": [
-            26
-          ]
-        },
-        {
-          "text": "NFL Week 16 predictions by Microsoft Copilot AI for every game",
-          "sources": [
-            30
-          ]
-        },
-        {
-          "text": "Cohere completes merger with Germany's Aleph Alpha to grow sovereign AI capacity",
-          "sources": [
-            31
+            15
           ]
         }
       ]
@@ -101,15 +101,15 @@
       "summary": "Titulares recientes de startups. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
       "items": [
         {
-          "text": "Neutrino-2",
+          "text": "Andreessen Horowitz funded makers of nudify apps, a watchdog says",
           "sources": [
-            25
+            16
           ]
         },
         {
-          "text": "Andreessen Horowitz Reportedly Backed AI Apps That Let Users Digitally Undress Women in Photos, Watchdog Finds",
+          "text": "Neutrino-2",
           "sources": [
-            29
+            30
           ]
         },
         {
@@ -127,39 +127,39 @@
       "summary": "Titulares recientes de negocios. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
       "items": [
         {
-          "text": "El \"síndrome del corazón festivo\" existe, y justo es en Navidad donde es más probable que se sufra",
+          "text": "2026 was the year AI pace-quitting became a thing",
           "sources": [
-            4
+            2
+          ]
+        },
+        {
+          "text": "Cada vez somos padres más tarde y eso está teniendo un coste enorme que solemos pasar por alto: la \"abuelidad\"",
+          "sources": [
+            14
           ]
         },
         {
           "text": "&#8216;Harry Potter y la Piedra Filosofal&#8217; (★★★★☆): la serie de HBO recupera la magia a la altura de su legado",
           "sources": [
-            10
+            19
           ]
         },
         {
           "text": "AI is accelerating cyberattacks. The playbook looks familiar",
           "sources": [
-            13
+            21
           ]
         },
         {
           "text": "This year’s most embarrassing AI oopsies",
           "sources": [
-            17
+            24
           ]
         },
         {
           "text": "Australia, campo de ensayo de los ciberataques que vienen: supermercados en apuros, compras suspendidas y emergencia nacional",
           "sources": [
-            24
-          ]
-        },
-        {
-          "text": "In defense of OpenAI&#8217;s anti-capitalist poet AI agents",
-          "sources": [
-            27
+            29
           ]
         }
       ]
@@ -173,7 +173,7 @@
         {
           "text": "Miramar To Host Beyond Ai Summit 2027, Bringing Technology And Business Innovation To South Florida",
           "sources": [
-            7
+            11
           ]
         }
       ]
@@ -185,39 +185,39 @@
       "summary": "Titulares recientes de tech. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
       "items": [
         {
-          "text": "Coinbase says attackers exploited a bug to steal a \"small amount\" of corporate cash, not customer funds, after an analyst flagged ~$80M in withdrawals (Helen Partz/Cointelegraph)",
+          "text": "A researcher says Opus silently removed protein sequences from mutation SFT data while developing a protein reasoning model, apparently over biosafety concerns (Fang Wu/@wufang40615703)",
           "sources": [
-            6
+            4
           ]
         },
         {
-          "text": "5 ways Apple's accessibility features have updated with iOS 27",
+          "text": "Your next set of power tools may include Bluetooth — here's why",
           "sources": [
             9
           ]
         },
         {
+          "text": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+          "sources": [
+            10
+          ]
+        },
+        {
           "text": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
           "sources": [
-            11
+            20
           ]
         },
         {
           "text": "4 Tips to Get the Most Out of Your New OLED Touchscreen MacBook Pro",
           "sources": [
-            15
+            23
           ]
         },
         {
           "text": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
           "sources": [
-            18
-          ]
-        },
-        {
-          "text": "BOFH: O Christmas tree, O Christmas tree, how lethal are your branches",
-          "sources": [
-            20
+            25
           ]
         }
       ]
@@ -229,27 +229,27 @@
       "summary": "Titulares recientes de comunidad. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
       "items": [
         {
-          "text": "This year, there have been plenty of other new and returning shows that are filled with the kind of magic and mystery that gets fantasies…",
+          "text": "How Many Times Should an AI Agent Loop? Run Two Rounds and Stop",
           "sources": [
-            5
+            12
           ]
         },
         {
-          "text": "Elon Musk's Advice on Learning Finally Made Sense to Me.",
+          "text": "Robert Eggers has firmly established himself as the go-to director of the kind of messed-up horror that digs deep into the roots of the g…",
           "sources": [
-            8
+            17
           ]
         },
         {
-          "text": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+          "text": "Pelican brass band Christmas carols",
           "sources": [
-            16
+            18
           ]
         },
         {
           "text": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
           "sources": [
-            28
+            31
           ]
         }
       ]
@@ -258,220 +258,220 @@
   "sources": [
     {
       "id": 1,
-      "title": "meta-models/Muse-Glimmer-1.5-30B",
-      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "title": "zai-org/GLM-5.4",
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
       "source": "Hugging Face · Modelos",
-      "date": "2026-12-25T15:22:35.122Z"
+      "date": "2026-12-25T23:38:29.825Z"
     },
     {
       "id": 2,
-      "title": "Resonance, backed by Anthropic and Hg, sells £20.2M of shares",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTHl6cExLNlRCVTlMLURFSmZQSEFYLVNhSnJBWFBfUldHYkFBdkVRSlREZHFENkc4RG9QSXVvZEhXNXV0Q2ZnTWJOSlpoVEI4RksybVgwemhGNWc4VGxfWUd1cnpnSUJpdl83eVhUTU85THM5djdFVDY4V21JaFlhRVJVX3ZPRnVFRnJtbQ?oc=5",
-      "source": "Anthropic · via The Next Web",
-      "date": "2026-12-25T15:09:19.000Z"
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "source": "TechCrunch",
+      "date": "2026-12-25T23:25:29.000Z"
     },
     {
       "id": 3,
-      "title": "Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRW1qXzlXY2RNRS1HNmVJQmt2UWhTdTVOSTZlb1NWZzB3Y1BVT2pnQkdxYWtUcG1IZDgtQ2NxT0ljbDRGV2hKZ3FZcm5OQ18wYkZvVU53LUV3cjZyUU5iYWJMUE9UeFlWMFRyalUxS3IwczRTaTV2OTZlMEhCeHVJcGlJUWJ2VW9PQzd5SGlwcU5JUktlNHMtUnloY01TVVZ3a3VDb1FwbEwwNUxielk3eVNR?oc=5",
-      "source": "Google News · IA · via The Guardian",
-      "date": "2026-12-25T15:04:00.000Z"
+      "title": "Microsoft wants Copilot to turn your boring PowerPoint slides into \"engaging\" videos",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMmVGSkpKaURidE54Ui1GZmJ3TjEzNHdQR1BNaW5qdi1IRHloVFB3SDRzQjM5WmJXdHFSWXZqX3FkU1Q4anRONmFpN1NHcThFRWZvOXRIeUZGd1gtZll1Sks2c28tUWdMc21tM3ExN1BKQXJZaXpSWFEyWXZwLWhjb2hYUk1XQVF4ZUFfLXlwR0xFMXpCOWdRazl1YkdzU2JHbDRRc2s4ZE9SWVFVaGQtYw?oc=5",
+      "source": "Microsoft AI · via Neowin",
+      "date": "2026-12-25T23:18:02.000Z"
     },
     {
       "id": 4,
-      "title": "El \"síndrome del corazón festivo\" existe, y justo es en Navidad donde es más probable que se sufra",
-      "url": "https://www.xataka.com/medicina-y-salud/sindrome-corazon-festivo-existe-justo-navidad-donde-probable-que-se-sufra",
-      "source": "Xataka",
-      "date": "2026-12-25T15:00:31.000Z"
+      "title": "A researcher says Opus silently removed protein sequences from mutation SFT data while developing a protein reasoning model, apparently over biosafety concerns (Fang Wu/@wufang40615703)",
+      "url": "https://www.techmeme.com/261225/p14#a261225p14",
+      "source": "Techmeme",
+      "date": "2026-12-25T22:40:00.000Z"
     },
     {
       "id": 5,
-      "title": "This year, there have been plenty of other new and returning shows that are filled with the kind of magic and mystery that gets fantasies…",
-      "url": "https://bsky.app/profile/theverge.com/post/3n5iue5uipe2b",
-      "source": "The Verge en Bluesky · via The Verge",
-      "date": "2026-12-25T15:00:02.020Z"
+      "title": "OpenAI vs. Anthropic: Which AI Model Offers Better Value?",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSHlZdnhmODJ3NUpmU082YzdmcmZtaEhtYlZZdXNxN3R6VkFpaExEQ1BTSmJYekMtYkh0TGxmYk13NnY5X3Q5dXlCSVladG5pOWF0NFV1M3c3cGdJczJfWFBKTUo5bGxMU1cxak9YZmZUSlVJRXRQVHlHVTdEOU1aeHZzZENsRE1Lbk1hNElGNmRFeUFUNUJ2RQ?oc=5",
+      "source": "Anthropic · via CryptoRank",
+      "date": "2026-12-25T22:35:30.000Z"
     },
     {
       "id": 6,
-      "title": "Coinbase says attackers exploited a bug to steal a \"small amount\" of corporate cash, not customer funds, after an analyst flagged ~$80M in withdrawals (Helen Partz/Cointelegraph)",
-      "url": "https://www.techmeme.com/261225/p9#a261225p9",
-      "source": "Techmeme",
-      "date": "2026-12-25T14:35:00.000Z"
+      "title": "Open Model Licences: 3 of 7 Limit API Resale, Mistral at $0",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNU183Y0czWWp2ZlhJUHNNMGJnZEJ6OWFERHlzSzViMXM4Y1lJWEJNMlEtYkRKRnlKRThSRW5Qd1VETkZNX1ZzOHV4eE1KMzJQR3NlS3NRQ0FrYk4tUWRJeko1UThLYzNsWm94MHh6cUo4aFhwZzJ6S3VsbUFPYjRPM1hZM3dEWHBnZjFYNENKMS1Bd1hBMjRlMlh1aC13UQ?oc=5",
+      "source": "Mistral AI · via FourWeekMBA",
+      "date": "2026-12-25T22:26:32.000Z"
     },
     {
       "id": 7,
-      "title": "Miramar To Host Beyond Ai Summit 2027, Bringing Technology And Business Innovation To South Florida",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbVdpTFZOOEJKcnBFWVE0alFDSEFyVktsaVdWSG1HcXJpU3NnNERDeUl6ZjRsTzVZb0NTdW00VXIxR3NfNTNnSjJUVTFwWXZLWjZUTl9JS1JsejBVZVBIbktqcE9nXzl2X2xVXzJVVnM3bjBIWVFwamVjdlJ3SUFib2JHNDFGQXhQUHZPRXRWcG84MnJCeDJremRJdFVRdEFwSFMzdUlTdGZ0cWh0SXJ2QW8zVFFWNC0zU0lwckQtTXgyMk90cUg5V0F3bGR4NUNnT2tXYV9NWWhzaXJ0?oc=5",
-      "source": "Google News · Eventos tech · via Caribbean National Weekly",
-      "date": "2026-12-25T14:12:54.000Z"
+      "title": "Faith leaders warn AI personhood would harm society",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQd0VOMUtBNTVWVG5VVEhjSGNJc1NVWDBidkp0cjZFU1p5Q0ExUEpNQjl0TEtJeDh5YUFnQjZiX1RkTXlwMDFzY1A2R05CdHdYRzVUZzlGZE4zcjN3b2hreGpsZXBkeU5VRF8zelgtVy1mSlE1V3RFNXlzVmpuSXVkM2RQdXpGNGgwYlg4WE9YSGlRdlpQU3NaSnJKRnZDUk5kOW01Mw?oc=5",
+      "source": "Google News · IA · via NPR",
+      "date": "2026-12-25T22:23:20.000Z"
     },
     {
       "id": 8,
-      "title": "Elon Musk's Advice on Learning Finally Made Sense to Me.",
-      "url": "https://dev.to/taqui/elon-musks-advice-on-learning-finally-made-sense-to-me-2hhh",
-      "source": "dev.to · IA · via Taqui",
-      "date": "2026-12-25T13:44:20.000Z"
+      "title": "Musk says xAI will rush out Grok 4.8 beta after disclosing huge new training run",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQS1RHa1hwTGk1V3lzcjhFOGNZbG95RVd0VTFKbFRfaHBlSU1ndF9uQ3VQYVlwaEYwOFdGZUFmMzA1OXpQZmRtaFpQUEEwM0p5dmhjeDZxMkhVdkp5MWpRUlB1b3AxbmxWZ3h1YzBydS1rV3I0dGg5R2s5NDUxenh4TWNJTk1mTUNKNjRENkpOa3llOUdlcU43UE9yZElVbHJvRTQw?oc=5",
+      "source": "xAI · via CEO Economy",
+      "date": "2026-12-25T21:58:00.000Z"
     },
     {
       "id": 9,
-      "title": "5 ways Apple's accessibility features have updated with iOS 27",
-      "url": "https://www.engadget.com/2356414/apple-accessibility-features-updated-with-ios-27/",
+      "title": "Your next set of power tools may include Bluetooth — here's why",
+      "url": "https://www.engadget.com/2356418/why-set-power-tools-may-include-bluetooth/",
       "source": "Engadget",
-      "date": "2026-12-25T13:15:00.000Z"
+      "date": "2026-12-25T21:00:00.000Z"
     },
     {
       "id": 10,
+      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "source": "Hacker News",
+      "date": "2026-12-25T19:58:31.000Z"
+    },
+    {
+      "id": 11,
+      "title": "Miramar To Host Beyond Ai Summit 2027, Bringing Technology And Business Innovation To South Florida",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbVdpTFZOOEJKcnBFWVE0alFDSEFyVktsaVdWSG1HcXJpU3NnNERDeUl6ZjRsTzVZb0NTdW00VXIxR3NfNTNnSjJUVTFwWXZLWjZUTl9JS1JsejBVZVBIbktqcE9nXzl2X2xVXzJVVnM3bjBIWVFwamVjdlJ3SUFib2JHNDFGQXhQUHZPRXRWcG84MnJCeDJremRJdFVRdEFwSFMzdUlTdGZ0cWh0SXJ2QW8zVFFWNC0zU0lwckQtTXgyMk90cUg5V0F3bGR4NUNnT2tXYV9NWWhzaXJ0?oc=5",
+      "source": "Google News · Eventos tech · via Caribbean National Weekly",
+      "date": "2026-12-25T19:53:11.000Z"
+    },
+    {
+      "id": 12,
+      "title": "How Many Times Should an AI Agent Loop? Run Two Rounds and Stop",
+      "url": "https://dev.to/gde/how-many-times-should-an-ai-agent-loop-run-two-rounds-and-stop-5bb4",
+      "source": "dev.to · IA · via xbill",
+      "date": "2026-12-25T19:40:55.000Z"
+    },
+    {
+      "id": 13,
+      "title": "Cohere completes Aleph Alpha merger, names Ilhan Scheer COO",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQT0NpX0JsTG1uMUw4S0FDblJtVGV0QzFidHJWU3ZqNS10aGNBRXJwY2o4Z3AyOElRcV9hYkQ3a3pueldhUTcwUzdYTTNfcVhPUkZ6NVBRa0NQVDJ6Yy1JS2o0T2NMR2tPSTZsUUpGcjdpOWktRW9LUk9qUUlxdVJhUWZQM0s4Zw?oc=5",
+      "source": "Cohere · via MLQ.ai",
+      "date": "2026-12-25T19:16:35.000Z"
+    },
+    {
+      "id": 14,
+      "title": "Cada vez somos padres más tarde y eso está teniendo un coste enorme que solemos pasar por alto: la \"abuelidad\"",
+      "url": "https://www.xataka.com/magnet/cada-vez-somos-padres-tarde-eso-esta-teniendo-coste-enorme-que-solemos-pasar-alto-abuelidad",
+      "source": "Xataka",
+      "date": "2026-12-25T19:00:26.000Z"
+    },
+    {
+      "id": 15,
+      "title": "Aravind Srinivas AI brief",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB2eC1NZF9FLUFRckUzM3dqY0RRQlBNVFlVQWdsZG50WV9vWllGUHJmYkhfd2d1REJDTjMwa29lU1BKVnNXVFQ1MkE2bjk4Q1c0ZFJCXzhWRlRPbUJlemdvR2t1eGhUMmxtU0xpNm9n?oc=5",
+      "source": "Perplexity · via finance.biggo.com",
+      "date": "2026-12-25T17:58:04.000Z"
+    },
+    {
+      "id": 16,
+      "title": "Andreessen Horowitz funded makers of nudify apps, a watchdog says",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObEhPUWttQ0YxN0ZwcEVNUl91RXUzaDVvSEFZUjBmTmNZQ2ltU3pSTS1LXzIzQXEtX21DZVNUZWZzbmdmSUdfRmVaV1ZSUkNiZW9XQkRvWkFsalZJRVNaOFN2R21tZGlhbHVVRnFzZGRkRGVSQUl1cGJFVk9Ka2IzT0I5V2M5Z1Z4QXc?oc=5",
+      "source": "a16z · via The Next Web",
+      "date": "2026-12-25T17:47:19.000Z"
+    },
+    {
+      "id": 17,
+      "title": "Robert Eggers has firmly established himself as the go-to director of the kind of messed-up horror that digs deep into the roots of the g…",
+      "url": "https://bsky.app/profile/theverge.com/post/3n5j46gwacb2b",
+      "source": "The Verge en Bluesky · via The Verge",
+      "date": "2026-12-25T17:20:00.859Z"
+    },
+    {
+      "id": 18,
+      "title": "Pelican brass band Christmas carols",
+      "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+      "source": "Simon Willison",
+      "date": "2026-12-25T15:45:33.000Z"
+    },
+    {
+      "id": 19,
       "title": "&#8216;Harry Potter y la Piedra Filosofal&#8217; (★★★★☆): la serie de HBO recupera la magia a la altura de su legado",
       "url": "https://hipertextual.com/cine-television/serie-harry-potter-y-la-piedra-filosofal-critica/",
       "source": "Hipertextual",
       "date": "2026-12-25T13:00:39.000Z"
     },
     {
-      "id": 11,
+      "id": 20,
       "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
       "url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
       "source": "The Verge",
       "date": "2026-12-25T13:00:00.000Z"
     },
     {
-      "id": 12,
-      "title": "Mistral Discovery AI Science Team",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE41VjhMUjdWYVVid2VycUhYZzRWRWpMN2ZXUlFZU282SlljUURpbDZiQTJJbXItaXlidnN4WVZkWUJjMy1Ga0pvRFZjSno0cjBKYkxJc3ljRmdCQVh1M19yWWRiSE1WbkttcmlNNms5M29HLXBoNmc?oc=5",
-      "source": "Mistral AI · via App Developer Magazine",
-      "date": "2026-12-25T12:00:07.000Z"
-    },
-    {
-      "id": 13,
+      "id": 21,
       "title": "AI is accelerating cyberattacks. The playbook looks familiar",
       "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
       "source": "CNBC Tech",
       "date": "2026-12-25T12:00:01.000Z"
     },
     {
-      "id": 14,
+      "id": 22,
       "title": "Jensen Huang and the dark side of the founder myth",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
       "source": "The Verge AI",
       "date": "2026-12-25T12:00:00.000Z"
     },
     {
-      "id": 15,
+      "id": 23,
       "title": "4 Tips to Get the Most Out of Your New OLED Touchscreen MacBook Pro",
       "url": "https://www.wired.com/story/4-tips-to-get-the-most-out-of-your-new-oled-touchscreen-macbook-pro/",
       "source": "Wired",
       "date": "2026-12-25T12:00:00.000Z"
     },
     {
-      "id": 16,
-      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
-      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
-      "source": "Simon Willison",
-      "date": "2026-12-25T11:31:54.000Z"
-    },
-    {
-      "id": 17,
+      "id": 24,
       "title": "This year’s most embarrassing AI oopsies",
       "url": "https://www.fastcompany.com/91659269/this-years-most-embarrassing-ai-oopsies?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
       "source": "Fast Company Tech",
       "date": "2026-12-25T11:06:00.000Z"
     },
     {
-      "id": 18,
+      "id": 25,
       "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
       "url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
       "source": "Ars Technica",
       "date": "2026-12-25T11:00:28.000Z"
     },
     {
-      "id": 19,
+      "id": 26,
       "title": "Tiny trackers are unlocking the lives of insects",
       "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
       "source": "MIT Technology Review",
       "date": "2026-12-25T10:00:00.000Z"
     },
     {
-      "id": 20,
-      "title": "BOFH: O Christmas tree, O Christmas tree, how lethal are your branches",
-      "url": "https://www.theregister.com/bofh/2026/12/25/bofh-o-christmas-tree-o-christmas-tree-how-lethal-are-your-branches/5316958",
-      "source": "The Register",
-      "date": "2026-12-25T08:31:00.000Z"
-    },
-    {
-      "id": 21,
-      "title": "Aravind Srinivas AI brief",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB2eC1NZF9FLUFRckUzM3dqY0RRQlBNVFlVQWdsZG50WV9vWllGUHJmYkhfd2d1REJDTjMwa29lU1BKVnNXVFQ1MkE2bjk4Q1c0ZFJCXzhWRlRPbUJlemdvR2t1eGhUMmxtU0xpNm9n?oc=5",
-      "source": "Perplexity · via finance.biggo.com",
-      "date": "2026-12-25T07:09:06.000Z"
-    },
-    {
-      "id": 22,
+      "id": 27,
       "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
       "url": "https://arxiv.org/abs/2612.39780",
       "source": "arXiv cs.AI",
       "date": "2026-12-25T05:00:00.000Z"
     },
     {
-      "id": 23,
+      "id": 28,
       "title": "PeerEval: An Open Toolkit and Leaderboard for Ranking LLMs by Peer Review",
       "url": "https://arxiv.org/abs/2612.39779",
       "source": "arXiv cs.CL",
       "date": "2026-12-25T05:00:00.000Z"
     },
     {
-      "id": 24,
+      "id": 29,
       "title": "Australia, campo de ensayo de los ciberataques que vienen: supermercados en apuros, compras suspendidas y emergencia nacional",
       "url": "https://elpais.com/tecnologia/2026-12-25/australia-campo-de-ensayo-de-los-ciberataques-que-vienen-supermercados-en-apuros-compras-suspendidas-y-emergencia-nacional.html",
       "source": "El País Tecnología",
       "date": "2026-12-25T04:30:01.000Z"
     },
     {
-      "id": 25,
+      "id": 30,
       "title": "Neutrino-2",
       "url": "https://www.producthunt.com/products/neutrino-2",
       "source": "Product Hunt",
       "date": "2026-12-25T03:25:06.000Z"
     },
     {
-      "id": 26,
-      "title": "Meta employees said AI answers could drive traffic away from publishers",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSU9fWnhUQVA0aUZVS0tYdG1pa3o3OVZBaEpaanR6M29LdTV2UkFPTEJlUXp6b1lQUGZ3bV9Uck5vd0VhaHhMS0tQeDhJUU92WmtJUjc3aFZNdUdPUjFUdHdoYWZ3bG5mY2RIRWFCd3ZTTEVtemhBSUNFWFpTRGF0WDNxLTg2X29tRFNaVnpJbjZOa1lfMlVQXzhUbU5BeFdrV0E?oc=5",
-      "source": "Meta AI · via news.lavx.hu",
-      "date": "2026-12-25T01:45:53.000Z"
-    },
-    {
-      "id": 27,
-      "title": "In defense of OpenAI&#8217;s anti-capitalist poet AI agents",
-      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-      "source": "TechCrunch",
-      "date": "2026-12-24T22:32:42.000Z"
-    },
-    {
-      "id": 28,
+      "id": 31,
       "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
       "url": "https://latent.space/p/greptile/",
       "source": "Latent Space",
       "date": "2026-12-24T19:22:22.000Z"
-    },
-    {
-      "id": 29,
-      "title": "Andreessen Horowitz Reportedly Backed AI Apps That Let Users Digitally Undress Women in Photos, Watchdog Finds",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdFBmQkhpSkFyUFA3MUY2dGlWaEdNdmhNcVA1eW82Q29EYVpyZE01dUFxU1VEZEJ5enZxSDhmT2dENTcza3ZBaFp3eThvTVpUQktXSnE3S1Y0NDUxY1NrdlQ4QU83Zi04ZHl0ekJBY21DWml5TDRDeGtLWThiWWlFV2lGTUdtcmh0MjZkQ3g5dUFzMWNmVzdGR0k2dw?oc=5",
-      "source": "a16z · via www.techtimes.co.uk",
-      "date": "2026-12-24T13:04:28.000Z"
-    },
-    {
-      "id": 30,
-      "title": "NFL Week 16 predictions by Microsoft Copilot AI for every game",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYVliMVJ0Q1piZkt4cDIzLVJzM0oweTdiRzJZQXVvVGpIV3RtQkJtRV84aHRGSGV1QS1oclhPX0RiU0tJbDdDaENMTjN1ODhMREYyWGIwQU5IWE1kSzlEREV6c19rWUFSb09KelhQZnJWblluRmNKYl9oaFBmYjNaZVg3dzRhbFBVeEdnVEdRRlBTYXBYV2JQTWFSRlEwRExORDBoNkFkUXdRRnltVy1jNlk4Zw?oc=5",
-      "source": "Microsoft AI · via USA Today",
-      "date": "2026-12-24T11:03:00.000Z"
-    },
-    {
-      "id": 31,
-      "title": "Cohere completes merger with Germany's Aleph Alpha to grow sovereign AI capacity",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOWHhkblJBbnBHYlBrdElpek9tSGJ0VHJRZ3k1S3RGa3A4MjRKcEdQU092WmxYZ2hzWHFSczI4dG95d3Y3dGU4b3AwTkxtRDl2ekVJcHk5NHBkbTJYbWxBaDhLOEM2eFRNWUJ5VVBhSjhhUXFuSks5ZjQ0V3NrSzNmeGY0V282S3pkcE5IbkM2R2h2S2F2eW11OF9XS2RCVHpjeVFnQnJ0bm9TYTV4dy1JMndYcXpydHphWGQ2WUNxTnVnOF9HbEJCeTZ2bXFLWTEyMDdkd01MLVRXMmg3ZzVjcjJ2YmpmcEhXYXJCSGtTTWlLWjVhejdrRXM4VjNBczA?oc=5",
-      "source": "Cohere · via The Globe and Mail",
-      "date": "2026-12-24T09:55:55.000Z"
     },
     {
       "id": 32,
@@ -482,7 +482,7 @@
     }
   ],
   "stats": {
-    "posts": 220,
+    "posts": 209,
     "sourcesOk": 63,
     "sourcesFailed": 0
   },

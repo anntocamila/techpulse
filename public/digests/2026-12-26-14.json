@@ -1,0 +1,464 @@
+{
+  "id": "2026-12-26-14",
+  "generatedAt": "2026-12-26T14:35:49.121Z",
+  "periodStart": "2026-12-24T14:35:49.121Z",
+  "periodEnd": "2026-12-26T14:35:49.121Z",
+  "title": "Titulares del 26 de diciembre",
+  "subtitle": "166 titulares de las últimas 48 horas, agrupados por categoría y sin resumen editorial.",
+  "sections": [
+    {
+      "topic": "IA",
+      "emoji": "🤖",
+      "category": "ai",
+      "summary": "Titulares recientes de ia. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "Qwen/Qwen4-35B-A3B",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "text": "What is the singularity? AI leaders say it may have already begun",
+          "sources": [
+            6
+          ]
+        },
+        {
+          "text": "Jensen Huang and the dark side of the founder myth",
+          "sources": [
+            26
+          ]
+        },
+        {
+          "text": "Tiny trackers are unlocking the lives of insects",
+          "sources": [
+            27
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Labs IA",
+      "emoji": "🧪",
+      "category": "labs",
+      "summary": "Titulares recientes de labs ia. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "Anthropic is developing Playable pages for Claude",
+          "sources": [
+            7
+          ]
+        },
+        {
+          "text": "Perplexity Predicts Bitcoin Bull Run to $150,000",
+          "sources": [
+            12
+          ]
+        },
+        {
+          "text": "Mistral 5 Nano jumps 11 points in coding agent test after Vibe update",
+          "sources": [
+            14
+          ]
+        },
+        {
+          "text": "Isle of Man Government Adds SharePoint and Copilot While Retaining Local Servers; Microsoft Reliance Questioned",
+          "sources": [
+            17
+          ]
+        },
+        {
+          "text": "Cohere completes Aleph Alpha merger, names Ilhan Scheer COO",
+          "sources": [
+            23
+          ]
+        },
+        {
+          "text": "Meta employees said AI answers could drive traffic away from publishers",
+          "sources": [
+            29
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Startups",
+      "emoji": "🚀",
+      "category": "startups",
+      "summary": "Titulares recientes de startups. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "A watchdog says Andreessen Horowitz keeps funding \"nudify\" apps and sexual chatbots",
+          "sources": [
+            3
+          ]
+        },
+        {
+          "text": "A look back at the European unicorns of 2026",
+          "sources": [
+            19
+          ]
+        },
+        {
+          "text": "Google Stitch Skills",
+          "sources": [
+            22
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Negocios",
+      "emoji": "💼",
+      "category": "business",
+      "summary": "Titulares recientes de negocios. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "La NASA puso en pausa su estación lunar y Europa se ha cansado de esperar: la ESA han cancelado uno de sus módulos y reubicará lo que ya se había construido",
+          "sources": [
+            4
+          ]
+        },
+        {
+          "text": "Got a new Apple Mac for Christmas? Try these 6 apps and games, which conjure cute cats, hungry zombies, ’90s rock, and freshly fallen snow",
+          "sources": [
+            13
+          ]
+        },
+        {
+          "text": "2026 was the year AI pace-quitting became a thing",
+          "sources": [
+            20
+          ]
+        },
+        {
+          "text": "&#8216;Harry Potter y la Piedra Filosofal&#8217; (★★★★☆): la serie de HBO recupera la magia a la altura de su legado",
+          "sources": [
+            24
+          ]
+        },
+        {
+          "text": "AI is accelerating cyberattacks. The playbook looks familiar",
+          "sources": [
+            25
+          ]
+        },
+        {
+          "text": "Australia, campo de ensayo de los ciberataques que vienen: supermercados en apuros, compras suspendidas y emergencia nacional",
+          "sources": [
+            28
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Eventos",
+      "emoji": "📅",
+      "category": "events",
+      "summary": "Titulares recientes de eventos. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "Butler Tech students, teachers, officials featured at national career education conference",
+          "sources": [
+            15
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Tech",
+      "emoji": "💻",
+      "category": "tech",
+      "summary": "Titulares recientes de tech. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "7 types of home appliances you can power with a 3000 watt-hour solar generator",
+          "sources": [
+            2
+          ]
+        },
+        {
+          "text": "One company says Congress just gave it a green light for deep-sea mining",
+          "sources": [
+            9
+          ]
+        },
+        {
+          "text": "An interview with LSE philosopher Jonathan Birch, whose review led the UK to recognize lobsters as sentient, on AI sentience, AI companies' secrecy, and more (Parmy Olson/Bloomberg)",
+          "sources": [
+            10
+          ]
+        },
+        {
+          "text": "Do You Need the Apple Pencil for Your iPhone Duo?",
+          "sources": [
+            11
+          ]
+        },
+        {
+          "text": "If you must vibe code, here are some projects we'd like to see",
+          "sources": [
+            16
+          ]
+        },
+        {
+          "text": "End of an Era",
+          "sources": [
+            21
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Comunidad",
+      "emoji": "💬",
+      "category": "community",
+      "summary": "Titulares recientes de comunidad. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "Whether all of us are flipping and folding our phones this way and that 10 years from now, or slab phones are all that anyone uses, we’ll…",
+          "sources": [
+            5
+          ]
+        },
+        {
+          "text": "My coding agent knew its code was wrong. It just didn't tell me ;)",
+          "sources": [
+            8
+          ]
+        },
+        {
+          "text": "Quoting Sholto Douglas, Anthropic",
+          "sources": [
+            18
+          ]
+        },
+        {
+          "text": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+          "sources": [
+            30
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Qwen/Qwen4-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "source": "Hugging Face · Modelos",
+      "date": "2026-12-26T14:35:49.882Z"
+    },
+    {
+      "id": 2,
+      "title": "7 types of home appliances you can power with a 3000 watt-hour solar generator",
+      "url": "https://www.engadget.com/2352519/home-appliances-can-power-with-3000-wh-solar-generator/",
+      "source": "Engadget",
+      "date": "2026-12-26T14:15:00.000Z"
+    },
+    {
+      "id": 3,
+      "title": "A watchdog says Andreessen Horowitz keeps funding \"nudify\" apps and sexual chatbots",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPLWZjc3M4Yk9ESVBiUGJRUGZVV3djcWszak1xREhiZDZXdnVFWGRzOXpHdURjaWV5Nk82endpRF9PNDZQWEVpTGdOOUp1N2J6LWpXdkR6ZXZzUWhkNmhhS25IRUV1TU5idnl3NUFQN1BHejFmNnpydlNPNnpBSTdkMWRoOWFtZ2NaRDlqcXVBZE4taUJ3YXZnSVl0RUJPcTlGTGg0dmZB?oc=5",
+      "source": "a16z · via TechSpot",
+      "date": "2026-12-26T14:05:00.000Z"
+    },
+    {
+      "id": 4,
+      "title": "La NASA puso en pausa su estación lunar y Europa se ha cansado de esperar: la ESA han cancelado uno de sus módulos y reubicará lo que ya se había construido",
+      "url": "https://www.xataka.com/espacio/nasa-puso-pausa-su-estacion-lunar-europa-se-ha-cansado-esperar-esa-han-cancelado-uno-sus-modulos-reubicara-que-se-habia-construido",
+      "source": "Xataka",
+      "date": "2026-12-26T14:00:29.000Z"
+    },
+    {
+      "id": 5,
+      "title": "Whether all of us are flipping and folding our phones this way and that 10 years from now, or slab phones are all that anyone uses, we’ll…",
+      "url": "https://bsky.app/profile/theverge.com/post/3n5lbhsuei72r",
+      "source": "The Verge en Bluesky · via The Verge",
+      "date": "2026-12-26T14:00:02.889Z"
+    },
+    {
+      "id": 6,
+      "title": "What is the singularity? AI leaders say it may have already begun",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQWxMM1FjSE1YNzJWckJwYkkwREpobDh3anNoS1RkaW1xRU1CdlV2bHl4NFhXeUlSZXRjSU9OQXlid1NJTFlSamlSZEstX3V4ZjhYWi1RS1BVWGpSVFhUT1hqeFdacmVUWEpPWF81MUE0cHU3djRxV1o1cDBMYkVEeUpySTdJQ0dCbDdrV2FHZ0FhdmFtSTN1aTZacmU1MU1HSlkydkNRaFd2UUUzNm1TWHJmREtVb1JOWGxvRQ?oc=5",
+      "source": "Google News · IA · via New Hampshire Union Leader",
+      "date": "2026-12-26T14:00:00.000Z"
+    },
+    {
+      "id": 7,
+      "title": "Anthropic is developing Playable pages for Claude",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbXNRaEpUU19zMXlUSTgwdWVabkV2bmVzNU9yeGhxQkExbmczbHBwUmszN0M2VDdXSWZpYTZZbzhsWmczRFNTNGV3RGdlTWZHNmliZExYeHJkQ0hyc1VlR2FUc1l4SFNUeHBHdEhNOVhCbFQyTHhxWHBYZFNaeXRIZTBrTHlfQWF4?oc=5",
+      "source": "Anthropic · via TestingCatalog AI News",
+      "date": "2026-12-26T13:34:36.000Z"
+    },
+    {
+      "id": 8,
+      "title": "My coding agent knew its code was wrong. It just didn't tell me ;)",
+      "url": "https://dev.to/daniel_ng/my-coding-agent-knew-its-code-was-wrong-it-just-didnt-tell-me--2j7d",
+      "source": "dev.to · IA · via daniel",
+      "date": "2026-12-26T13:17:11.000Z"
+    },
+    {
+      "id": 9,
+      "title": "One company says Congress just gave it a green light for deep-sea mining",
+      "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+      "source": "The Verge",
+      "date": "2026-12-26T13:00:00.000Z"
+    },
+    {
+      "id": 10,
+      "title": "An interview with LSE philosopher Jonathan Birch, whose review led the UK to recognize lobsters as sentient, on AI sentience, AI companies' secrecy, and more (Parmy Olson/Bloomberg)",
+      "url": "https://www.techmeme.com/261226/p6#a261226p6",
+      "source": "Techmeme",
+      "date": "2026-12-26T12:30:16.000Z"
+    },
+    {
+      "id": 11,
+      "title": "Do You Need the Apple Pencil for Your iPhone Duo?",
+      "url": "https://www.wired.com/story/do-you-need-the-apple-pencil-for-your-iphone-duo/",
+      "source": "Wired",
+      "date": "2026-12-26T12:00:00.000Z"
+    },
+    {
+      "id": 12,
+      "title": "Perplexity Predicts Bitcoin Bull Run to $150,000",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYzhHbURfRWNhaG9PaDhoTmRqUEVCSUZpRE4tbkdVVDBjdmQyTm5lQlJ4SHNKYjVveGF2ZnlndTZHZGN5X3ZBVHVEZ0ZWbzFYQ1JEbkkwX2dyNkhHbktJYTBJRHQ3dU1DZWcyZTRpZ3FlLVYwV2w0aW5HR1JHTlVEV3JhUlRDSjNCcmtB?oc=5",
+      "source": "Perplexity · via Cryptonews",
+      "date": "2026-12-26T10:33:04.000Z"
+    },
+    {
+      "id": 13,
+      "title": "Got a new Apple Mac for Christmas? Try these 6 apps and games, which conjure cute cats, hungry zombies, ’90s rock, and freshly fallen snow",
+      "url": "https://www.fastcompany.com/91647278/got-a-new-apple-mac-for-christmas-try-these-6-apps-and-games-which-conjure-cute-cats-hungry-zombies-90s-rock-and-freshly-fallen-snow?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
+      "source": "Fast Company Tech",
+      "date": "2026-12-26T10:00:00.000Z"
+    },
+    {
+      "id": 14,
+      "title": "Mistral 5 Nano jumps 11 points in coding agent test after Vibe update",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVTh1VVdsLWJIVWdvX1hJNTVfZEZOZjlqY2dIekRTRXFtcHVEN0dHWTBrWEdoYlAxOU9LR05TTE54WDVhZ0x6OURIZkl1MmU0eVNJQ1NXWTJOUVJ1b1QwaHlSdzFCbFJvdUZwa1IyQnRMUUZxWDRMODFWU0xHYnlqRHIzUVJhNnYxQjFQSWhEVEwzc3R2ODlQWmdn?oc=5",
+      "source": "Mistral AI · via The Decoder",
+      "date": "2026-12-26T09:34:13.000Z"
+    },
+    {
+      "id": 15,
+      "title": "Butler Tech students, teachers, officials featured at national career education conference",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPamtxc19IbFhsRFFqSnJnY3JpeDJrS3hpWGhVY2JHbWpxaUlMQjhxR3ZFUnJZQWJWVGJaMTVKM19UbWdZa2JBM3R5Slo0aUQxejZWSHpRZ2p4ZXp5ZG0yUGVrTGw3dzhoVGxaWXR0a0o0aVE4NUYzM1lUb3FhdmFuLVIwQjQ1N28zWEdzakdFVVpvSWxFUDZqMzBIV0h0dEt3eXNYU2p2akJiYVRhbzZnR0ZsWDhhbWpLbGJCWHV2SjZUVUVWV2psN0pCblA5WXVvZHQ2MU9WakMwUVgzTmRlUjNlR1N3TmtUcFdmSWJqMDZySzdrVjE5TndEaWR4MTNScU44?oc=5",
+      "source": "Google News · Eventos tech · via Journal-News.com",
+      "date": "2026-12-26T09:00:00.000Z"
+    },
+    {
+      "id": 16,
+      "title": "If you must vibe code, here are some projects we'd like to see",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/26/an-amiga-workbench-like-desktop-for-linux-would-be-great-fun-and-other-cool-llm-ideas/5308528",
+      "source": "The Register",
+      "date": "2026-12-26T08:32:00.000Z"
+    },
+    {
+      "id": 17,
+      "title": "Isle of Man Government Adds SharePoint and Copilot While Retaining Local Servers; Microsoft Reliance Questioned",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNS0gxdFRndzhfbFRRemQxQlBRejg2dXFON21UZ0NIOERIYWxndlZDSk96bW9iczZCdWdmUVVJNXZXMWlRa0hlTkV3S3BFZWNZYXZyWmEwMU1tLXd0ZEtZekVkLUtWYWhDT0tMRjhvWnNaYXNnQmV6Z3JjYUF4Y1loZDJGWjRCRHg4QV9JSlp6ZDc5a0g4UFpqdGYtX0I4d2wwR3NVYWJkMzk3UXFiZjBNdDhSSUZwTWsyWXh3VjNvaFZCSXJRS2JtY1NuR1BhQ0d6cjJhUzRZNlczbE5wMW9OQ1R3?oc=5",
+      "source": "Microsoft AI · via Windows Forum",
+      "date": "2026-12-26T06:13:52.000Z"
+    },
+    {
+      "id": 18,
+      "title": "Quoting Sholto Douglas, Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+      "source": "Simon Willison",
+      "date": "2026-12-26T05:10:47.000Z"
+    },
+    {
+      "id": 19,
+      "title": "A look back at the European unicorns of 2026",
+      "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
+      "source": "TechCrunch Startups",
+      "date": "2026-12-25T23:45:00.000Z"
+    },
+    {
+      "id": 20,
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "source": "TechCrunch",
+      "date": "2026-12-25T23:25:29.000Z"
+    },
+    {
+      "id": 21,
+      "title": "End of an Era",
+      "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+      "source": "Hacker News",
+      "date": "2026-12-25T21:29:57.000Z"
+    },
+    {
+      "id": 22,
+      "title": "Google Stitch Skills",
+      "url": "https://www.producthunt.com/products/stitch-by-google",
+      "source": "Product Hunt",
+      "date": "2026-12-25T19:48:52.000Z"
+    },
+    {
+      "id": 23,
+      "title": "Cohere completes Aleph Alpha merger, names Ilhan Scheer COO",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQT0NpX0JsTG1uMUw4S0FDblJtVGV0QzFidHJWU3ZqNS10aGNBRXJwY2o4Z3AyOElRcV9hYkQ3a3pueldhUTcwUzdYTTNfcVhPUkZ6NVBRa0NQVDJ6Yy1JS2o0T2NMR2tPSTZsUUpGcjdpOWktRW9LUk9qUUlxdVJhUWZQM0s4Zw?oc=5",
+      "source": "Cohere · via MLQ.ai",
+      "date": "2026-12-25T19:24:26.000Z"
+    },
+    {
+      "id": 24,
+      "title": "&#8216;Harry Potter y la Piedra Filosofal&#8217; (★★★★☆): la serie de HBO recupera la magia a la altura de su legado",
+      "url": "https://hipertextual.com/cine-television/serie-harry-potter-y-la-piedra-filosofal-critica/",
+      "source": "Hipertextual",
+      "date": "2026-12-25T13:00:39.000Z"
+    },
+    {
+      "id": 25,
+      "title": "AI is accelerating cyberattacks. The playbook looks familiar",
+      "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+      "source": "CNBC Tech",
+      "date": "2026-12-25T12:00:01.000Z"
+    },
+    {
+      "id": 26,
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "source": "The Verge AI",
+      "date": "2026-12-25T12:00:00.000Z"
+    },
+    {
+      "id": 27,
+      "title": "Tiny trackers are unlocking the lives of insects",
+      "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+      "source": "MIT Technology Review",
+      "date": "2026-12-25T10:00:00.000Z"
+    },
+    {
+      "id": 28,
+      "title": "Australia, campo de ensayo de los ciberataques que vienen: supermercados en apuros, compras suspendidas y emergencia nacional",
+      "url": "https://elpais.com/tecnologia/2026-12-25/australia-campo-de-ensayo-de-los-ciberataques-que-vienen-supermercados-en-apuros-compras-suspendidas-y-emergencia-nacional.html",
+      "source": "El País Tecnología",
+      "date": "2026-12-25T04:30:01.000Z"
+    },
+    {
+      "id": 29,
+      "title": "Meta employees said AI answers could drive traffic away from publishers",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSU9fWnhUQVA0aUZVS0tYdG1pa3o3OVZBaEpaanR6M29LdTV2UkFPTEJlUXp6b1lQUGZ3bV9Uck5vd0VhaHhMS0tQeDhJUU92WmtJUjc3aFZNdUdPUjFUdHdoYWZ3bG5mY2RIRWFCd3ZTTEVtemhBSUNFWFpTRGF0WDNxLTg2X29tRFNaVnpJbjZOa1lfMlVQXzhUbU5BeFdrV0E?oc=5",
+      "source": "Meta AI · via news.lavx.hu",
+      "date": "2026-12-25T01:45:53.000Z"
+    },
+    {
+      "id": 30,
+      "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+      "url": "https://latent.space/p/greptile/",
+      "source": "Latent Space",
+      "date": "2026-12-24T19:22:22.000Z"
+    }
+  ],
+  "stats": {
+    "posts": 166,
+    "sourcesOk": 61,
+    "sourcesFailed": 2
+  },
+  "generator": "headlines"
+}

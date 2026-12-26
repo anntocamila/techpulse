@@ -1,0 +1,451 @@
+{
+  "id": "2026-12-26-23",
+  "generatedAt": "2026-12-26T23:15:34.980Z",
+  "periodStart": "2026-12-24T23:15:34.980Z",
+  "periodEnd": "2026-12-26T23:15:34.980Z",
+  "title": "Titulares del 26 de diciembre",
+  "subtitle": "145 titulares de las últimas 48 horas, agrupados por categoría y sin resumen editorial.",
+  "sections": [
+    {
+      "topic": "IA",
+      "emoji": "🤖",
+      "category": "ai",
+      "summary": "Titulares recientes de ia. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "meta-models/Muse-Glimmer-1.5-30B",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "text": "If AI is so good, why is no one using it? | Eduardo Porter",
+          "sources": [
+            14
+          ]
+        },
+        {
+          "text": "Jensen Huang and the dark side of the founder myth",
+          "sources": [
+            27
+          ]
+        },
+        {
+          "text": "Tiny trackers are unlocking the lives of insects",
+          "sources": [
+            28
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Labs IA",
+      "emoji": "🧪",
+      "category": "labs",
+      "summary": "Titulares recientes de labs ia. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "Microsoft 365 vs Google Workspace 2027 Pricing and Copilot",
+          "sources": [
+            3
+          ]
+        },
+        {
+          "text": "Anthropic researcher says Claude’s silent data edits are unintended and hit its own training data too",
+          "sources": [
+            4
+          ]
+        },
+        {
+          "text": "Is Mistral AI (Le Chat) Down? Status Page Shows Degraded Performance",
+          "sources": [
+            6
+          ]
+        },
+        {
+          "text": "Aravind Srinivas AI brief",
+          "sources": [
+            11
+          ]
+        },
+        {
+          "text": "Musk says xAI will rush out Grok 4.8 beta after disclosing huge new training run",
+          "sources": [
+            22
+          ]
+        },
+        {
+          "text": "Cohere completes Aleph Alpha merger, names Ilhan Scheer COO",
+          "sources": [
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Startups",
+      "emoji": "🚀",
+      "category": "startups",
+      "summary": "Titulares recientes de startups. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
+          "sources": [
+            13
+          ]
+        },
+        {
+          "text": "A watchdog says Andreessen Horowitz keeps funding \"nudify\" apps and sexual chatbots",
+          "sources": [
+            15
+          ]
+        },
+        {
+          "text": "Google Stitch Skills",
+          "sources": [
+            23
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Negocios",
+      "emoji": "💼",
+      "category": "business",
+      "summary": "Titulares recientes de negocios. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+          "sources": [
+            5
+          ]
+        },
+        {
+          "text": "En 1966, el ejército de EEUU soltó billones de bacterias en el metro de Nueva York. Un millón de personas las respiró sin saberlo",
+          "sources": [
+            9
+          ]
+        },
+        {
+          "text": "Got a new Apple Mac for Christmas? Try these 6 apps and games, which conjure cute cats, hungry zombies, ’90s rock, and freshly fallen snow",
+          "sources": [
+            18
+          ]
+        },
+        {
+          "text": "&#8216;Harry Potter y la Piedra Filosofal&#8217; (★★★★☆): la serie de HBO recupera la magia a la altura de su legado",
+          "sources": [
+            25
+          ]
+        },
+        {
+          "text": "AI is accelerating cyberattacks. The playbook looks familiar",
+          "sources": [
+            26
+          ]
+        },
+        {
+          "text": "Australia, campo de ensayo de los ciberataques que vienen: supermercados en apuros, compras suspendidas y emergencia nacional",
+          "sources": [
+            29
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Eventos",
+      "emoji": "📅",
+      "category": "events",
+      "summary": "Titulares recientes de eventos. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "Butler Tech students, teachers, officials featured at national career education conference",
+          "sources": [
+            19
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Tech",
+      "emoji": "💻",
+      "category": "tech",
+      "summary": "Titulares recientes de tech. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "3 things to consider when buying a new Samsung phone",
+          "sources": [
+            2
+          ]
+        },
+        {
+          "text": "AI brought the end of an era: software moats, old IDEs, middleware like SwiftUI are over; open source's dying; the bottom will fall out of the software industry (Steven Troughton-Smith/High Caffeine ...)",
+          "sources": [
+            8
+          ]
+        },
+        {
+          "text": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+          "sources": [
+            12
+          ]
+        },
+        {
+          "text": "One company says Congress just gave it a green light for deep-sea mining",
+          "sources": [
+            16
+          ]
+        },
+        {
+          "text": "Do You Need the Apple Pencil for Your iPhone Duo?",
+          "sources": [
+            17
+          ]
+        },
+        {
+          "text": "If you must vibe code, here are some projects we'd like to see",
+          "sources": [
+            20
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Comunidad",
+      "emoji": "💬",
+      "category": "community",
+      "summary": "Titulares recientes de comunidad. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "Its founders insist the event platform offers a simple service for free. But in a time when users are aware of privacy and surveillance, …",
+          "sources": [
+            7
+          ]
+        },
+        {
+          "text": "Pixels Are Tokens: My AI Tutor Got Every Answer Right, and Sentry Showed It Wasting 67% of Its Tokens",
+          "sources": [
+            10
+          ]
+        },
+        {
+          "text": "Quoting Sholto Douglas, Anthropic",
+          "sources": [
+            21
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "meta-models/Muse-Glimmer-1.5-30B",
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "source": "Hugging Face · Modelos",
+      "date": "2026-12-26T23:15:35.860Z"
+    },
+    {
+      "id": 2,
+      "title": "3 things to consider when buying a new Samsung phone",
+      "url": "https://www.engadget.com/2352901/new-samsung-phone-things-to-consider-when-buying/",
+      "source": "Engadget",
+      "date": "2026-12-26T22:30:00.000Z"
+    },
+    {
+      "id": 3,
+      "title": "Microsoft 365 vs Google Workspace 2027 Pricing and Copilot",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUXFJRnlJUkZBR3VfNWF2anRNN3RSd3ZJVjE5YmoweS1QZUVvR3VCQVdLWWl3UTMwWnJIMzVKS3VtV0xlWUlGQjRtaDA5RXdYNFNKVDRXZ1Y5VVZzNDZNSC1GUW1qdVRXdFRtM2V0aXAxazNEcDBBNUxFRFFxSS1MR05hLXVFcmdLV1F6SVYxN21iVlJhclpmX21WVFFlZnM?oc=5",
+      "source": "Microsoft AI · via Pasquale Pillitteri",
+      "date": "2026-12-26T22:22:36.000Z"
+    },
+    {
+      "id": 4,
+      "title": "Anthropic researcher says Claude’s silent data edits are unintended and hit its own training data too",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9URFFNOFJmaHVsU20xZVUzdXJ3R3VPZVVrcE9zeHJvZXZieVZrWW1YRWZhaThkeHVKRWVLd0dGSjJwLTFKOWVIR3h2Q0p4MW44M1FRT0dDMFlMUjhTU3V5UUJneHRLNE9wZ2ZnYTRSV0FISjE0Y2g0b0ZZSzJ2UQ?oc=5",
+      "source": "Anthropic · via CASRAI",
+      "date": "2026-12-26T21:33:54.000Z"
+    },
+    {
+      "id": 5,
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "source": "TechCrunch",
+      "date": "2026-12-26T21:30:32.000Z"
+    },
+    {
+      "id": 6,
+      "title": "Is Mistral AI (Le Chat) Down? Status Page Shows Degraded Performance",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBCUEpmNE9XSkFCaWdWYWJWVTZ2SjQwaVRteTMyZzNRaUU5LWVKdkRKQWR3WTZJdER1cjBvc2I5S1ZnaE5kNjhLQ3k5LS1DbVVoMl9CSG9qUHRlZEhTYjBEUy13?oc=5",
+      "source": "Mistral AI · via 재경일보",
+      "date": "2026-12-26T21:02:00.000Z"
+    },
+    {
+      "id": 7,
+      "title": "Its founders insist the event platform offers a simple service for free. But in a time when users are aware of privacy and surveillance, …",
+      "url": "https://bsky.app/profile/theverge.com/post/3n5lxb5vxj22j",
+      "source": "The Verge en Bluesky · via The Verge",
+      "date": "2026-12-26T20:30:01.764Z"
+    },
+    {
+      "id": 8,
+      "title": "AI brought the end of an era: software moats, old IDEs, middleware like SwiftUI are over; open source's dying; the bottom will fall out of the software industry (Steven Troughton-Smith/High Caffeine ...)",
+      "url": "https://www.techmeme.com/261226/p9#a261226p9",
+      "source": "Techmeme",
+      "date": "2026-12-26T20:10:03.000Z"
+    },
+    {
+      "id": 9,
+      "title": "En 1966, el ejército de EEUU soltó billones de bacterias en el metro de Nueva York. Un millón de personas las respiró sin saberlo",
+      "url": "https://www.xataka.com/medicina-y-salud/1966-ejercito-eeuu-solto-billones-bacterias-metro-nueva-york-millon-personas-respiro-saberlo",
+      "source": "Xataka",
+      "date": "2026-12-26T20:00:28.000Z"
+    },
+    {
+      "id": 10,
+      "title": "Pixels Are Tokens: My AI Tutor Got Every Answer Right, and Sentry Showed It Wasting 67% of Its Tokens",
+      "url": "https://dev.to/pawan003/pixels-are-tokens-my-ai-tutor-got-every-answer-right-and-sentry-showed-it-wasting-67-of-its-g2",
+      "source": "dev.to · IA · via Pawan Singh Bhandari",
+      "date": "2026-12-26T18:11:13.000Z"
+    },
+    {
+      "id": 11,
+      "title": "Aravind Srinivas AI brief",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB2eC1NZF9FLUFRckUzM3dqY0RRQlBNVFlVQWdsZG50WV9vWllGUHJmYkhfd2d1REJDTjMwa29lU1BKVnNXVFQ1MkE2bjk4Q1c0ZFJCXzhWRlRPbUJlemdvR2t1eGhUMmxtU0xpNm9n?oc=5",
+      "source": "Perplexity · via finance.biggo.com",
+      "date": "2026-12-26T16:20:13.000Z"
+    },
+    {
+      "id": 12,
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "source": "Hacker News",
+      "date": "2026-12-26T16:19:19.000Z"
+    },
+    {
+      "id": 13,
+      "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
+      "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
+      "source": "TechCrunch Startups",
+      "date": "2026-12-26T16:00:00.000Z"
+    },
+    {
+      "id": 14,
+      "title": "If AI is so good, why is no one using it? | Eduardo Porter",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTTFjMzhDeDNoTnhPVmU3SlBiZWpEejc1MGFrQTI4dkszN0FoeHJHbEhLYUJBWFpaN1pmTEdreWNfVENKLWdhZE9Ta1NodkpZZlp0dnhycWRuN2dsREZlSm9ucWFNOGVuSUEzRGd3eXI4Tkp4ek15WTh0bl9SRlZ4THkwejJjX1BIRWc?oc=5",
+      "source": "Google News · IA · via The Guardian",
+      "date": "2026-12-26T15:58:00.000Z"
+    },
+    {
+      "id": 15,
+      "title": "A watchdog says Andreessen Horowitz keeps funding \"nudify\" apps and sexual chatbots",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPLWZjc3M4Yk9ESVBiUGJRUGZVV3djcWszak1xREhiZDZXdnVFWGRzOXpHdURjaWV5Nk82endpRF9PNDZQWEVpTGdOOUp1N2J6LWpXdkR6ZXZzUWhkNmhhS25IRUV1TU5idnl3NUFQN1BHejFmNnpydlNPNnpBSTdkMWRoOWFtZ2NaRDlqcXVBZE4taUJ3YXZnSVl0RUJPcTlGTGg0dmZB?oc=5",
+      "source": "a16z · via TechSpot",
+      "date": "2026-12-26T14:05:00.000Z"
+    },
+    {
+      "id": 16,
+      "title": "One company says Congress just gave it a green light for deep-sea mining",
+      "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+      "source": "The Verge",
+      "date": "2026-12-26T13:00:00.000Z"
+    },
+    {
+      "id": 17,
+      "title": "Do You Need the Apple Pencil for Your iPhone Duo?",
+      "url": "https://www.wired.com/story/do-you-need-the-apple-pencil-for-your-iphone-duo/",
+      "source": "Wired",
+      "date": "2026-12-26T12:00:00.000Z"
+    },
+    {
+      "id": 18,
+      "title": "Got a new Apple Mac for Christmas? Try these 6 apps and games, which conjure cute cats, hungry zombies, ’90s rock, and freshly fallen snow",
+      "url": "https://www.fastcompany.com/91647278/got-a-new-apple-mac-for-christmas-try-these-6-apps-and-games-which-conjure-cute-cats-hungry-zombies-90s-rock-and-freshly-fallen-snow?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
+      "source": "Fast Company Tech",
+      "date": "2026-12-26T10:00:00.000Z"
+    },
+    {
+      "id": 19,
+      "title": "Butler Tech students, teachers, officials featured at national career education conference",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPamtxc19IbFhsRFFqSnJnY3JpeDJrS3hpWGhVY2JHbWpxaUlMQjhxR3ZFUnJZQWJWVGJaMTVKM19UbWdZa2JBM3R5Slo0aUQxejZWSHpRZ2p4ZXp5ZG0yUGVrTGw3dzhoVGxaWXR0a0o0aVE4NUYzM1lUb3FhdmFuLVIwQjQ1N28zWEdzakdFVVpvSWxFUDZqMzBIV0h0dEt3eXNYU2p2akJiYVRhbzZnR0ZsWDhhbWpLbGJCWHV2SjZUVUVWV2psN0pCblA5WXVvZHQ2MU9WakMwUVgzTmRlUjNlR1N3TmtUcFdmSWJqMDZySzdrVjE5TndEaWR4MTNScU44?oc=5",
+      "source": "Google News · Eventos tech · via Journal-News.com",
+      "date": "2026-12-26T09:00:00.000Z"
+    },
+    {
+      "id": 20,
+      "title": "If you must vibe code, here are some projects we'd like to see",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/26/an-amiga-workbench-like-desktop-for-linux-would-be-great-fun-and-other-cool-llm-ideas/5308528",
+      "source": "The Register",
+      "date": "2026-12-26T08:32:00.000Z"
+    },
+    {
+      "id": 21,
+      "title": "Quoting Sholto Douglas, Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+      "source": "Simon Willison",
+      "date": "2026-12-26T05:10:47.000Z"
+    },
+    {
+      "id": 22,
+      "title": "Musk says xAI will rush out Grok 4.8 beta after disclosing huge new training run",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQS1RHa1hwTGk1V3lzcjhFOGNZbG95RVd0VTFKbFRfaHBlSU1ndF9uQ3VQYVlwaEYwOFdGZUFmMzA1OXpQZmRtaFpQUEEwM0p5dmhjeDZxMkhVdkp5MWpRUlB1b3AxbmxWZ3h1YzBydS1rV3I0dGg5R2s5NDUxenh4TWNJTk1mTUNKNjRENkpOa3llOUdlcU43UE9yZElVbHJvRTQw?oc=5",
+      "source": "xAI · via CEO Economy",
+      "date": "2026-12-25T21:58:00.000Z"
+    },
+    {
+      "id": 23,
+      "title": "Google Stitch Skills",
+      "url": "https://www.producthunt.com/products/stitch-by-google",
+      "source": "Product Hunt",
+      "date": "2026-12-25T19:48:52.000Z"
+    },
+    {
+      "id": 24,
+      "title": "Cohere completes Aleph Alpha merger, names Ilhan Scheer COO",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQT0NpX0JsTG1uMUw4S0FDblJtVGV0QzFidHJWU3ZqNS10aGNBRXJwY2o4Z3AyOElRcV9hYkQ3a3pueldhUTcwUzdYTTNfcVhPUkZ6NVBRa0NQVDJ6Yy1JS2o0T2NMR2tPSTZsUUpGcjdpOWktRW9LUk9qUUlxdVJhUWZQM0s4Zw?oc=5",
+      "source": "Cohere · via MLQ.ai",
+      "date": "2026-12-25T19:24:26.000Z"
+    },
+    {
+      "id": 25,
+      "title": "&#8216;Harry Potter y la Piedra Filosofal&#8217; (★★★★☆): la serie de HBO recupera la magia a la altura de su legado",
+      "url": "https://hipertextual.com/cine-television/serie-harry-potter-y-la-piedra-filosofal-critica/",
+      "source": "Hipertextual",
+      "date": "2026-12-25T13:00:39.000Z"
+    },
+    {
+      "id": 26,
+      "title": "AI is accelerating cyberattacks. The playbook looks familiar",
+      "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+      "source": "CNBC Tech",
+      "date": "2026-12-25T12:00:01.000Z"
+    },
+    {
+      "id": 27,
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "source": "The Verge AI",
+      "date": "2026-12-25T12:00:00.000Z"
+    },
+    {
+      "id": 28,
+      "title": "Tiny trackers are unlocking the lives of insects",
+      "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+      "source": "MIT Technology Review",
+      "date": "2026-12-25T10:00:00.000Z"
+    },
+    {
+      "id": 29,
+      "title": "Australia, campo de ensayo de los ciberataques que vienen: supermercados en apuros, compras suspendidas y emergencia nacional",
+      "url": "https://elpais.com/tecnologia/2026-12-25/australia-campo-de-ensayo-de-los-ciberataques-que-vienen-supermercados-en-apuros-compras-suspendidas-y-emergencia-nacional.html",
+      "source": "El País Tecnología",
+      "date": "2026-12-25T04:30:01.000Z"
+    }
+  ],
+  "stats": {
+    "posts": 145,
+    "sourcesOk": 61,
+    "sourcesFailed": 2
+  },
+  "generator": "headlines"
+}

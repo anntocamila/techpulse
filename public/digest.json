@@ -1,10 +1,10 @@
 {
-  "id": "2026-12-27-14",
-  "generatedAt": "2026-12-27T14:58:05.186Z",
-  "periodStart": "2026-12-25T14:58:05.186Z",
-  "periodEnd": "2026-12-27T14:58:05.186Z",
+  "id": "2026-12-27-23",
+  "generatedAt": "2026-12-27T23:24:24.314Z",
+  "periodStart": "2026-12-25T23:24:24.314Z",
+  "periodEnd": "2026-12-27T23:24:24.314Z",
   "title": "Titulares del 27 de diciembre",
-  "subtitle": "152 titulares de las últimas 48 horas, agrupados por categoría y sin resumen editorial.",
+  "subtitle": "158 titulares de las últimas 48 horas, agrupados por categoría y sin resumen editorial.",
   "sections": [
     {
       "topic": "IA",
@@ -13,15 +13,15 @@
       "summary": "Titulares recientes de ia. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
       "items": [
         {
-          "text": "meta-models/Muse-Glimmer-1.5-30B",
+          "text": "zai-org/GLM-5.4",
           "sources": [
             1
           ]
         },
         {
-          "text": "1 Artificial Intelligence (AI) Stock That Could Be Worth More Than Nvidia 5 Years From Now",
+          "text": "Florida Supreme Court cites artificial intelligence in need for new judges",
           "sources": [
-            12
+            17
           ]
         }
       ]
@@ -33,39 +33,39 @@
       "summary": "Titulares recientes de labs ia. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
       "items": [
         {
+          "text": "Aravind Srinivas AI brief",
+          "sources": [
+            7
+          ]
+        },
+        {
+          "text": "Anthropic Stock Gets a New Claude Story to Watch",
+          "sources": [
+            8
+          ]
+        },
+        {
+          "text": "Mistral AI says an intruder got into some users' Vibe coding sandboxes",
+          "sources": [
+            9
+          ]
+        },
+        {
+          "text": "Cohere Investment: What Canada’s $1.6 Billion AI Bet Is and Why Critics Object",
+          "sources": [
+            15
+          ]
+        },
+        {
           "text": "Dedicated cryptanalysis safeguards for Gemini",
-          "sources": [
-            2
-          ]
-        },
-        {
-          "text": "France: Mistral AI Says Unidentified Third Party Accessed Limited Number of Vibe Sandboxes Created on 3 and 4 November",
-          "sources": [
-            6
-          ]
-        },
-        {
-          "text": "Canada Commits Up to 1.6 Billion Dollars to Cohere AI",
-          "sources": [
-            10
-          ]
-        },
-        {
-          "text": "Is Claude down? Anthropic confirms problems with claude code",
           "sources": [
             18
           ]
         },
         {
-          "text": "AI makes 3D video of honeybee's life, creates 230 wingbeats/second | AI built a custom hardware-accelerated renderer | Inshorts",
-          "sources": [
-            19
-          ]
-        },
-        {
           "text": "Microsoft 365 vs. Google Workspace 2027: $14 Plans, Gemini and the $23.50 Copilot Bundle",
           "sources": [
-            24
+            26
           ]
         }
       ]
@@ -77,21 +77,21 @@
       "summary": "Titulares recientes de startups. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
       "items": [
         {
-          "text": "Andreessen Horowitz Has Invested Huge Sums in Disgusting \"Undressing\" Apps",
+          "text": "Andreessen Horowitz and controversial AI app investments",
           "sources": [
-            14
+            6
+          ]
+        },
+        {
+          "text": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
+          "sources": [
+            16
           ]
         },
         {
           "text": "Tower of HN",
           "sources": [
-            22
-          ]
-        },
-        {
-          "text": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
-          "sources": [
-            28
+            24
           ]
         }
       ]
@@ -103,39 +103,39 @@
       "summary": "Titulares recientes de negocios. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
       "items": [
         {
-          "text": "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio",
+          "text": "Trump says he will let export-control bill become law without his signature",
           "sources": [
-            7
+            4
           ]
         },
         {
-          "text": "El problema de la basura espacial tiene un aliado inesperado: el cambio climático",
+          "text": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
           "sources": [
-            8
+            5
+          ]
+        },
+        {
+          "text": "En 1998, Barbie tuvo una máquina para enviar mensajes en clave que los niños podían utilizar. Casi nadie se enteró",
+          "sources": [
+            11
           ]
         },
         {
           "text": "YouTube’s ambient music scene has a new selling point: ‘no AI’",
           "sources": [
-            21
+            23
           ]
         },
         {
           "text": "Kate Crawford: “Me preocupa qué pasará ahora que la IA empieza a desarrollar nueva IA”",
           "sources": [
-            23
-          ]
-        },
-        {
-          "text": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-          "sources": [
-            26
+            25
           ]
         },
         {
           "text": "18 startups de agroalimentación y tecnologías limpias, seleccionadas para Startup Battlefield",
           "sources": [
-            27
+            28
           ]
         }
       ]
@@ -147,9 +147,9 @@
       "summary": "Titulares recientes de eventos. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
       "items": [
         {
-          "text": "Israeli Startups From AI To Fertility Tech Meet Investors At New York RESTART Conference",
+          "text": "Solana Hackathon Report Highlights the Rise of Solo Builders, Stablecoins and AI Agents",
           "sources": [
-            15
+            13
           ]
         }
       ]
@@ -161,39 +161,39 @@
       "summary": "Titulares recientes de tech. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
       "items": [
         {
-          "text": "The pros and cons of using Anker headphones",
+          "text": "Mistral tells users an unidentified third party accessed some Vibe sandboxes created on Nov. 3-4, potentially exposing source code, files, and session histories (Albertina Torsoli/Bloomberg)",
+          "sources": [
+            2
+          ]
+        },
+        {
+          "text": "What is a SATA drive and how long do they typically last?",
           "sources": [
             3
           ]
         },
         {
+          "text": "JSON Huang: an algorithm for parsing JSON on GPUs",
+          "sources": [
+            14
+          ]
+        },
+        {
           "text": "Former Microsoft tester recalls the bugs that kept Windows printing on hold",
           "sources": [
-            5
+            19
           ]
         },
         {
           "text": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
           "sources": [
-            9
-          ]
-        },
-        {
-          "text": "Gulf nations, weighing underground data centers and anti-drone tech after Iranian strikes, now face tighter US chip controls, threatening their AI ambitions (Humza Jilani/New York Times)",
-          "sources": [
-            13
+            20
           ]
         },
         {
           "text": "XGody Gimbal N8 Projector Review: Outclassed by the Competition",
           "sources": [
-            17
-          ]
-        },
-        {
-          "text": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
-          "sources": [
-            20
+            22
           ]
         }
       ]
@@ -205,27 +205,27 @@
       "summary": "Titulares recientes de comunidad. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
       "items": [
         {
-          "text": "The K-shaped economy has come for laptops: There are interesting, new offerings for $800 and below, and all kinds of powerful options for…",
+          "text": "Just as publishers are starting to crack the vertical video code, social media platforms are looking ahead to a new format.",
           "sources": [
-            4
+            10
           ]
         },
         {
-          "text": "5 Open-Source Alternatives to OpenAI Skydive, and What Each One Is Good At",
+          "text": "My AI agent said it watched the page for ten minutes. It looked twice.",
           "sources": [
-            11
+            12
           ]
         },
         {
           "text": "Publishing Git repos with a static site generator",
           "sources": [
-            16
+            21
           ]
         },
         {
           "text": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
           "sources": [
-            25
+            27
           ]
         }
       ]
@@ -234,203 +234,203 @@
   "sources": [
     {
       "id": 1,
-      "title": "meta-models/Muse-Glimmer-1.5-30B",
-      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "title": "zai-org/GLM-5.4",
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
       "source": "Hugging Face · Modelos",
-      "date": "2026-12-27T14:58:06.035Z"
+      "date": "2026-12-27T23:24:24.997Z"
     },
     {
       "id": 2,
+      "title": "Mistral tells users an unidentified third party accessed some Vibe sandboxes created on Nov. 3-4, potentially exposing source code, files, and session histories (Albertina Torsoli/Bloomberg)",
+      "url": "https://www.techmeme.com/261227/p14#a261227p14",
+      "source": "Techmeme",
+      "date": "2026-12-27T23:05:00.000Z"
+    },
+    {
+      "id": 3,
+      "title": "What is a SATA drive and how long do they typically last?",
+      "url": "https://www.engadget.com/2353073/sata-hard-drive-what-is-why-outdated/",
+      "source": "Engadget",
+      "date": "2026-12-27T23:00:00.000Z"
+    },
+    {
+      "id": 4,
+      "title": "Trump says he will let export-control bill become law without his signature",
+      "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+      "source": "CNBC Tech",
+      "date": "2026-12-27T22:58:31.000Z"
+    },
+    {
+      "id": 5,
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "source": "TechCrunch",
+      "date": "2026-12-27T22:15:00.000Z"
+    },
+    {
+      "id": 6,
+      "title": "Andreessen Horowitz and controversial AI app investments",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeEhLSnJwdEVOYjl2MUQzSXVSTzBIMmp0SWNrTFE1eFFtWEJGbDV6bGlfb3RPS3M0UWVjbzNtOXBjeEpPaTBiNVk5dk1CMnotVjI4ZDNETTUyZGdnN2h1cXhGbHJtYkhydDlwV3ZBVmRMbllpekdMM3k0NEtkZUZhMDRFTjJLR2pGaU9rS3ljT09mNE8yck1xYXNTRTJQanR0cUd6aHNDMmF0UFFkNVJiakRtQzdZY19nMlN5M3dB?oc=5",
+      "source": "a16z · via KarloBag.eu",
+      "date": "2026-12-27T22:10:35.000Z"
+    },
+    {
+      "id": 7,
+      "title": "Aravind Srinivas AI brief",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB2eC1NZF9FLUFRckUzM3dqY0RRQlBNVFlVQWdsZG50WV9vWllGUHJmYkhfd2d1REJDTjMwa29lU1BKVnNXVFQ1MkE2bjk4Q1c0ZFJCXzhWRlRPbUJlemdvR2t1eGhUMmxtU0xpNm9n?oc=5",
+      "source": "Perplexity · via finance.biggo.com",
+      "date": "2026-12-27T22:01:45.000Z"
+    },
+    {
+      "id": 8,
+      "title": "Anthropic Stock Gets a New Claude Story to Watch",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQmx6blRERGg3dkZIdjRkc01UQjM5WkI2UzM5OUhhNEhYUXNnNE1PR2ZhRnF4VzFlV044eUVhVFpkSmk4MGdUVGZoZ3BYM3R4M3dxb0pYdGl5VFhvSXZaNFRfMnJEckNKOG53VHRvSVZqOFVkeWdFbVl5N3FtVHhabldEcXRyQ0poaS1XaFFiM29GMlljajFv?oc=5",
+      "source": "Anthropic · via Barchart.com",
+      "date": "2026-12-27T21:51:20.000Z"
+    },
+    {
+      "id": 9,
+      "title": "Mistral AI says an intruder got into some users' Vibe coding sandboxes",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZ1l0TlBDa056UkVEQ3lpRDZhVG16Y3pIUkVJYmtWcmR1RXVzMW5SOTB3VDh3TnVRVV9vanoyLUNhTEhxMTB2ZHpNOFFqMG5FLUczXzM0SUlKcE9UWVRYM0Q0RllFS2swVW9lQjZXSy1kSnhmUVctbUdFRzhkSFdSTXlFTHVQUEw0UUxMbmVWeE9DRk9Rc21QOUMxMFRrZw?oc=5",
+      "source": "Mistral AI · via Startup Fortune",
+      "date": "2026-12-27T21:34:48.000Z"
+    },
+    {
+      "id": 10,
+      "title": "Just as publishers are starting to crack the vertical video code, social media platforms are looking ahead to a new format.",
+      "url": "https://bsky.app/profile/theverge.com/post/3n5oibvnffh2r",
+      "source": "The Verge en Bluesky · via The Verge",
+      "date": "2026-12-27T20:40:00.752Z"
+    },
+    {
+      "id": 11,
+      "title": "En 1998, Barbie tuvo una máquina para enviar mensajes en clave que los niños podían utilizar. Casi nadie se enteró",
+      "url": "https://www.xataka.com/magnet/1998-barbie-tuvo-maquina-para-enviar-mensajes-clave-que-ninos-podian-utilizar-casi-nadie-se-entero",
+      "source": "Xataka",
+      "date": "2026-12-27T20:00:25.000Z"
+    },
+    {
+      "id": 12,
+      "title": "My AI agent said it watched the page for ten minutes. It looked twice.",
+      "url": "https://dev.to/arqamwd/my-ai-agent-said-it-watched-the-page-for-ten-minutes-it-looked-twice-2j04",
+      "source": "dev.to · IA · via Arqam Waheed",
+      "date": "2026-12-27T19:48:34.000Z"
+    },
+    {
+      "id": 13,
+      "title": "Solana Hackathon Report Highlights the Rise of Solo Builders, Stablecoins and AI Agents",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOa09aS2docFZIdTFrYlB1ckxVLUU3ZU45RjZ6UjlOa3IxX1ZIRm5JZEZ5MWhJeTdLOHdCZU1ucmtYSmo2aGppek41eGNjM0hPMllKNFdlT3VicHZ5OFNTY1Bpa0ZMVDk2elduc256WEFLS2RGRnFhemYwNDJMb0xUaHM1b0ZGRnlUX2M0NXVYSnRrZjIydmdPZnQ4R3piTG5EUUlLN3JaY2pIVFRRbG1PcA?oc=5",
+      "source": "Google News · Eventos tech · via Tekedia",
+      "date": "2026-12-27T17:07:39.000Z"
+    },
+    {
+      "id": 14,
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "url": "http://chunkofcoal.com/posts/gpu-json/",
+      "source": "Hacker News",
+      "date": "2026-12-27T16:51:00.000Z"
+    },
+    {
+      "id": 15,
+      "title": "Cohere Investment: What Canada’s $1.6 Billion AI Bet Is and Why Critics Object",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbUh6YW5LaDVsZzg5VXZsSU9Jc0d4RWg5OTY3bFRhWGxpSzBYeGRBbHZpM0JmUFF5ZkNGZFFIR08zeDhDNHlNTEc1QzZ5OVpZYk1Jb0liVWNDcUkzLUg2THBaeXpMck5qTU4xZDd6R1ZJU2kwM2RvNk5vYjQ0RUZuWkRVakJhNkNYeFpkbG5oTGE2a0lfbkdkeUk3dVFudklQZmlDazRTbVRQc2poSjdBVnFjRzBlSGdnTFE?oc=5",
+      "source": "Cohere · via Around Prague",
+      "date": "2026-12-27T16:17:17.000Z"
+    },
+    {
+      "id": 16,
+      "title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
+      "url": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
+      "source": "TechCrunch Startups",
+      "date": "2026-12-27T16:00:00.000Z"
+    },
+    {
+      "id": 17,
+      "title": "Florida Supreme Court cites artificial intelligence in need for new judges",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQTkJOMmE2MWNEQXljLU9tcmh1UV82bm11ZTNuWEZLbTZrSDRreXMwOUVCckw5dnZybFhLekVPY29UY2tfZW5pZVBLVGh0N1M3cmQ2LUpVaG12NHhNUWUtblZHLW5GaXJlczJVbkRmczVESGVGZ0VkWmZwRTJIdnc0REtubHJEblRzaF81VGRyUUNKdGtjWnZyNmU1RTNNTE1IaGx3YkMtakZRY1NvQnR3WVdWWlVlSHFfUUZfLUFCdmNiclBTZG05STZ4MzZvbTNBOGRxTUoyY0k0Ql9fVUtQTzRNT3hrWmRBLURyMVh6MjgyaEtaWTczZjNNcw?oc=5",
+      "source": "Google News · IA · via chronicleonline.com",
+      "date": "2026-12-27T15:30:00.000Z"
+    },
+    {
+      "id": 18,
       "title": "Dedicated cryptanalysis safeguards for Gemini",
       "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
       "source": "Google DeepMind",
       "date": "2026-12-27T14:50:31.000Z"
     },
     {
-      "id": 3,
-      "title": "The pros and cons of using Anker headphones",
-      "url": "https://www.engadget.com/2353349/using-anker-headphones-pros-cons/",
-      "source": "Engadget",
-      "date": "2026-12-27T14:45:00.000Z"
-    },
-    {
-      "id": 4,
-      "title": "The K-shaped economy has come for laptops: There are interesting, new offerings for $800 and below, and all kinds of powerful options for…",
-      "url": "https://bsky.app/profile/theverge.com/post/3n5ntmdnqp527",
-      "source": "The Verge en Bluesky · via The Verge",
-      "date": "2026-12-27T14:30:01.865Z"
-    },
-    {
-      "id": 5,
+      "id": 19,
       "title": "Former Microsoft tester recalls the bugs that kept Windows printing on hold",
       "url": "https://www.theregister.com/software/2026/12/27/former-microsoft-tester-recalls-the-bugs-that-kept-windows-printing-on-hold/5309834",
       "source": "The Register",
       "date": "2026-12-27T14:28:00.000Z"
     },
     {
-      "id": 6,
-      "title": "France: Mistral AI Says Unidentified Third Party Accessed Limited Number of Vibe Sandboxes Created on 3 and 4 November",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE96YzdoY3FMdVBJUjBRUWZlMTNJZlM3Nk50ajdfVW1Dc0l1b1NLT2tPZTJBZi11dmhjLXdz?oc=5",
-      "source": "Mistral AI · via Howl.link",
-      "date": "2026-12-27T14:26:05.000Z"
-    },
-    {
-      "id": 7,
-      "title": "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio",
-      "url": "https://www.cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html",
-      "source": "CNBC Tech",
-      "date": "2026-12-27T14:17:41.000Z"
-    },
-    {
-      "id": 8,
-      "title": "El problema de la basura espacial tiene un aliado inesperado: el cambio climático",
-      "url": "https://www.xataka.com/espacio/problema-basura-espacial-tiene-aliado-inesperado-cambio-climatico",
-      "source": "Xataka",
-      "date": "2026-12-27T14:00:28.000Z"
-    },
-    {
-      "id": 9,
+      "id": 20,
       "title": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
       "url": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
       "source": "The Verge",
       "date": "2026-12-27T14:00:00.000Z"
     },
     {
-      "id": 10,
-      "title": "Canada Commits Up to 1.6 Billion Dollars to Cohere AI",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9mLW04WkU0eWJGMllmUmw5YUp1ZmJ6S3pORk51M3JwM09DOHBRNGxpOEtRWC1ybG9FOTc2NFFpWFFxTEZ1bHF4bEtkclFCZWotbFdGSzB4MGRQUnpRZE5r?oc=5",
-      "source": "Cohere · via cwibc.co.id",
-      "date": "2026-12-27T13:59:33.000Z"
-    },
-    {
-      "id": 11,
-      "title": "5 Open-Source Alternatives to OpenAI Skydive, and What Each One Is Good At",
-      "url": "https://dev.to/amananandrai/5-open-source-alternatives-to-openai-skydive-and-what-each-one-is-good-at-1gnh",
-      "source": "dev.to · IA · via amananandrai",
-      "date": "2026-12-27T13:10:14.000Z"
-    },
-    {
-      "id": 12,
-      "title": "1 Artificial Intelligence (AI) Stock That Could Be Worth More Than Nvidia 5 Years From Now",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMzY4VjN6a2RiUmhFd3lEMkdlWVltb2Z4Rk90VVpveWd3MnIyakIwcGtvWS1nVEF0SE81NEYtUHQ4TEtCa2JxTnFLRk1vYTRGRGhJaktlREh0ZHBYZkdJeEhwWEZEdTkwVWZPT2w3a0dvWmVnd3RCaXFsNjZWeDFURDRjYmd6NkNjcEtTQ0JHNXVHQ0p4clVJX2VYaVhxaGk4SGFrLTFiUjR5ck5xNWxEWjg0UkVmUlZRSDBtdlJ6ZkY5VEVITDJFRVlDYw?oc=5",
-      "source": "Google News · IA · via The Motley Fool",
-      "date": "2026-12-27T13:02:01.000Z"
-    },
-    {
-      "id": 13,
-      "title": "Gulf nations, weighing underground data centers and anti-drone tech after Iranian strikes, now face tighter US chip controls, threatening their AI ambitions (Humza Jilani/New York Times)",
-      "url": "https://www.techmeme.com/261227/p8#a261227p8",
-      "source": "Techmeme",
-      "date": "2026-12-27T13:00:13.000Z"
-    },
-    {
-      "id": 14,
-      "title": "Andreessen Horowitz Has Invested Huge Sums in Disgusting \"Undressing\" Apps",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbkl1SmdLcnFpTkxodEw0a1dEQzNpSThCaEZwZTJXQXd6TG9jZEpzQzNIbkdwczdkOFhJaExTNXJTT3lkR2syTksyUkVzaFQ5SFpyWFlGOE5seUt3XzlVd3FUakxlZ0lTeUxuZ084WE1hakpwYTJmeWZ0WUNwVXZsWGNMT0o?oc=5",
-      "source": "a16z · via Futurism",
-      "date": "2026-12-27T12:51:00.000Z"
-    },
-    {
-      "id": 15,
-      "title": "Israeli Startups From AI To Fertility Tech Meet Investors At New York RESTART Conference",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMmlpY2g4RlF6RktpQWdwLXM3UUh0M0Z1NjZXT1hud0lJS2RUQjZ3bVFaRG5VY2FrZ1BFUFZTVWxybm4wenlTcnFfZEJkbDNmRTBBTnl0eWZCWV96Wlk4blJkUlFoNjdINDNwb1hLd1NDSk9qSE1kdkI2aHU0WTVRWVZhSm9LZXNPNnhybmpPV3hXX19GNk1LNE81c2gyTUZlMmhFQUItMUJmTUk4Yk5PeEhtUDl1YXk0d3VWNXFEYlRWaWUtdW9HNTZ6VFJWaURUZHRz?oc=5",
-      "source": "Google News · Eventos tech · via i24NEWS",
-      "date": "2026-12-27T12:31:00.000Z"
-    },
-    {
-      "id": 16,
+      "id": 21,
       "title": "Publishing Git repos with a static site generator",
       "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
       "source": "Simon Willison",
       "date": "2026-12-27T12:25:25.000Z"
     },
     {
-      "id": 17,
+      "id": 22,
       "title": "XGody Gimbal N8 Projector Review: Outclassed by the Competition",
       "url": "https://www.wired.com/review/xgody-gimbal-n8-projector/",
       "source": "Wired",
       "date": "2026-12-27T12:00:00.000Z"
     },
     {
-      "id": 18,
-      "title": "Is Claude down? Anthropic confirms problems with claude code",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObHY0bVctSWlDM3V1ZG5qR2dTUUF3SUlhOUZTbkxhSE5VRVJHR2I4eTFSaVl0d2xfT3FqSzFhSlZTMXNyMnNKZkFTSHBsRHRNZ1JHREVqWGZOaXNqcDdEbTN5WS1na3RlVmgyRUlQMmF2azM5V1BZV3cybmRjamcxd1VzMlNMZXR0NnRSY0cyT09GQkE?oc=5",
-      "source": "Anthropic · via PC Guide",
-      "date": "2026-12-27T11:45:19.000Z"
-    },
-    {
-      "id": 19,
-      "title": "AI makes 3D video of honeybee's life, creates 230 wingbeats/second | AI built a custom hardware-accelerated renderer | Inshorts",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMEU2blF6ckJnSGc3QmVhdFBqRF9OMGlKZTRDeFF4UXlCQ0lkdV9mYndkazVuc0xGeVlMWl9DdklZaXdlX0hGOGE0M01DRGlzRnNfa2ZhdmxaTm9iV1R4Q2xrWFlMUXRpR3VkMVE3Z0VnVm5hUEVlcWdHUUsybFU1OFV0elRtN3BLYmt3dHlKTE9TaTcxSzd3WU9oNWVINTNpbUd2Qmc5MFVxSzJOZlHSAbMBQVVfeXFMTTBRUGZkdFZZUk1pOTlBV0lJRG9sMnR1d0ZsdmNPbDJ5WlpBcUYtblB3UkczbFhHVDRWaEpGSmZ0ZUE5dlpWZF9QTDhJSW11MlluRG94ZTlmS0VxV3EyVnA4cnZUUC1oVHA4NEItTU9tWUMwQ1VXeERNVEh6NlY2VTdQLXVNOWJxTVA0YWtjcXdMMXcwejRLQWxLc3JOUFNFTjhiUkZFOW5JWTZYakVzV19TYXM?oc=5",
-      "source": "Perplexity · via Inshorts",
-      "date": "2026-12-27T11:31:57.000Z"
-    },
-    {
-      "id": 20,
-      "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
-      "url": "https://eprint.iacr.org/2026/3595",
-      "source": "Hacker News",
-      "date": "2026-12-27T11:10:56.000Z"
-    },
-    {
-      "id": 21,
+      "id": 23,
       "title": "YouTube’s ambient music scene has a new selling point: ‘no AI’",
       "url": "https://www.fastcompany.com/91661827/youtube-ambient-music-scene-ai-pushback?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
       "source": "Fast Company Tech",
       "date": "2026-12-27T10:11:00.000Z"
     },
     {
-      "id": 22,
+      "id": 24,
       "title": "Tower of HN",
       "url": "https://www.producthunt.com/products/tower-of-hn",
       "source": "Product Hunt",
       "date": "2026-12-27T05:57:05.000Z"
     },
     {
-      "id": 23,
+      "id": 25,
       "title": "Kate Crawford: “Me preocupa qué pasará ahora que la IA empieza a desarrollar nueva IA”",
       "url": "https://elpais.com/tecnologia/2026-12-27/kate-crawford-me-preocupa-que-pasara-ahora-que-la-ia-empieza-a-desarrollar-nueva-ia.html",
       "source": "El País Tecnología",
       "date": "2026-12-27T04:30:00.000Z"
     },
     {
-      "id": 24,
+      "id": 26,
       "title": "Microsoft 365 vs. Google Workspace 2027: $14 Plans, Gemini and the $23.50 Copilot Bundle",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZnNYWTkxX0FRbGtBcFJSMmlmeU5RbEhacFczU0N3QWdyRVdSeDlGX2JFRDhMNGZ2dy1yUW1yVUJCR3BfNWZNbW1XdUhiX2c5a3c3Y0QxQ2dkcWt6MnBGYTRrOGhJcmVlOGdXRTdxNFlFS1ZLOEljXzhZZUl5Y1JJX3hIYmhVaVVXRzg1Y2JfVVhvZVVGaVQ2OUprMVhpQkJqYVpIQXp5azBPczVYeDhadzBfMnExLW5XVVY0cC1n?oc=5",
       "source": "Microsoft AI · via Windows Forum",
       "date": "2026-12-27T00:14:36.000Z"
     },
     {
-      "id": 25,
+      "id": 27,
       "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
       "url": "https://latent.space/p/goodfire-2/",
       "source": "Latent Space",
       "date": "2026-12-26T23:44:20.000Z"
     },
     {
-      "id": 26,
-      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-      "source": "TechCrunch",
-      "date": "2026-12-26T21:30:32.000Z"
-    },
-    {
-      "id": 27,
+      "id": 28,
       "title": "18 startups de agroalimentación y tecnologías limpias, seleccionadas para Startup Battlefield",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQd1RrS1Vtc1Z6YWhBbXlXVFV1LVFOOU1hY0Q1QjZtdnd4RkMzRDZGN01XYXNDT1pNaDNIN1FmdDdLN1JUTWd3MHhrLU9JRmxzX3FOMjNReFFyTzloOEVsQ0FKdVhIR0FSNFpyMTl1bWR2b29YWlZHNUw2UW95UEJFUGNkV3J2NHdFN0FBeFpXNWRmZ0hnbEtWYlZ3X3N1bnpYcUJna1JxeU82a1pZaW5TQzB1ZWZjMFFQS2VIVTZKTGhqV0JTY3pVNnB4R3NFWTg?oc=5",
       "source": "Google News · Tecnología (ES) · via Merca2.es",
       "date": "2026-12-26T18:35:25.000Z"
-    },
-    {
-      "id": 28,
-      "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
-      "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
-      "source": "TechCrunch Startups",
-      "date": "2026-12-26T16:00:00.000Z"
     }
   ],
   "stats": {
-    "posts": 152,
+    "posts": 158,
     "sourcesOk": 61,
     "sourcesFailed": 2
   },

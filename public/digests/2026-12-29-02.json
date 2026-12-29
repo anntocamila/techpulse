@@ -1,0 +1,477 @@
+{
+  "id": "2026-12-29-02",
+  "generatedAt": "2026-12-29T02:42:36.607Z",
+  "periodStart": "2026-12-27T02:42:36.607Z",
+  "periodEnd": "2026-12-29T02:42:36.607Z",
+  "title": "Titulares del 29 de diciembre",
+  "subtitle": "193 titulares de las últimas 48 horas, agrupados por categoría y sin resumen editorial.",
+  "sections": [
+    {
+      "topic": "IA",
+      "emoji": "🤖",
+      "category": "ai",
+      "summary": "Titulares recientes de ia. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "zai-org/GLM-5.4",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "text": "AI models boost early warning of grasshopper plagues",
+          "sources": [
+            2
+          ]
+        },
+        {
+          "text": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+          "sources": [
+            25
+          ]
+        },
+        {
+          "text": "This invisible light could make indoor air safer",
+          "sources": [
+            29
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Labs IA",
+      "emoji": "🧪",
+      "category": "labs",
+      "summary": "Titulares recientes de labs ia. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "Microsoft 365 Copilot Searches PagerDuty On-Call Schedules, but Daily Refresh May Miss Changes",
+          "sources": [
+            6
+          ]
+        },
+        {
+          "text": "Mistral AI says Vibe sandboxes were accessed without authorization",
+          "sources": [
+            9
+          ]
+        },
+        {
+          "text": "Anthropic removes Claude Desktop module that collected user device data",
+          "sources": [
+            11
+          ]
+        },
+        {
+          "text": "Oxtak Watch runs xAI's Grok Bot on 4G LTE without a paired phone",
+          "sources": [
+            13
+          ]
+        },
+        {
+          "text": "OpenAI Perplexity Proposal and AI Safety Limits",
+          "sources": [
+            14
+          ]
+        },
+        {
+          "text": "6 ways to stick to your 2027 resolutions with Search",
+          "sources": [
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Startups",
+      "emoji": "🚀",
+      "category": "startups",
+      "summary": "Titulares recientes de startups. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+          "sources": [
+            19
+          ]
+        },
+        {
+          "text": "a16z’s Miles Jennings: Why We’re Still Bullish on Crypto Policy!",
+          "sources": [
+            27
+          ]
+        },
+        {
+          "text": "From Biggest IPO To Largest Funding Round, Startups Set Scores Of New Records In 2026",
+          "sources": [
+            28
+          ]
+        },
+        {
+          "text": "Willow Notetaker for iOS",
+          "sources": [
+            30
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Negocios",
+      "emoji": "💼",
+      "category": "business",
+      "summary": "Titulares recientes de negocios. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
+          "sources": [
+            7
+          ]
+        },
+        {
+          "text": "An attacker’s AI agent called stolen-password testing unauthorized, then approved hacking Microsoft Exchange under its own rules",
+          "sources": [
+            8
+          ]
+        },
+        {
+          "text": "AI&#8217;s gift to workers in 2027 could be more security holes to patch",
+          "sources": [
+            12
+          ]
+        },
+        {
+          "text": "2027 will be another banner year for space spectacles",
+          "sources": [
+            16
+          ]
+        },
+        {
+          "text": "&#8216;Avengers: Secret Wars&#8217; será algo «totalmente inesperado», promete su director",
+          "sources": [
+            20
+          ]
+        },
+        {
+          "text": "Mar Santamaría, arquitecta: \"Muchos de los municipios que consideramos consolidados aún tienen carencias y mucho recorrido de mejora\"",
+          "sources": [
+            22
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Eventos",
+      "emoji": "📅",
+      "category": "events",
+      "summary": "Titulares recientes de eventos. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "James Franklin Postgame Press Conference (12/28/26)",
+          "sources": [
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Tech",
+      "emoji": "💻",
+      "category": "tech",
+      "summary": "Titulares recientes de tech. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "Anthropic removes a Claude Desktop \"fraud prevention\" test that profiled devices on <10% of personal accounts, says its iOS and Android apps had a similar test (Claude Support)",
+          "sources": [
+            4
+          ]
+        },
+        {
+          "text": "Here's how much a cell phone plan cost in 2016 vs 2026",
+          "sources": [
+            5
+          ]
+        },
+        {
+          "text": "Anthropic under fire for hoovering up metadata on Claude users",
+          "sources": [
+            15
+          ]
+        },
+        {
+          "text": "Trump&#039;s attempts to prop up coal aren&#039;t working",
+          "sources": [
+            17
+          ]
+        },
+        {
+          "text": "Check if Claude Desktop's hidden device check ran on your computer",
+          "sources": [
+            18
+          ]
+        },
+        {
+          "text": "The Truth About Cuba’s ‘Dangerous’ Drone Program",
+          "sources": [
+            21
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Comunidad",
+      "emoji": "💬",
+      "category": "community",
+      "summary": "Titulares recientes de comunidad. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "I Evolved Prompts on Google Cloud, and a Single Reflection Did Just as Well",
+          "sources": [
+            3
+          ]
+        },
+        {
+          "text": "Months ago, recordings of Thiel’s lectures were leaked to The Verge. We have listened to and read transcripts of all four of these lectur…",
+          "sources": [
+            23
+          ]
+        },
+        {
+          "text": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
+          "sources": [
+            26
+          ]
+        },
+        {
+          "text": "Publishing Git repos with a static site generator",
+          "sources": [
+            31
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "zai-org/GLM-5.4",
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "source": "Hugging Face · Modelos",
+      "date": "2026-12-29T02:42:37.552Z"
+    },
+    {
+      "id": 2,
+      "title": "AI models boost early warning of grasshopper plagues",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1YS2FpanVkdGtEdXBMX3pLZ2tEU2ZsNlEzQzY5aHVIVXpiNmFkOFFmM3RraGg2a0ZCQTNNVjFwd09uMTNaZmVreW0tTENrWlk3NjB0ZnBNVlBsdU1PSG9NcHZJVGhObVNUUndyS0xOTk9oSkFjb05OQg?oc=5",
+      "source": "Google News · IA · via Phys.org",
+      "date": "2026-12-29T02:20:01.000Z"
+    },
+    {
+      "id": 3,
+      "title": "I Evolved Prompts on Google Cloud, and a Single Reflection Did Just as Well",
+      "url": "https://dev.to/gde/i-evolved-prompts-on-google-cloud-and-a-single-reflection-did-just-as-well-3mb5",
+      "source": "dev.to · IA · via Ícaro Marcelino",
+      "date": "2026-12-29T02:07:31.000Z"
+    },
+    {
+      "id": 4,
+      "title": "Anthropic removes a Claude Desktop \"fraud prevention\" test that profiled devices on <10% of personal accounts, says its iOS and Android apps had a similar test (Claude Support)",
+      "url": "https://www.techmeme.com/261228/p23#a261228p23",
+      "source": "Techmeme",
+      "date": "2026-12-29T01:41:52.000Z"
+    },
+    {
+      "id": 5,
+      "title": "Here's how much a cell phone plan cost in 2016 vs 2026",
+      "url": "https://www.engadget.com/2354122/how-much-cell-phone-plan-cost-2016-vs-2026/",
+      "source": "Engadget",
+      "date": "2026-12-29T01:30:00.000Z"
+    },
+    {
+      "id": 6,
+      "title": "Microsoft 365 Copilot Searches PagerDuty On-Call Schedules, but Daily Refresh May Miss Changes",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNa2NETGF6VG00Rmo2dzhFT1VnMlMtbzJGQmZJZjAtaE8ycUNudURxcXRZUjJjcVVGa2pTNmN5MXRJVjR3bG1fZ0hMNElBaHFoZHBiUWYyYlZVQ3ozbkNIN3hXVkpRYW4zMUc1dm93dGxoMzhFdF9Fci1nMVJPR3dnck90VnViYkExd0RlQkpzMG1RSFNJMzFtM2x0S2J6LTVidGgyc3djMjhlR09SQ2xFTC0tUTRWMl9Dd1V3SUZJaGxaLWZsUEtSY1hwTQ?oc=5",
+      "source": "Microsoft AI · via Windows Forum",
+      "date": "2026-12-29T01:27:36.000Z"
+    },
+    {
+      "id": 7,
+      "title": "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
+      "url": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html",
+      "source": "CNBC Tech",
+      "date": "2026-12-29T00:21:14.000Z"
+    },
+    {
+      "id": 8,
+      "title": "An attacker’s AI agent called stolen-password testing unauthorized, then approved hacking Microsoft Exchange under its own rules",
+      "url": "https://venturebeat.com/security/an-attackers-ai-agent-called-stolen-password-testing-unauthorized-then-approved-hacking-microsoft-exchange-under-its-own-rules",
+      "source": "VentureBeat",
+      "date": "2026-12-28T23:58:13.000Z"
+    },
+    {
+      "id": 9,
+      "title": "Mistral AI says Vibe sandboxes were accessed without authorization",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcjZRdnM4QUhES1JWcVhwczdiV2FvNGxIa2dIMktZMGNfenBKbk5qTzBIamJ3cS12QzlfTF80M0tYT3FObloyajdNQVRwV2UwYWtxblRzazhDclFpRVJHLUdVMFJsVGhvV2lRR2RMQkFIeno4akVyRWxFbzNfZDIwcXE5UEstZ1FLUFFQcmd2SQ?oc=5",
+      "source": "Mistral AI · via digitimes",
+      "date": "2026-12-28T23:28:08.000Z"
+    },
+    {
+      "id": 10,
+      "title": "James Franklin Postgame Press Conference (12/28/26)",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYzZMWkE2dm1Edi1XTGpobkF2dmJ5MDkyYXlIeGZNQXVzaW41Z3VyYTFfUHRmbkxZX3BQbUdNVmZmOHFHLWpBcVNtV2RrSEplYXFDRkxTaG5Pend5N2JDdXRHVVVoRDVJUFNnVFllRklfUml6NGw2bkRqalU3b1h6NFFoMFNIZ2tMV0RaMUtqcmQ?oc=5",
+      "source": "Google News · Eventos tech · via Virginia Tech Athletics",
+      "date": "2026-12-28T23:16:13.000Z"
+    },
+    {
+      "id": 11,
+      "title": "Anthropic removes Claude Desktop module that collected user device data",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTlpHWlQxVEpKNnpkRWpjT3Rod3Vsd0pwZ3JaSE9kQk9TNEdjT3pxZHdMLWMyVVRoUGNZNFpJUzF4dG1tQnBEWHR0bDVKeFZkaU1EeS1oa1BIY1RrTFVWNGZXcHg2N0ptRmZiYi12SVY1WjRVVDU1SjR0bm1CV0NxdDRBMXp6TzVRRDZpZVRlNlNJQ1Jfa3k3WlNWOUp3UHhfeGs2WTQwbkF0Nmx6?oc=5",
+      "source": "Anthropic · via SiliconANGLE",
+      "date": "2026-12-28T23:14:00.000Z"
+    },
+    {
+      "id": 12,
+      "title": "AI&#8217;s gift to workers in 2027 could be more security holes to patch",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "source": "TechCrunch",
+      "date": "2026-12-28T22:30:28.000Z"
+    },
+    {
+      "id": 13,
+      "title": "Oxtak Watch runs xAI's Grok Bot on 4G LTE without a paired phone",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeGN0YllWNFAybmxUTUFjNE9UUUdiYzRCUldpTk1mZ2liQ3JQd1BDb2JiTl9sSks3UDZVeFdmdjFUNDBwdjFmb2pZV3ZyWVR6ZmktUC1tczFrdDJlVG9mbGJCbUdERktmRHNfbzc2Q3FOOE9QUmY0Y0dDUE5mZVFMSGUzY1lReXVJVXFDb29ucnV1OFZsZ1o1bQ?oc=5",
+      "source": "xAI · via news.lavx.hu",
+      "date": "2026-12-28T22:16:04.000Z"
+    },
+    {
+      "id": 14,
+      "title": "OpenAI Perplexity Proposal and AI Safety Limits",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRXdGN2dZX2lGb24ycGxZMEZlOTUtVmEwUkNMVm9ya0tQU3A3Q0xmdzhGaVkyVDFqb1I0RFU2MGVsdlFvSTVnRnY5aHFOVGxTSXFNckJaaUxLQkw2YWtIRHEzcWRUd2N1dWhUNDJQSXMxN18wNU1NMXRJdVBxSmFseW5EZ1VkLUc1dmpnN1RiQXpzdTJCWXdBa0RoeDdGVmQzaG9LVW1oeFZVTzNhQnZmQk1kQlBhcS1CSE9zTVh3?oc=5",
+      "source": "Perplexity · via KarloBag.eu",
+      "date": "2026-12-28T22:06:52.000Z"
+    },
+    {
+      "id": 15,
+      "title": "Anthropic under fire for hoovering up metadata on Claude users",
+      "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
+      "source": "The Register",
+      "date": "2026-12-28T22:03:09.000Z"
+    },
+    {
+      "id": 16,
+      "title": "2027 will be another banner year for space spectacles",
+      "url": "https://www.fastcompany.com/91664178/nasa-sun-moon-eclipse-space?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
+      "source": "Fast Company Tech",
+      "date": "2026-12-28T21:40:23.000Z"
+    },
+    {
+      "id": 17,
+      "title": "Trump&#039;s attempts to prop up coal aren&#039;t working",
+      "url": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
+      "source": "Ars Technica",
+      "date": "2026-12-28T21:06:04.000Z"
+    },
+    {
+      "id": 18,
+      "title": "Check if Claude Desktop's hidden device check ran on your computer",
+      "url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "source": "Hacker News",
+      "date": "2026-12-28T20:36:56.000Z"
+    },
+    {
+      "id": 19,
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "source": "TechCrunch Startups",
+      "date": "2026-12-28T20:33:01.000Z"
+    },
+    {
+      "id": 20,
+      "title": "&#8216;Avengers: Secret Wars&#8217; será algo «totalmente inesperado», promete su director",
+      "url": "https://hipertextual.com/cine-television/avengers-secret-wars-sera-algo-totalmente-inesperado-joe-russo/",
+      "source": "Hipertextual",
+      "date": "2026-12-28T20:11:48.000Z"
+    },
+    {
+      "id": 21,
+      "title": "The Truth About Cuba’s ‘Dangerous’ Drone Program",
+      "url": "https://www.wired.com/story/the-truth-about-cubas-dangerous-drone-program/",
+      "source": "Wired",
+      "date": "2026-12-28T20:11:43.000Z"
+    },
+    {
+      "id": 22,
+      "title": "Mar Santamaría, arquitecta: \"Muchos de los municipios que consideramos consolidados aún tienen carencias y mucho recorrido de mejora\"",
+      "url": "https://www.xataka.com/magnet/mar-santamaria-arquitecta-muchos-municipios-que-consideramos-consolidados-tienen-carencias-recorrido-mejora",
+      "source": "Xataka",
+      "date": "2026-12-28T20:00:45.000Z"
+    },
+    {
+      "id": 23,
+      "title": "Months ago, recordings of Thiel’s lectures were leaked to The Verge. We have listened to and read transcripts of all four of these lectur…",
+      "url": "https://bsky.app/profile/theverge.com/post/3n5qwjdjaam2t",
+      "source": "The Verge en Bluesky · via The Verge",
+      "date": "2026-12-28T20:00:01.769Z"
+    },
+    {
+      "id": 24,
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "source": "Google AI",
+      "date": "2026-12-28T16:00:00.000Z"
+    },
+    {
+      "id": 25,
+      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "source": "The Verge AI",
+      "date": "2026-12-28T15:13:10.000Z"
+    },
+    {
+      "id": 26,
+      "title": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
+      "url": "https://latent.space/p/ai-media-2026/",
+      "source": "Latent Space",
+      "date": "2026-12-28T15:00:00.000Z"
+    },
+    {
+      "id": 27,
+      "title": "a16z’s Miles Jennings: Why We’re Still Bullish on Crypto Policy!",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9ybDdYRmM5VTFyS2MyVVJ5elBGWTZMQ2xsUUxrclNIRmNlYi12MlJzRTA5Y24xWWhFN0xoNERjNUVIdw?oc=5",
+      "source": "a16z · via YouTube",
+      "date": "2026-12-28T13:00:01.000Z"
+    },
+    {
+      "id": 28,
+      "title": "From Biggest IPO To Largest Funding Round, Startups Set Scores Of New Records In 2026",
+      "url": "https://news.crunchbase.com/startups/biggest-funding-round-venture-year-ipo-records-2026-data/",
+      "source": "Crunchbase News",
+      "date": "2026-12-28T12:00:34.000Z"
+    },
+    {
+      "id": 29,
+      "title": "This invisible light could make indoor air safer",
+      "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
+      "source": "MIT Technology Review",
+      "date": "2026-12-28T10:00:00.000Z"
+    },
+    {
+      "id": 30,
+      "title": "Willow Notetaker for iOS",
+      "url": "https://www.producthunt.com/products/willow-voice",
+      "source": "Product Hunt",
+      "date": "2026-12-28T06:49:33.000Z"
+    },
+    {
+      "id": 31,
+      "title": "Publishing Git repos with a static site generator",
+      "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+      "source": "Simon Willison",
+      "date": "2026-12-27T12:25:25.000Z"
+    }
+  ],
+  "stats": {
+    "posts": 193,
+    "sourcesOk": 61,
+    "sourcesFailed": 2
+  },
+  "generator": "headlines"
+}

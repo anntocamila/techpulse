@@ -1,0 +1,490 @@
+{
+  "id": "2026-12-29-16",
+  "generatedAt": "2026-12-29T16:06:50.157Z",
+  "periodStart": "2026-12-27T16:06:50.157Z",
+  "periodEnd": "2026-12-29T16:06:50.157Z",
+  "title": "Titulares del 29 de diciembre",
+  "subtitle": "220 titulares de las últimas 48 horas, agrupados por categoría y sin resumen editorial.",
+  "sections": [
+    {
+      "topic": "IA",
+      "emoji": "🤖",
+      "category": "ai",
+      "summary": "Titulares recientes de ia. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "TelegramMessenger/TinyASR",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "text": "Google is the latest victim of a cyberattack",
+          "sources": [
+            4
+          ]
+        },
+        {
+          "text": "PlayStation has been training AI on your personal data for months",
+          "sources": [
+            17
+          ]
+        },
+        {
+          "text": "How will we know when we&#8217;ve found life beyond Earth?",
+          "sources": [
+            25
+          ]
+        },
+        {
+          "text": "ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill",
+          "sources": [
+            30
+          ]
+        },
+        {
+          "text": "Accent Bias in Automatic Speech Recognition for South and Southeast Asian English Speakers",
+          "sources": [
+            31
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Labs IA",
+      "emoji": "🧪",
+      "category": "labs",
+      "summary": "Titulares recientes de labs ia. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "Anthropic removes Claude Desktop data collection tool following privacy concerns",
+          "sources": [
+            9
+          ]
+        },
+        {
+          "text": "Canada AI Investment: $1.6B Cohere Stake, $700M Regional",
+          "sources": [
+            19
+          ]
+        },
+        {
+          "text": "'They could pull the plug on us': The European firms dropping American AI",
+          "sources": [
+            23
+          ]
+        },
+        {
+          "text": "We Asked 47 People Which AI Subscriptions They Kept and Cancelled in 2026",
+          "sources": [
+            24
+          ]
+        },
+        {
+          "text": "Key facts: Microsoft 365 Copilot tops 30 million paid seats; usage billing grows; Ives picks it",
+          "sources": [
+            26
+          ]
+        },
+        {
+          "text": "Oxtak Watch runs xAI's Grok Bot on 4G LTE without a paired phone",
+          "sources": [
+            32
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Startups",
+      "emoji": "🚀",
+      "category": "startups",
+      "summary": "Titulares recientes de startups. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "The 18 top logistics and industrial startups from Disrupt Startup Battlefield",
+          "sources": [
+            5
+          ]
+        },
+        {
+          "text": "The Southeast’s Share Of US Venture Funding Has Shrunk To A Pittance",
+          "sources": [
+            21
+          ]
+        },
+        {
+          "text": "Trinkets",
+          "sources": [
+            27
+          ]
+        },
+        {
+          "text": "The most active acquirers of European startups in 2026",
+          "sources": [
+            29
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Negocios",
+      "emoji": "💼",
+      "category": "business",
+      "summary": "Titulares recientes de negocios. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "Nvidia&#8217;s biggest startup bets since 2023, from AI labs to robots",
+          "sources": [
+            2
+          ]
+        },
+        {
+          "text": "Anthropic ends Claude data collection test from desktops after privacy backlash",
+          "sources": [
+            6
+          ]
+        },
+        {
+          "text": "España está cruzando la Antártida con un vehículo impulsado por cometas gigantes que no necesita quemar ni una gota de combustible",
+          "sources": [
+            8
+          ]
+        },
+        {
+          "text": "El Samsung Galaxy Z Fold 9 traería de regreso la función que más reclaman los usuarios",
+          "sources": [
+            10
+          ]
+        },
+        {
+          "text": "Samsung presentará las innovaciones de las startups de C-Lab en CES 2027",
+          "sources": [
+            14
+          ]
+        },
+        {
+          "text": "The best new app of 2026 is the one you made for yourself",
+          "sources": [
+            22
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Eventos",
+      "emoji": "📅",
+      "category": "events",
+      "summary": "Titulares recientes de eventos. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "Two-day agentic AI summit ‘AGENTIX 2K26’ begins at VIIT-Duvvada",
+          "sources": [
+            13
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Tech",
+      "emoji": "💻",
+      "category": "tech",
+      "summary": "Titulares recientes de tech. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "Google says its cloud-testing environment breach happened over Christmas and there is no sign of model tampering or unauthorized access to user or training data (Jeff Stone/Bloomberg)",
+          "sources": [
+            3
+          ]
+        },
+        {
+          "text": "The best AirTag alternative that still uses Apple's Find My network",
+          "sources": [
+            7
+          ]
+        },
+        {
+          "text": "HPE boss says there's no AI bubble, just a possible shortage of bottomless money",
+          "sources": [
+            12
+          ]
+        },
+        {
+          "text": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+          "sources": [
+            15
+          ]
+        },
+        {
+          "text": "The Aeon Pro is an elite controller for the gamer who has everything else",
+          "sources": [
+            16
+          ]
+        },
+        {
+          "text": "A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.",
+          "sources": [
+            20
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Comunidad",
+      "emoji": "💬",
+      "category": "community",
+      "summary": "Titulares recientes de comunidad. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "2026 ended up not only being an incredible year for film, but one that showed the vast range of the medium. And it proved that theaters s…",
+          "sources": [
+            11
+          ]
+        },
+        {
+          "text": "2026 recap: I delegate the work, not the learning",
+          "sources": [
+            18
+          ]
+        },
+        {
+          "text": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion",
+          "sources": [
+            28
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "TelegramMessenger/TinyASR",
+      "url": "https://huggingface.co/TelegramMessenger/TinyASR",
+      "source": "Hugging Face · Modelos",
+      "date": "2026-12-29T16:06:51.021Z"
+    },
+    {
+      "id": 2,
+      "title": "Nvidia&#8217;s biggest startup bets since 2023, from AI labs to robots",
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "source": "TechCrunch",
+      "date": "2026-12-29T16:05:00.000Z"
+    },
+    {
+      "id": 3,
+      "title": "Google says its cloud-testing environment breach happened over Christmas and there is no sign of model tampering or unauthorized access to user or training data (Jeff Stone/Bloomberg)",
+      "url": "https://www.techmeme.com/261229/p10#a261229p10",
+      "source": "Techmeme",
+      "date": "2026-12-29T16:05:00.000Z"
+    },
+    {
+      "id": 4,
+      "title": "Google is the latest victim of a cyberattack",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONm1IOVV4WnRNcS1obVJqdWpxcGphVEFKR3ZDRDBCbTBtMDNlejNQRUpDcFVUcV80Z0Y4MWQwdkVTRGtDR1J1RDg4aUFGbTJ2SjdNUmh0T1JZUGdJbndIRmR5VDNxNF9vVDB3akw2ZDZfVUI2N3RFblAxUEpTb2ZfUVNjakJ1N1B1VnA5NnB1MXU0NzQ?oc=5",
+      "source": "Google News · IA · via The Washington Post",
+      "date": "2026-12-29T16:03:19.000Z"
+    },
+    {
+      "id": 5,
+      "title": "The 18 top logistics and industrial startups from Disrupt Startup Battlefield",
+      "url": "https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/",
+      "source": "TechCrunch Startups",
+      "date": "2026-12-29T16:00:00.000Z"
+    },
+    {
+      "id": 6,
+      "title": "Anthropic ends Claude data collection test from desktops after privacy backlash",
+      "url": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html",
+      "source": "CNBC Tech",
+      "date": "2026-12-29T15:55:32.000Z"
+    },
+    {
+      "id": 7,
+      "title": "The best AirTag alternative that still uses Apple's Find My network",
+      "url": "https://www.engadget.com/2354675/best-airtag-alternatives-uses-apple-find-my-network/",
+      "source": "Engadget",
+      "date": "2026-12-29T15:45:00.000Z"
+    },
+    {
+      "id": 8,
+      "title": "España está cruzando la Antártida con un vehículo impulsado por cometas gigantes que no necesita quemar ni una gota de combustible",
+      "url": "https://www.xataka.com/energia/espana-esta-cruzando-antartida-vehiculo-impulsado-cometas-gigantes-que-no-necesita-quemar-gota-combustible",
+      "source": "Xataka",
+      "date": "2026-12-29T15:30:47.000Z"
+    },
+    {
+      "id": 9,
+      "title": "Anthropic removes Claude Desktop data collection tool following privacy concerns",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRDNGUHY4NThTSWRqNnczTjhQeG5jRHpqLW40cVRYc3k3Y2hmRXh0UHdvQlhqZkx5Z1BjcVU3RllvWDc2U0k0ZDlrdDQycDhQTkY4OWYxcUN0YjdZZzdVaFVsU0xOUTZYUlBxSy13NVJwODhVb0RpTDVmMVQwdGJqOFE2UGN1VGZsYW9GYUxQcXlISHozR0F5UFQxUWR5X2JzemhMUlJnOENfRDhyQjg3eGprQjBVekVlMGtz?oc=5",
+      "source": "Anthropic · via Anadolu Ajansı",
+      "date": "2026-12-29T15:20:31.000Z"
+    },
+    {
+      "id": 10,
+      "title": "El Samsung Galaxy Z Fold 9 traería de regreso la función que más reclaman los usuarios",
+      "url": "https://hipertextual.com/mobile/el-samsung-galaxy-z-fold-9-podria-recuperar-el-soporte-para-el-s-pen/",
+      "source": "Hipertextual",
+      "date": "2026-12-29T15:16:18.000Z"
+    },
+    {
+      "id": 11,
+      "title": "2026 ended up not only being an incredible year for film, but one that showed the vast range of the medium. And it proved that theaters s…",
+      "url": "https://bsky.app/profile/theverge.com/post/3n5sw7tw7qy2b",
+      "source": "The Verge en Bluesky · via The Verge",
+      "date": "2026-12-29T15:00:02.027Z"
+    },
+    {
+      "id": 12,
+      "title": "HPE boss says there's no AI bubble, just a possible shortage of bottomless money",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/29/hpe-boss-says-theres-no-ai-bubble-just-a-possible-shortage-of-bottomless-money/5317461",
+      "source": "The Register",
+      "date": "2026-12-29T14:47:00.000Z"
+    },
+    {
+      "id": 13,
+      "title": "Two-day agentic AI summit ‘AGENTIX 2K26’ begins at VIIT-Duvvada",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVkVvd0doOW1sR3lQSV9GeG0tMUNsX0ZkUUg4OVFQQkgzc0JkU2JpazAwLUlUanpfSExZdFF6WkJDSnRvTGMwVGswWTZGUGM4MENmdlEydUtPLWxoa0h2aV90bi1hT2c2TV90T0xJT0I4bVBweFNQY2JlZHhMY2ZLUENkSXRZYjFpMVlMaHhBWmRFS3BEQUZXVGVwV1pVVV82NmhXRDhyVWMwMmFjWXN5Z1R2dWxXNnVkZkN0X09UOWpaQlhSSTJlNjA2eUHSAdMBQVVfeXFMTzNadVVUcGtVeFhZUjJacGt5YXpXN1VmOG9faG9QQllGa0puajROdXB6M0ZwM21XZ1RGOGdpWFZ2ZjBlOEN3N0FxMnV3cUR3Y0FqSE1QOXpuLXd4dU0xVnZWT1htT3NLajFubjUzMlZnbml0MzE3NG1fNk9TcVVrckY3N29scXZNdEJMNnhFUWFFWjRmanhoMTR0UGZuUDNUMWVNWDVObmxUYURfMldRUTZPNU1NZ2xseklCYnY4eWt2S0dkNkRYOVpvUWxYc3BPUlM0OA?oc=5",
+      "source": "Google News · Eventos tech · via The Hindu",
+      "date": "2026-12-29T14:33:08.000Z"
+    },
+    {
+      "id": 14,
+      "title": "Samsung presentará las innovaciones de las startups de C-Lab en CES 2027",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaDRuRkdfTzZyRk5IWGtILTBUUTJ0eDhTOFJjeC1XeXRuUlJMaWozYUFWZGRGQ1dVUjBXQ0pjaWN6VVJPMEtfb2c3eDA5STA2bjc3UXNPZ3pvcXpiY0t3amNuNWU3LWlObGN5aWZJN0pkcUxjblBndjVPQVdIVk5pUGN5LXdXNDdqVDB1b0F5MWJaMFhNZ1BKU1lHQ1NtcjlzRWc?oc=5",
+      "source": "Google News · Tecnología (ES) · via samsung.com",
+      "date": "2026-12-29T14:17:41.000Z"
+    },
+    {
+      "id": 15,
+      "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "source": "Hacker News",
+      "date": "2026-12-29T14:16:35.000Z"
+    },
+    {
+      "id": 16,
+      "title": "The Aeon Pro is an elite controller for the gamer who has everything else",
+      "url": "https://www.theverge.com/tech/1059344/steelseries-aeon-pro-xbox-pc-controller-review",
+      "source": "The Verge",
+      "date": "2026-12-29T14:00:00.000Z"
+    },
+    {
+      "id": 17,
+      "title": "PlayStation has been training AI on your personal data for months",
+      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "source": "The Verge AI",
+      "date": "2026-12-29T13:57:14.000Z"
+    },
+    {
+      "id": 18,
+      "title": "2026 recap: I delegate the work, not the learning",
+      "url": "https://dev.to/aralroca/2026-recap-i-delegate-the-work-not-the-learning-29bb",
+      "source": "dev.to · IA · via Aral Roca",
+      "date": "2026-12-29T13:28:24.000Z"
+    },
+    {
+      "id": 19,
+      "title": "Canada AI Investment: $1.6B Cohere Stake, $700M Regional",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeS1UUWxpbGRuUkNaZWs1STIxbTAtRkMtRGRtWWszRjFrSXB0M2ZDdlE3QzZmUHBWUTJyZmt5WjVNdjBWTm1IY2ZmRnVXSDQxMWRScDVJVlNBZG0yM0tEMWtkbEJKRVplNGFwUVV1M3c3RUJqR0c1Mmpaa0NFbk95OC1VMzBSUWdSOTgwRms3SzFrX1FJSWJ3?oc=5",
+      "source": "Cohere · via shattered.io",
+      "date": "2026-12-29T13:05:39.000Z"
+    },
+    {
+      "id": 20,
+      "title": "A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.",
+      "url": "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/",
+      "source": "Ars Technica",
+      "date": "2026-12-29T13:00:18.000Z"
+    },
+    {
+      "id": 21,
+      "title": "The Southeast’s Share Of US Venture Funding Has Shrunk To A Pittance",
+      "url": "https://news.crunchbase.com/regional/southeast-us-startup-funding-share-florida-georgia-virginia-carolinas/",
+      "source": "Crunchbase News",
+      "date": "2026-12-29T12:00:23.000Z"
+    },
+    {
+      "id": 22,
+      "title": "The best new app of 2026 is the one you made for yourself",
+      "url": "https://www.fastcompany.com/91662532/the-best-new-app-of-2026-is-the-one-you-made-for-yourself?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
+      "source": "Fast Company Tech",
+      "date": "2026-12-29T12:00:00.000Z"
+    },
+    {
+      "id": 23,
+      "title": "'They could pull the plug on us': The European firms dropping American AI",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbGoySWRMLTdTN0NyUnIyMzQ4cktIY2w3cEotWTRKQzhZSmVaZTc0Yjdub0w0RHVZOEloSGpVNnhEUnFVR1VSMlJ3c0daUTlQM0MtOENDQmd5SmEyUGpnTGJRZXEyYTlLT0lyVjlESE5ZNlFYQm91TXh6Yk9QUTI1Zi1GekFXTzFtNWhrbXp3NA?oc=5",
+      "source": "Mistral AI · via Business Insider",
+      "date": "2026-12-29T10:30:00.000Z"
+    },
+    {
+      "id": 24,
+      "title": "We Asked 47 People Which AI Subscriptions They Kept and Cancelled in 2026",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBCbjYyVHI4X0w3ZXo3cUduYkFadV9zcGdNcW5STk94TEI4UXRhcHpwM1M5OV84Y2o0dnBmNV80clhUaFpNQlJERWpSZXhaUUpCMEhkbWJ1ZEpxSkdOWnY1a2REdGpnLUZ3VUFnM21R?oc=5",
+      "source": "Perplexity · via Techloy",
+      "date": "2026-12-29T10:04:09.000Z"
+    },
+    {
+      "id": 25,
+      "title": "How will we know when we&#8217;ve found life beyond Earth?",
+      "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
+      "source": "MIT Technology Review",
+      "date": "2026-12-29T10:00:00.000Z"
+    },
+    {
+      "id": 26,
+      "title": "Key facts: Microsoft 365 Copilot tops 30 million paid seats; usage billing grows; Ives picks it",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQT3gxbGo2a1hBSjQyYUF3Q095cWxEU1JXcGtXSTBKMXhJUW41c19WeW1fdnpTRHotRmFQNDRUS2psOVh0SW5OTk5lc0FMZ1ZYeW9BVVlvNE9sVGtUYXZrSG9GM1BOZ1lfVFdlT3hBU1JoYzRjOFNRM1BMQTFrUE1MNDdDN3NPTFkwLWthYWc4UGZLak93cndkV21vN2padDBDMnk2REpqZTZULWNWd05CZ3NFSnBTdkczbEtYaFM4aTF2S0IxT0MxMXFLdzFhV1ZFTlgyT0tZMkZmM3dmMERXaWptTXZIendIZkE?oc=5",
+      "source": "Microsoft AI · via TradingView",
+      "date": "2026-12-29T08:00:00.000Z"
+    },
+    {
+      "id": 27,
+      "title": "Trinkets",
+      "url": "https://www.producthunt.com/products/trinkets",
+      "source": "Product Hunt",
+      "date": "2026-12-29T07:28:34.000Z"
+    },
+    {
+      "id": 28,
+      "title": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion",
+      "url": "https://latent.space/p/ainews-declaude/",
+      "source": "Latent Space",
+      "date": "2026-12-29T06:27:20.000Z"
+    },
+    {
+      "id": 29,
+      "title": "The most active acquirers of European startups in 2026",
+      "url": "https://sifted.eu/articles/the-most-active-acquirers-of-european-startups-in-2026/",
+      "source": "Sifted",
+      "date": "2026-12-29T05:00:38.000Z"
+    },
+    {
+      "id": 30,
+      "title": "ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill",
+      "url": "https://arxiv.org/abs/2612.41482",
+      "source": "arXiv cs.AI",
+      "date": "2026-12-29T05:00:00.000Z"
+    },
+    {
+      "id": 31,
+      "title": "Accent Bias in Automatic Speech Recognition for South and Southeast Asian English Speakers",
+      "url": "https://arxiv.org/abs/2612.41478",
+      "source": "arXiv cs.CL",
+      "date": "2026-12-29T05:00:00.000Z"
+    },
+    {
+      "id": 32,
+      "title": "Oxtak Watch runs xAI's Grok Bot on 4G LTE without a paired phone",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeGN0YllWNFAybmxUTUFjNE9UUUdiYzRCUldpTk1mZ2liQ3JQd1BDb2JiTl9sSks3UDZVeFdmdjFUNDBwdjFmb2pZV3ZyWVR6ZmktUC1tczFrdDJlVG9mbGJCbUdERktmRHNfbzc2Q3FOOE9QUmY0Y0dDUE5mZVFMSGUzY1lReXVJVXFDb29ucnV1OFZsZ1o1bQ?oc=5",
+      "source": "xAI · via news.lavx.hu",
+      "date": "2026-12-28T22:16:04.000Z"
+    }
+  ],
+  "stats": {
+    "posts": 220,
+    "sourcesOk": 63,
+    "sourcesFailed": 0
+  },
+  "generator": "headlines"
+}

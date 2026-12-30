@@ -1,0 +1,542 @@
+{
+  "id": "2026-12-30-15",
+  "generatedAt": "2026-12-30T15:47:35.001Z",
+  "periodStart": "2026-12-28T15:47:35.001Z",
+  "periodEnd": "2026-12-30T15:47:35.001Z",
+  "title": "Titulares del 30 de diciembre",
+  "subtitle": "220 titulares de las últimas 48 horas, agrupados por categoría y sin resumen editorial.",
+  "sections": [
+    {
+      "topic": "IA",
+      "emoji": "🤖",
+      "category": "ai",
+      "summary": "Titulares recientes de ia. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "TelegramMessenger/TinyASR",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "text": "Meta AI Chief Apologizes for Language Including Slur He Used at a Private Event",
+          "sources": [
+            12
+          ]
+        },
+        {
+          "text": "Google’s Gemini AI code breach is being investigated by the FBI",
+          "sources": [
+            15
+          ]
+        },
+        {
+          "text": "Job titles of the future: Neural implant trainer",
+          "sources": [
+            27
+          ]
+        },
+        {
+          "text": "Preference elicitation without a fixed method: inferring a multi-criteria method and its parameters with a prior-data fitted network",
+          "sources": [
+            30
+          ]
+        },
+        {
+          "text": "Gifted Education for Capable LLMs: What Sparse Teaching Improves When Every Answer Is Right",
+          "sources": [
+            31
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Labs IA",
+      "emoji": "🧪",
+      "category": "labs",
+      "summary": "Titulares recientes de labs ia. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "How Elon Musk Copied Anthropic’s A.I. and Got Caught",
+          "sources": [
+            6
+          ]
+        },
+        {
+          "text": "The 10 Hottest AI Startup Companies Of 2026",
+          "sources": [
+            13
+          ]
+        },
+        {
+          "text": "Canada's AI champion Cohere and the race for enterprise AI",
+          "sources": [
+            17
+          ]
+        },
+        {
+          "text": "Copilot Licenses Sitting Idle? A Training Plan That WorksMeta",
+          "sources": [
+            22
+          ]
+        },
+        {
+          "text": "\"People Are So Stupid\": Meta's Head of AI Apologized for His Prediction That Neural Networks Would Prevail",
+          "sources": [
+            25
+          ]
+        },
+        {
+          "text": "Aravind Srinivas AI brief",
+          "sources": [
+            29
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Startups",
+      "emoji": "🚀",
+      "category": "startups",
+      "summary": "Titulares recientes de startups. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
+          "sources": [
+            14
+          ]
+        },
+        {
+          "text": "Billion-Dollar Startup Acquisitions Surge As AI And Biotech Fuel M&#038;A Boom",
+          "sources": [
+            21
+          ]
+        },
+        {
+          "text": "a16z generative ai",
+          "sources": [
+            28
+          ]
+        },
+        {
+          "text": "Outpost",
+          "sources": [
+            32
+          ]
+        },
+        {
+          "text": "SpaceX made Future Ventures&#8217; investors a lot of money. Now they want more.",
+          "sources": [
+            35
+          ]
+        },
+        {
+          "text": "Inversión en startups de Latam: balance de 2026 y qué esperar en 2027",
+          "sources": [
+            36
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Negocios",
+      "emoji": "💼",
+      "category": "business",
+      "summary": "Titulares recientes de negocios. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare",
+          "sources": [
+            4
+          ]
+        },
+        {
+          "text": "Las mejores series del año en Disney+",
+          "sources": [
+            9
+          ]
+        },
+        {
+          "text": "España ya compite por una de las grandes gigafactorías de IA de Europa. A un día antes del cierre tiene sede confirmada: Tarragona",
+          "sources": [
+            11
+          ]
+        },
+        {
+          "text": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+          "sources": [
+            16
+          ]
+        },
+        {
+          "text": "5 myths about selling your business debunked",
+          "sources": [
+            19
+          ]
+        },
+        {
+          "text": "El jefe de IA de Meta califica de “retrasados” a los humanos y vaticina que la tecnología terminará por suplantarlos",
+          "sources": [
+            23
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Eventos",
+      "emoji": "📅",
+      "category": "events",
+      "summary": "Titulares recientes de eventos. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "ProServeIT Announces #Empower2027, a Free AI Conference for Nonprofits and Charities",
+          "sources": [
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Tech",
+      "emoji": "💻",
+      "category": "tech",
+      "summary": "Titulares recientes de tech. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "Sources: SpaceX covertly used Anthropic's models to train Grok for over a year; after Anthropic complained in November, SpaceX ended the projects and cut access (New York Times)",
+          "sources": [
+            2
+          ]
+        },
+        {
+          "text": "Why some of your sent emails keep going to spam",
+          "sources": [
+            3
+          ]
+        },
+        {
+          "text": "SpaceX unveils plans to sling satellites at the the Moon",
+          "sources": [
+            7
+          ]
+        },
+        {
+          "text": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
+          "sources": [
+            8
+          ]
+        },
+        {
+          "text": "Customers paid the price for smart gadget companies’ growing pains in 2026",
+          "sources": [
+            18
+          ]
+        },
+        {
+          "text": "Trump Promised to Release the Alien Files. The Results Have Been ‘Pretty Crappy’",
+          "sources": [
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Comunidad",
+      "emoji": "💬",
+      "category": "community",
+      "summary": "Titulares recientes de comunidad. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "FYI discount: if you haven't gotten an annual sub to The Verge...here is a 40% off promo code you can use: AMARINO35",
+          "sources": [
+            10
+          ]
+        },
+        {
+          "text": "Quoting Helen Toner",
+          "sources": [
+            20
+          ]
+        },
+        {
+          "text": "[AINews] AI Engineer Europe: the Major Themes of 2027",
+          "sources": [
+            26
+          ]
+        },
+        {
+          "text": "Pip Gets a Toolbelt: A Storybook Guide to AI Agent Tools, MCP and Permissions",
+          "sources": [
+            33
+          ]
+        },
+        {
+          "text": "2026 Interconnects year in review",
+          "sources": [
+            34
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "TelegramMessenger/TinyASR",
+      "url": "https://huggingface.co/TelegramMessenger/TinyASR",
+      "source": "Hugging Face · Modelos",
+      "date": "2026-12-30T15:47:35.903Z"
+    },
+    {
+      "id": 2,
+      "title": "Sources: SpaceX covertly used Anthropic's models to train Grok for over a year; after Anthropic complained in November, SpaceX ended the projects and cut access (New York Times)",
+      "url": "https://www.techmeme.com/261230/p26#a261230p26",
+      "source": "Techmeme",
+      "date": "2026-12-30T15:45:00.000Z"
+    },
+    {
+      "id": 3,
+      "title": "Why some of your sent emails keep going to spam",
+      "url": "https://www.engadget.com/2350226/why-sent-emails-go-to-spam/",
+      "source": "Engadget",
+      "date": "2026-12-30T15:45:00.000Z"
+    },
+    {
+      "id": 4,
+      "title": "Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare",
+      "url": "https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare/",
+      "source": "TechCrunch",
+      "date": "2026-12-30T15:43:18.000Z"
+    },
+    {
+      "id": 5,
+      "title": "ProServeIT Announces #Empower2027, a Free AI Conference for Nonprofits and Charities",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTVFiNWlyQnpqYWQ3RmJOVDlYTElIQlpxcTV0eTRPb0c0T1BuS2huVFVVcVR4YzFpU25wUDVHSTlDOUJzVXByUFRoZTlnRXRjTUVXTnpCMWhRMEVrbzc5c1NsdC12V0RBUk45RV9TTFBNcjFUSFBLVzRrTHY1NmJxWmQwNkRhSFd4RWM2X3dvNTFxQy1DMk1jbTR2T01JSGk4YjgtamxMdS05RWJJRlFTSFdiUklpRjdfMWFYcWxkV002Zw?oc=5",
+      "source": "Google News · Eventos tech · via EIN News",
+      "date": "2026-12-30T15:31:00.000Z"
+    },
+    {
+      "id": 6,
+      "title": "How Elon Musk Copied Anthropic’s A.I. and Got Caught",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTHo3ZEZ5dGFTVEI4Vy04RlozYVltcTlqUW9Da0p1TnBpVUw3TldYb3VhTzc0bEdQaWYzNy1CZmNGZHJoczJNclNkbGk5OExScXJTZ0J6LXZlYmVRdGR3SFplOHZaWXZRSy12NTVLdDBTWl8xbU4zb2t0YVh5ajctS3NwejRoSDhFa3RPT1Q2blM?oc=5",
+      "source": "Anthropic · via The New York Times",
+      "date": "2026-12-30T15:27:25.000Z"
+    },
+    {
+      "id": 7,
+      "title": "SpaceX unveils plans to sling satellites at the the Moon",
+      "url": "https://www.theregister.com/science/2026/12/30/spacex-unveils-plans-to-sling-satellites-at-the-the-moon/5318627",
+      "source": "The Register",
+      "date": "2026-12-30T15:26:56.000Z"
+    },
+    {
+      "id": 8,
+      "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
+      "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
+      "source": "The Verge",
+      "date": "2026-12-30T15:23:46.000Z"
+    },
+    {
+      "id": 9,
+      "title": "Las mejores series del año en Disney+",
+      "url": "https://hipertextual.com/cine-television/las-mejores-series-del-ano-en-disney/",
+      "source": "Hipertextual",
+      "date": "2026-12-30T15:19:10.000Z"
+    },
+    {
+      "id": 10,
+      "title": "FYI discount: if you haven't gotten an annual sub to The Verge...here is a 40% off promo code you can use: AMARINO35",
+      "url": "https://bsky.app/profile/bluesguy.bsky.social/post/3n5vhje6rqs2b",
+      "source": "The Verge en Bluesky · via Andru",
+      "date": "2026-12-30T15:14:56.951Z"
+    },
+    {
+      "id": 11,
+      "title": "España ya compite por una de las grandes gigafactorías de IA de Europa. A un día antes del cierre tiene sede confirmada: Tarragona",
+      "url": "https://www.xataka.com/empresas-y-economia/espana-compite-grandes-gigafactorias-ia-europa-a-dia-antes-cierre-tiene-sede-confirmada-tarragona",
+      "source": "Xataka",
+      "date": "2026-12-30T15:13:48.000Z"
+    },
+    {
+      "id": 12,
+      "title": "Meta AI Chief Apologizes for Language Including Slur He Used at a Private Event",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPc1M3YTkzdXAxUGRYSG1icEh5UWIxUlR2eE5WLXpNNHlYMXh2RldBT2FpRzhXcUdMaVc1dlFsNlhEMFFaRjg0aWNsN0k1dFhXZjF0S3hCOTVwRHByUGtrbXhaVWxUMXdpRGMyVm51cHhFNG11TGl5dndsb011bXp3UDZqeWo2WXVGMWVEZjdNbE5TcGFfejVfcXp5aENsZTNWLXQ3ellEekFiSnd4RWhCVVd4eVdYVHA3alA2eG9temRVVUR2X2NtdFhvRWdabXJ6dmc?oc=5",
+      "source": "Google News · IA · via U.S. News & World Report",
+      "date": "2026-12-30T15:04:00.000Z"
+    },
+    {
+      "id": 13,
+      "title": "The 10 Hottest AI Startup Companies Of 2026",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcFRXcDQ0djVtbzh6OURsYXhfYXBBeTlGN01tNEZVSjBiMWRRMXY5aWNFMkFfMHpZd1JSOXpfV3BaN0s1Q2tNLWpEWWRfWkVvRDFoTi1tN0hxSGVxaHE1aFRUcUpMZjMyQWpyQjgwdDBmbkVTTFFjS1Rub3lVZXZIcE5n?oc=5",
+      "source": "Mistral AI · via www.crn.com",
+      "date": "2026-12-30T15:00:00.000Z"
+    },
+    {
+      "id": 14,
+      "title": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
+      "url": "https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/",
+      "source": "TechCrunch Startups",
+      "date": "2026-12-30T15:00:00.000Z"
+    },
+    {
+      "id": 15,
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "source": "The Verge AI",
+      "date": "2026-12-30T14:28:47.000Z"
+    },
+    {
+      "id": 16,
+      "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+      "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+      "source": "CNBC Tech",
+      "date": "2026-12-30T13:33:31.000Z"
+    },
+    {
+      "id": 17,
+      "title": "Canada's AI champion Cohere and the race for enterprise AI",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbW9zREpyTU5RTW1GbS1qalBBZl9RWUdYcG5YNnBQMWFiSHA1bkF4ZGs5cGk0VGVpanJ6amdDc3U0SGNpR3pGcG1XMDVFb0NCMTRZMUEzRV94WE01NkwyY0ZsTUNsUnJwaXBVeXJDYlpkY1l1SGJsNktNUFlndjVuVm9tc0h2cXFaZ0dJZjIwTDQ4V0tVYzBVcFEwOWhaTzIzZVRXMU1jdXpxM0dZQ09GQ2lvc054RVZtYk5ic3N3?oc=5",
+      "source": "Cohere · via Siliconindia",
+      "date": "2026-12-30T13:02:07.000Z"
+    },
+    {
+      "id": 18,
+      "title": "Customers paid the price for smart gadget companies’ growing pains in 2026",
+      "url": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/",
+      "source": "Ars Technica",
+      "date": "2026-12-30T13:00:27.000Z"
+    },
+    {
+      "id": 19,
+      "title": "5 myths about selling your business debunked",
+      "url": "https://www.fastcompany.com/91648481/five-myths-about-selling-your-business-debunked-founders-technology-exit-strategy?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
+      "source": "Fast Company Tech",
+      "date": "2026-12-30T12:52:00.000Z"
+    },
+    {
+      "id": 20,
+      "title": "Quoting Helen Toner",
+      "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+      "source": "Simon Willison",
+      "date": "2026-12-30T12:44:22.000Z"
+    },
+    {
+      "id": 21,
+      "title": "Billion-Dollar Startup Acquisitions Surge As AI And Biotech Fuel M&#038;A Boom",
+      "url": "https://news.crunchbase.com/venture/billion-dollar-startup-acquisitions-surge-as-ai-biotech-boom-2026-data/",
+      "source": "Crunchbase News",
+      "date": "2026-12-30T12:00:35.000Z"
+    },
+    {
+      "id": 22,
+      "title": "Copilot Licenses Sitting Idle? A Training Plan That WorksMeta",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOclg4WXZWN041ZEQ5NjFadDZIeGhuX2RhRjRPM3dmOXB6cklUamlTMmdqWHRuT2VvYzhMeUd3WHJ3VEtwaHBhTEw2MWZpbjNjUGhUc0ZHSUFvV3lMZFNDZWJHenJMVmdyaFJkN1RzamZtd1VUVm1NSXEwUmZTaWcwYTY0MGI4cXNic2hIZ1BUUDhBY3ZoNkRkSVdieHFJeVgwMVNmWUV4NnY?oc=5",
+      "source": "Microsoft AI · via Techloy",
+      "date": "2026-12-30T12:00:20.000Z"
+    },
+    {
+      "id": 23,
+      "title": "El jefe de IA de Meta califica de “retrasados” a los humanos y vaticina que la tecnología terminará por suplantarlos",
+      "url": "https://elpais.com/us/2026-12-30/el-jefe-de-ia-de-meta-califica-de-retrasados-a-los-humanos-y-vaticina-que-la-tecnologia-terminara-por-suplantarlos.html",
+      "source": "El País Tecnología",
+      "date": "2026-12-30T11:45:46.000Z"
+    },
+    {
+      "id": 24,
+      "title": "Trump Promised to Release the Alien Files. The Results Have Been ‘Pretty Crappy’",
+      "url": "https://www.wired.com/story/trump-released-alien-files-results-have-been-pretty-crappy/",
+      "source": "Wired",
+      "date": "2026-12-30T11:30:00.000Z"
+    },
+    {
+      "id": 25,
+      "title": "\"People Are So Stupid\": Meta's Head of AI Apologized for His Prediction That Neural Networks Would Prevail",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPLTdUbkY1WlZ5b1A3WDdHaVh6Tk8zZ2RObE5FT2VIWURGeEM0Yl9BSk9YaGJ1cVA4MzQyR0JLcGFFRm14dkhHSFhjVGNiT2NjeHItaE9QVXhucVBXV2pmdU54MXFNWWxNc2pCa1VKd2lQSTJBbFdHNHJNU2ZtOEt1OFdIT2NPSXl6TWFIdDN0VDljVjZUZHdXckVHUGY0R05SeG1Qam5peEx5T2t6cjZEV0RkMGxTNURWMTNkTE1ZUUgwSkpMZlJoU3lzOW15c0NV?oc=5",
+      "source": "Meta AI · via Oninvest",
+      "date": "2026-12-30T10:56:06.000Z"
+    },
+    {
+      "id": 26,
+      "title": "[AINews] AI Engineer Europe: the Major Themes of 2027",
+      "url": "https://latent.space/p/ainews-gemini-4-breach/",
+      "source": "Latent Space",
+      "date": "2026-12-30T10:40:07.000Z"
+    },
+    {
+      "id": 27,
+      "title": "Job titles of the future: Neural implant trainer",
+      "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
+      "source": "MIT Technology Review",
+      "date": "2026-12-30T10:00:00.000Z"
+    },
+    {
+      "id": 28,
+      "title": "a16z generative ai",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1IUWZ4SXI0amtlTnNRRDdnbFNXeWNma3ZaSnRaTUlSM1BGNHlhYlpZenZTVlg1dERKRFpNOXl6NTJVaktiZzNFcThTeXd4SzJXVktBS1FDX0dRY2hHcGVHc0JBbEFBUzdVM1BxWDA1UUZ6UW93?oc=5",
+      "source": "a16z · via Pensamento Verde",
+      "date": "2026-12-30T09:42:37.000Z"
+    },
+    {
+      "id": 29,
+      "title": "Aravind Srinivas AI brief",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB2eC1NZF9FLUFRckUzM3dqY0RRQlBNVFlVQWdsZG50WV9vWllGUHJmYkhfd2d1REJDTjMwa29lU1BKVnNXVFQ1MkE2bjk4Q1c0ZFJCXzhWRlRPbUJlemdvR2t1eGhUMmxtU0xpNm9n?oc=5",
+      "source": "Perplexity · via finance.biggo.com",
+      "date": "2026-12-30T07:51:12.000Z"
+    },
+    {
+      "id": 30,
+      "title": "Preference elicitation without a fixed method: inferring a multi-criteria method and its parameters with a prior-data fitted network",
+      "url": "https://arxiv.org/abs/2612.45468",
+      "source": "arXiv cs.AI",
+      "date": "2026-12-30T05:00:00.000Z"
+    },
+    {
+      "id": 31,
+      "title": "Gifted Education for Capable LLMs: What Sparse Teaching Improves When Every Answer Is Right",
+      "url": "https://arxiv.org/abs/2612.45520",
+      "source": "arXiv cs.CL",
+      "date": "2026-12-30T05:00:00.000Z"
+    },
+    {
+      "id": 32,
+      "title": "Outpost",
+      "url": "https://www.producthunt.com/products/outpost-7",
+      "source": "Product Hunt",
+      "date": "2026-12-30T03:24:33.000Z"
+    },
+    {
+      "id": 33,
+      "title": "Pip Gets a Toolbelt: A Storybook Guide to AI Agent Tools, MCP and Permissions",
+      "url": "https://dev.to/amananandrai/pip-gets-a-toolbelt-a-storybook-guide-to-ai-agent-tools-mcp-and-permissions-16jl",
+      "source": "dev.to · IA · via amananandrai",
+      "date": "2026-12-30T02:15:00.000Z"
+    },
+    {
+      "id": 34,
+      "title": "2026 Interconnects year in review",
+      "url": "https://www.interconnects.ai/p/2026-interconnects-year-in-review",
+      "source": "Interconnects",
+      "date": "2026-12-29T21:40:05.000Z"
+    },
+    {
+      "id": 35,
+      "title": "SpaceX made Future Ventures&#8217; investors a lot of money. Now they want more.",
+      "url": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/",
+      "source": "TechCrunch Venture",
+      "date": "2026-12-29T19:44:30.000Z"
+    },
+    {
+      "id": 36,
+      "title": "Inversión en startups de Latam: balance de 2026 y qué esperar en 2027",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPckVrU2t4ZGRFSWI0MG1Oa1ZiR3pvYV9sY1FzQUVsZEJOTW1hLUUwUjRrRXJ3TTNOeUwtdzgzV3JMUzd6blI4enNHaXRGRVVPN0pFMlllR0pESV9hSm5XZE1RSWhxVzFJNUswQndGRWRXV19Bbnl3MFRKcl96RWFjeVA5MWtNM0t5T1ROOW5BNXhqWjAwbFFCQWRJN2NYczBucW5DWWJlY3ZFbDJ1eEpYZ19hU1Vza1Vt?oc=5",
+      "source": "Startups LatAm · via Emprendedores News",
+      "date": "2026-12-29T13:47:00.000Z"
+    }
+  ],
+  "stats": {
+    "posts": 220,
+    "sourcesOk": 63,
+    "sourcesFailed": 0
+  },
+  "generator": "headlines"
+}

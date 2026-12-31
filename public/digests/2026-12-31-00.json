@@ -1,0 +1,542 @@
+{
+  "id": "2026-12-31-00",
+  "generatedAt": "2026-12-31T00:46:20.891Z",
+  "periodStart": "2026-12-29T00:46:20.891Z",
+  "periodEnd": "2026-12-31T00:46:20.891Z",
+  "title": "Titulares del 31 de diciembre",
+  "subtitle": "220 titulares de las últimas 48 horas, agrupados por categoría y sin resumen editorial.",
+  "sections": [
+    {
+      "topic": "IA",
+      "emoji": "🤖",
+      "category": "ai",
+      "summary": "Titulares recientes de ia. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "TelegramMessenger/TinyASR",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "text": "‘Artificial intelligence is not God and cannot be God’: What LDS Church is teaching about AI",
+          "sources": [
+            4
+          ]
+        },
+        {
+          "text": "Google’s Gemini AI code breach is being investigated by the FBI",
+          "sources": [
+            24
+          ]
+        },
+        {
+          "text": "Job titles of the future: Neural implant trainer",
+          "sources": [
+            29
+          ]
+        },
+        {
+          "text": "Preference elicitation without a fixed method: inferring a multi-criteria method and its parameters with a prior-data fitted network",
+          "sources": [
+            32
+          ]
+        },
+        {
+          "text": "Gifted Education for Capable LLMs: What Sparse Teaching Improves When Every Answer Is Right",
+          "sources": [
+            33
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Labs IA",
+      "emoji": "🧪",
+      "category": "labs",
+      "summary": "Titulares recientes de labs ia. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "Musk on Claude at SpaceX: ‘They did not cut us off, I cut them off’",
+          "sources": [
+            9
+          ]
+        },
+        {
+          "text": "The year in Microsoft: A $357B plunge, a wild rebound, political clashes and buyouts for thousands",
+          "sources": [
+            14
+          ]
+        },
+        {
+          "text": "Europe’s AI champions are scaling without going public",
+          "sources": [
+            17
+          ]
+        },
+        {
+          "text": "ChatGPT, Google, and Perplexity don't give the same answers. Here's why.",
+          "sources": [
+            22
+          ]
+        },
+        {
+          "text": "Canada's AI champion Cohere and the race for enterprise AI",
+          "sources": [
+            25
+          ]
+        },
+        {
+          "text": "\"People Are So Stupid\": Meta's Head of AI Apologized for His Prediction That Neural Networks Would Prevail",
+          "sources": [
+            28
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Startups",
+      "emoji": "🚀",
+      "category": "startups",
+      "summary": "Titulares recientes de startups. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
+          "sources": [
+            23
+          ]
+        },
+        {
+          "text": "Billion-Dollar Startup Acquisitions Surge As AI And Biotech Fuel M&#038;A Boom",
+          "sources": [
+            27
+          ]
+        },
+        {
+          "text": "a16z generative ai",
+          "sources": [
+            30
+          ]
+        },
+        {
+          "text": "AI USB Hub",
+          "sources": [
+            31
+          ]
+        },
+        {
+          "text": "SpaceX made Future Ventures&#8217; investors a lot of money. Now they want more.",
+          "sources": [
+            35
+          ]
+        },
+        {
+          "text": "Inversión en startups de Latam: balance de 2026 y qué esperar en 2027",
+          "sources": [
+            36
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Negocios",
+      "emoji": "💼",
+      "category": "business",
+      "summary": "Titulares recientes de negocios. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "biia, startup de IA de Medellín, apunta a US$2M en 2027",
+          "sources": [
+            5
+          ]
+        },
+        {
+          "text": "A hacker stole Google’s Gemini 4 AI code on Christmas",
+          "sources": [
+            12
+          ]
+        },
+        {
+          "text": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
+          "sources": [
+            13
+          ]
+        },
+        {
+          "text": "Corea del Sur está viviendo algo que no se veía desde hacía siete décadas: un año sin una sola adopción extranjera",
+          "sources": [
+            18
+          ]
+        },
+        {
+          "text": "Is Kalshi stacked against the little guy?",
+          "sources": [
+            19
+          ]
+        },
+        {
+          "text": "Más de 200 portátiles Asus sufren un fallo de seguridad grave que no será corregido: ¿está el tuyo en la lista?",
+          "sources": [
+            20
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Eventos",
+      "emoji": "📅",
+      "category": "events",
+      "summary": "Titulares recientes de eventos. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "Vandal Men Return to Conference Play Against Utah Tech",
+          "sources": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Tech",
+      "emoji": "💻",
+      "category": "tech",
+      "summary": "Titulares recientes de tech. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "US agencies call DSA, deprecated Diffie-Hellman groups, and pairing-based cryptography the most vulnerable to AI labs' findings and urge immediate mitigation (David DiMolfetta/Nextgov/FCW)",
+          "sources": [
+            3
+          ]
+        },
+        {
+          "text": "The TVs from CES 2027 that have been announced so far",
+          "sources": [
+            6
+          ]
+        },
+        {
+          "text": "The EPA won’t pull the plug on its online archive just yet",
+          "sources": [
+            8
+          ]
+        },
+        {
+          "text": "NIST – Cryptographic Algorithm Transitions",
+          "sources": [
+            10
+          ]
+        },
+        {
+          "text": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
+          "sources": [
+            15
+          ]
+        },
+        {
+          "text": "Bringing old OSes back to life on modern hardware",
+          "sources": [
+            16
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Comunidad",
+      "emoji": "💬",
+      "category": "community",
+      "summary": "Titulares recientes de comunidad. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "The EPA is delaying plans to take down 30 years of environmental records.",
+          "sources": [
+            7
+          ]
+        },
+        {
+          "text": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+          "sources": [
+            11
+          ]
+        },
+        {
+          "text": "changelog-bot v1.0.0 Is Here!! 🎉🤖",
+          "sources": [
+            21
+          ]
+        },
+        {
+          "text": "Quoting Helen Toner",
+          "sources": [
+            26
+          ]
+        },
+        {
+          "text": "2026 Interconnects year in review",
+          "sources": [
+            34
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "TelegramMessenger/TinyASR",
+      "url": "https://huggingface.co/TelegramMessenger/TinyASR",
+      "source": "Hugging Face · Modelos",
+      "date": "2026-12-31T00:46:21.797Z"
+    },
+    {
+      "id": 2,
+      "title": "Vandal Men Return to Conference Play Against Utah Tech",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQM1c0d1pab0xOQU96aV92VmVNT0FRTk53NEN3Nng2NXBBRHRHRGdld3BwUi1PTzVDT3phU095dGFjMWpTUE5zWU5uZWxvYnE3RE9oSzlGbDF0UHFnYkZLS2duUS1vQlNWN05EdU5XbDVCN21DNmdNZGJFNXFSSTFUVGJPLWJYb1pqdEd3TTBwcVpMVDhXN1dtQThZWTZkQ2ZreTlkbDhFM2ItaG5FWVhqZkZidw?oc=5",
+      "source": "Google News · Eventos tech · via University of Idaho Athletics",
+      "date": "2026-12-31T00:42:43.000Z"
+    },
+    {
+      "id": 3,
+      "title": "US agencies call DSA, deprecated Diffie-Hellman groups, and pairing-based cryptography the most vulnerable to AI labs' findings and urge immediate mitigation (David DiMolfetta/Nextgov/FCW)",
+      "url": "https://www.techmeme.com/261230/p35#a261230p35",
+      "source": "Techmeme",
+      "date": "2026-12-31T00:35:02.000Z"
+    },
+    {
+      "id": 4,
+      "title": "‘Artificial intelligence is not God and cannot be God’: What LDS Church is teaching about AI",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNW4tSGo5T2E4ZWdLLThjeTFiVVYyZ2FGdlNiaXBVM08xcUY3eENxUzhqM1c0dEpQQkpqdWxoU0N1Q1UyN0NLWWdfMmZyODl3UHhRTnRjbFMxaDU1c3FLcU9kUzA5UTJXUFU5RWNXQzB2cjdLYm9GUEw5X05scm05Ri1KT3BQbk1ibkFCcFVTR1lpMG4yeGJsQ2VzcHlyV1lCNE9NRVZ1TDB1TWxHaVRKVk1zWWg4NmpVeHNNaXNqc2RWamJiUWhR?oc=5",
+      "source": "Google News · IA · via East Idaho News",
+      "date": "2026-12-31T00:30:00.000Z"
+    },
+    {
+      "id": 5,
+      "title": "biia, startup de IA de Medellín, apunta a US$2M en 2027",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSWVMUEE4S0s4NEd5TFB5OC1qVGZuMl96RDZITkYtYjJOQ2xyRlhWWUZTMFF4NHg2Q0tWLWctcXZLOVFHQ2Fld1NpZ2tmcUp5OG54Zm8yTkhmc01iSHdkVEhRMGVXcGt2MG1uWFNUdGlIY29nd2s3aXBFWG1XUUM3cm1oeEExdU5HcnVZ?oc=5",
+      "source": "Google News · Tecnología (ES) · via El Ecosistema Startup",
+      "date": "2026-12-30T23:51:27.000Z"
+    },
+    {
+      "id": 6,
+      "title": "The TVs from CES 2027 that have been announced so far",
+      "url": "https://www.engadget.com/2360609/the-tvs-from-ces-2027-that-have-been-announced/",
+      "source": "Engadget",
+      "date": "2026-12-30T23:04:48.000Z"
+    },
+    {
+      "id": 7,
+      "title": "The EPA is delaying plans to take down 30 years of environmental records.",
+      "url": "https://bsky.app/profile/theverge.com/post/3n5wbjrd4sz2j",
+      "source": "The Verge en Bluesky · via The Verge",
+      "date": "2026-12-30T23:00:27.000Z"
+    },
+    {
+      "id": 8,
+      "title": "The EPA won’t pull the plug on its online archive just yet",
+      "url": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
+      "source": "The Verge",
+      "date": "2026-12-30T22:59:07.000Z"
+    },
+    {
+      "id": 9,
+      "title": "Musk on Claude at SpaceX: ‘They did not cut us off, I cut them off’",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMnRFZGZyU2wzeFlMR3MyMzY0dTMtMlhkRExaQi1WaGRwVnFUU2dvbzUxTExDUi1EUHJ4bDNJV1NPVjZQOTRoSG1uYmFVRjlFNHMzRzhpdWtMZGZtM3ZIOUxHMW44TFlkZEJPWk5hT0RJbGVlemNJaUtuclBrTGVGeWUwUko?oc=5",
+      "source": "Anthropic · via The Next Web",
+      "date": "2026-12-30T22:57:46.000Z"
+    },
+    {
+      "id": 10,
+      "title": "NIST – Cryptographic Algorithm Transitions",
+      "url": "https://csrc.nist.gov/projects/crypto-transitions",
+      "source": "Hacker News",
+      "date": "2026-12-30T22:47:32.000Z"
+    },
+    {
+      "id": 11,
+      "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+      "url": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/",
+      "source": "Latent Space",
+      "date": "2026-12-30T22:45:31.000Z"
+    },
+    {
+      "id": 12,
+      "title": "A hacker stole Google’s Gemini 4 AI code on Christmas",
+      "url": "https://www.fastcompany.com/91664648/google-ai-hack-cyber?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
+      "source": "Fast Company Tech",
+      "date": "2026-12-30T22:29:01.000Z"
+    },
+    {
+      "id": 13,
+      "title": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
+      "url": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
+      "source": "CNBC Tech",
+      "date": "2026-12-30T22:21:39.000Z"
+    },
+    {
+      "id": 14,
+      "title": "The year in Microsoft: A $357B plunge, a wild rebound, political clashes and buyouts for thousands",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRnhIWWVXbVl5X0dxOWcyTVM0ZnhBaHRyUkpjU08yRFpQUjFWVzhtdGpOb2pFc2dwMjFFRUk2STd3bklOZFpLaXRqNWlVM0pab2xEdXBlSDBQWmdhX201VFExcmxmZHNhQ3p6clR4Um9PR05OUVQ3Y1FWTFlVX1RSNXhRY2VBSDFJbWpSS3lfMmVOSDcyaFdQYTQ2VXRTbkRIeVdfNmJPNVpwTzFZVTFxUDlsOE92MjhWTldBRTFzUFRKaW8?oc=5",
+      "source": "Microsoft AI · via GeekWire",
+      "date": "2026-12-30T21:12:35.000Z"
+    },
+    {
+      "id": 15,
+      "title": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
+      "url": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/",
+      "source": "Ars Technica",
+      "date": "2026-12-30T21:07:58.000Z"
+    },
+    {
+      "id": 16,
+      "title": "Bringing old OSes back to life on modern hardware",
+      "url": "https://www.theregister.com/on-prem/2026/12/30/bringing-old-oses-back-to-life-on-modern-hardware/5318633",
+      "source": "The Register",
+      "date": "2026-12-30T20:01:59.000Z"
+    },
+    {
+      "id": 17,
+      "title": "Europe’s AI champions are scaling without going public",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBOVjJvXzBHV0h5YVktaVhWTkdHbzJBN295ejRsQTVLbFpaNGM2amQ4bkRycFNSaElrajhkalExT3ZROWJkZDhjZERDUm5aelZDcGR0MFBkMUpGQU1NR0xwQ0ZJc2RaY3BmVTFhWjE3ZHFHejNOYlg5MV96OWc?oc=5",
+      "source": "Mistral AI · via The Next Web",
+      "date": "2026-12-30T19:51:46.000Z"
+    },
+    {
+      "id": 18,
+      "title": "Corea del Sur está viviendo algo que no se veía desde hacía siete décadas: un año sin una sola adopción extranjera",
+      "url": "https://www.xataka.com/magnet/corea-sur-esta-viviendo-algo-que-no-se-veia-siete-decadas-ano-sola-adopcion-extranjera",
+      "source": "Xataka",
+      "date": "2026-12-30T19:00:47.000Z"
+    },
+    {
+      "id": 19,
+      "title": "Is Kalshi stacked against the little guy?",
+      "url": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/",
+      "source": "TechCrunch",
+      "date": "2026-12-30T18:49:46.000Z"
+    },
+    {
+      "id": 20,
+      "title": "Más de 200 portátiles Asus sufren un fallo de seguridad grave que no será corregido: ¿está el tuyo en la lista?",
+      "url": "https://hipertextual.com/hardware/vulnerabilidad-touchpad-portatiles-asus/",
+      "source": "Hipertextual",
+      "date": "2026-12-30T18:40:00.000Z"
+    },
+    {
+      "id": 21,
+      "title": "changelog-bot v1.0.0 Is Here!! 🎉🤖",
+      "url": "https://dev.to/necoz/changelog-bot-v100-is-here-1gcl",
+      "source": "dev.to · IA · via nyaomaru",
+      "date": "2026-12-30T17:22:49.000Z"
+    },
+    {
+      "id": 22,
+      "title": "ChatGPT, Google, and Perplexity don't give the same answers. Here's why.",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOWWw5dUNKZVZlRTBldEtWTXd2czIyQ2stalUxNklQaDNsYUhJbzRGczFCd2dOX1VkMGxNLVlGdk13VFd0ZGhkUTF1RjU3QzRyemFsV1I1TXJkZGRuWXhfU1pWTGtKX0JQOHExaTBpd245V0YzRjl6LXJRODluRmpzalZHVG9Dd3FBNFFFNGxObXZLVi1waTNVb21DdEN3V08zY2RuZjZ3OXN3dFNfQTkyTDFWakcyZmI4ZnBDZzhYTm9HcGh2UE4ydk91bTl6UjFEcmNWOTl5eWVZMXlMNHN3bA?oc=5",
+      "source": "Perplexity · via KPVI",
+      "date": "2026-12-30T15:05:08.000Z"
+    },
+    {
+      "id": 23,
+      "title": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
+      "url": "https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/",
+      "source": "TechCrunch Startups",
+      "date": "2026-12-30T15:00:00.000Z"
+    },
+    {
+      "id": 24,
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "source": "The Verge AI",
+      "date": "2026-12-30T14:28:47.000Z"
+    },
+    {
+      "id": 25,
+      "title": "Canada's AI champion Cohere and the race for enterprise AI",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbW9zREpyTU5RTW1GbS1qalBBZl9RWUdYcG5YNnBQMWFiSHA1bkF4ZGs5cGk0VGVpanJ6amdDc3U0SGNpR3pGcG1XMDVFb0NCMTRZMUEzRV94WE01NkwyY0ZsTUNsUnJwaXBVeXJDYlpkY1l1SGJsNktNUFlndjVuVm9tc0h2cXFaZ0dJZjIwTDQ4V0tVYzBVcFEwOWhaTzIzZVRXMU1jdXpxM0dZQ09GQ2lvc054RVZtYk5ic3N3?oc=5",
+      "source": "Cohere · via SiliconIndia",
+      "date": "2026-12-30T13:01:36.000Z"
+    },
+    {
+      "id": 26,
+      "title": "Quoting Helen Toner",
+      "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+      "source": "Simon Willison",
+      "date": "2026-12-30T12:44:22.000Z"
+    },
+    {
+      "id": 27,
+      "title": "Billion-Dollar Startup Acquisitions Surge As AI And Biotech Fuel M&#038;A Boom",
+      "url": "https://news.crunchbase.com/venture/billion-dollar-startup-acquisitions-surge-as-ai-biotech-boom-2026-data/",
+      "source": "Crunchbase News",
+      "date": "2026-12-30T12:00:35.000Z"
+    },
+    {
+      "id": 28,
+      "title": "\"People Are So Stupid\": Meta's Head of AI Apologized for His Prediction That Neural Networks Would Prevail",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPLTdUbkY1WlZ5b1A3WDdHaVh6Tk8zZ2RObE5FT2VIWURGeEM0Yl9BSk9YaGJ1cVA4MzQyR0JLcGFFRm14dkhHSFhjVGNiT2NjeHItaE9QVXhucVBXV2pmdU54MXFNWWxNc2pCa1VKd2lQSTJBbFdHNHJNU2ZtOEt1OFdIT2NPSXl6TWFIdDN0VDljVjZUZHdXckVHUGY0R05SeG1Qam5peEx5T2t6cjZEV0RkMGxTNURWMTNkTE1ZUUgwSkpMZlJoU3lzOW15c0NV?oc=5",
+      "source": "Meta AI · via Oninvest",
+      "date": "2026-12-30T10:56:06.000Z"
+    },
+    {
+      "id": 29,
+      "title": "Job titles of the future: Neural implant trainer",
+      "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
+      "source": "MIT Technology Review",
+      "date": "2026-12-30T10:00:00.000Z"
+    },
+    {
+      "id": 30,
+      "title": "a16z generative ai",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1IUWZ4SXI0amtlTnNRRDdnbFNXeWNma3ZaSnRaTUlSM1BGNHlhYlpZenZTVlg1dERKRFpNOXl6NTJVaktiZzNFcThTeXd4SzJXVktBS1FDX0dRY2hHcGVHc0JBbEFBUzdVM1BxWDA1UUZ6UW93?oc=5",
+      "source": "a16z · via Pensamento Verde",
+      "date": "2026-12-30T09:42:37.000Z"
+    },
+    {
+      "id": 31,
+      "title": "AI USB Hub",
+      "url": "https://www.producthunt.com/products/ai-usb-hub",
+      "source": "Product Hunt",
+      "date": "2026-12-30T05:44:16.000Z"
+    },
+    {
+      "id": 32,
+      "title": "Preference elicitation without a fixed method: inferring a multi-criteria method and its parameters with a prior-data fitted network",
+      "url": "https://arxiv.org/abs/2612.45468",
+      "source": "arXiv cs.AI",
+      "date": "2026-12-30T05:00:00.000Z"
+    },
+    {
+      "id": 33,
+      "title": "Gifted Education for Capable LLMs: What Sparse Teaching Improves When Every Answer Is Right",
+      "url": "https://arxiv.org/abs/2612.45520",
+      "source": "arXiv cs.CL",
+      "date": "2026-12-30T05:00:00.000Z"
+    },
+    {
+      "id": 34,
+      "title": "2026 Interconnects year in review",
+      "url": "https://www.interconnects.ai/p/2026-interconnects-year-in-review",
+      "source": "Interconnects",
+      "date": "2026-12-29T21:40:05.000Z"
+    },
+    {
+      "id": 35,
+      "title": "SpaceX made Future Ventures&#8217; investors a lot of money. Now they want more.",
+      "url": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/",
+      "source": "TechCrunch Venture",
+      "date": "2026-12-29T19:44:30.000Z"
+    },
+    {
+      "id": 36,
+      "title": "Inversión en startups de Latam: balance de 2026 y qué esperar en 2027",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPckVrU2t4ZGRFSWI0MG1Oa1ZiR3pvYV9sY1FzQUVsZEJOTW1hLUUwUjRrRXJ3TTNOeUwtdzgzV3JMUzd6blI4enNHaXRGRVVPN0pFMlllR0pESV9hSm5XZE1RSWhxVzFJNUswQndGRWRXV19Bbnl3MFRKcl96RWFjeVA5MWtNM0t5T1ROOW5BNXhqWjAwbFFCQWRJN2NYczBucW5DWWJlY3ZFbDJ1eEpYZ19hU1Vza1Vt?oc=5",
+      "source": "Startups LatAm · via Emprendedores News",
+      "date": "2026-12-29T13:47:00.000Z"
+    }
+  ],
+  "stats": {
+    "posts": 220,
+    "sourcesOk": 63,
+    "sourcesFailed": 0
+  },
+  "generator": "headlines"
+}

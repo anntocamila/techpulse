@@ -1,0 +1,503 @@
+{
+  "id": "2027-01-01-16",
+  "generatedAt": "2027-01-01T16:15:26.048Z",
+  "periodStart": "2026-12-30T16:15:26.048Z",
+  "periodEnd": "2027-01-01T16:15:26.048Z",
+  "title": "Titulares del 1 de enero",
+  "subtitle": "205 titulares de las últimas 48 horas, agrupados por categoría y sin resumen editorial.",
+  "sections": [
+    {
+      "topic": "IA",
+      "emoji": "🤖",
+      "category": "ai",
+      "summary": "Titulares recientes de ia. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "TelegramMessenger/TinyASR",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "text": "Del. Michael Feggans unveils 2027 artificial intelligence and cybersecurity legislative agenda",
+          "sources": [
+            3
+          ]
+        },
+        {
+          "text": "Meet the new tech laws of 2027",
+          "sources": [
+            9
+          ]
+        },
+        {
+          "text": "Until breathing feels good",
+          "sources": [
+            15
+          ]
+        },
+        {
+          "text": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
+          "sources": [
+            19
+          ]
+        },
+        {
+          "text": "Do Structured Rationale Prompts Improve Probability Estimates? A Retrospective Metaculus Study",
+          "sources": [
+            20
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Labs IA",
+      "emoji": "🧪",
+      "category": "labs",
+      "summary": "Titulares recientes de labs ia. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "Hackers targeted Anthropic in Christmas AI breach that exposed Google code",
+          "sources": [
+            11
+          ]
+        },
+        {
+          "text": "Anthropic Ranks Ahead of Microsoft and OpenAI as AI Partner for Tech Chiefs",
+          "sources": [
+            16
+          ]
+        },
+        {
+          "text": "Can you buy xAI stock? Not separately: Grok's maker is part of SpaceX, which trades as SPCX",
+          "sources": [
+            21
+          ]
+        },
+        {
+          "text": "Intruder Breached Mistral AI’s Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+          "sources": [
+            27
+          ]
+        },
+        {
+          "text": "Video interview: Why AMD partners with Cohere",
+          "sources": [
+            30
+          ]
+        },
+        {
+          "text": "Keeping children entertained is hard work but Perplexity has proven very helpful",
+          "sources": [
+            32
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Startups",
+      "emoji": "🚀",
+      "category": "startups",
+      "summary": "Titulares recientes de startups. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "a16z Investor Outlook for 2027: AI Agents Will Become Your “Middle Managers”",
+          "sources": [
+            25
+          ]
+        },
+        {
+          "text": "Xiaomi-Robotics-2",
+          "sources": [
+            28
+          ]
+        },
+        {
+          "text": "Nearly 190 new unicorns were minted in 2026 — here they are",
+          "sources": [
+            29
+          ]
+        },
+        {
+          "text": "The funding records broken by European startups in 2026",
+          "sources": [
+            33
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Negocios",
+      "emoji": "💼",
+      "category": "business",
+      "summary": "Titulares recientes de negocios. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "China está construyendo aerogeneradores gigantes y hay algo que preocupa a los científicos: alterar el clima local",
+          "sources": [
+            2
+          ]
+        },
+        {
+          "text": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+          "sources": [
+            14
+          ]
+        },
+        {
+          "text": "&#8216;INK. El escándalo es noticia&#8217; (★★★½☆): Danny Boyle retrata sin piedad el periodismo de clickbait",
+          "sources": [
+            18
+          ]
+        },
+        {
+          "text": "El gobierno asegura participación en startup de inteligencia artificial antes de 2027",
+          "sources": [
+            24
+          ]
+        },
+        {
+          "text": "The government squeezes in one more startup stake before 2027",
+          "sources": [
+            26
+          ]
+        },
+        {
+          "text": "Anthropic frena una tentativa de ciberataque apenas días después del robo de código que sufrió la IA de Google",
+          "sources": [
+            31
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Eventos",
+      "emoji": "📅",
+      "category": "events",
+      "summary": "Titulares recientes de eventos. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "LeTourneau University president discusses ethics of AI development at Anthropic summit",
+          "sources": [
+            13
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Tech",
+      "emoji": "💻",
+      "category": "tech",
+      "summary": "Titulares recientes de tech. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "Disney rings in the new year with full trailer for Ahsoka S2",
+          "sources": [
+            6
+          ]
+        },
+        {
+          "text": "Some US data center developers are offering cash payments and \"rebates\" to residents to back their projects, as well as hiring \"local liaisons\" to persuade them (Zehra Munir/Financial Times)",
+          "sources": [
+            7
+          ]
+        },
+        {
+          "text": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
+          "sources": [
+            8
+          ]
+        },
+        {
+          "text": "localhost has automatic subdomains",
+          "sources": [
+            10
+          ]
+        },
+        {
+          "text": "Hyte Y50 Review: A PC Case With Endless Aura",
+          "sources": [
+            12
+          ]
+        },
+        {
+          "text": "The rise of the alt AI accelerators",
+          "sources": [
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Comunidad",
+      "emoji": "💬",
+      "category": "community",
+      "summary": "Titulares recientes de comunidad. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "My Instagram, locally: backing up 10,000 posts and making them searchable (vibecoded, of course)",
+          "sources": [
+            4
+          ]
+        },
+        {
+          "text": "New year, new entries to the public domain.",
+          "sources": [
+            5
+          ]
+        },
+        {
+          "text": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
+          "sources": [
+            22
+          ]
+        },
+        {
+          "text": "Quoting Ben Collins",
+          "sources": [
+            23
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "TelegramMessenger/TinyASR",
+      "url": "https://huggingface.co/TelegramMessenger/TinyASR",
+      "source": "Hugging Face · Modelos",
+      "date": "2027-01-01T16:15:26.822Z"
+    },
+    {
+      "id": 2,
+      "title": "China está construyendo aerogeneradores gigantes y hay algo que preocupa a los científicos: alterar el clima local",
+      "url": "https://www.xataka.com/energia/china-esta-construyendo-aerogeneradores-gigantes-hay-algo-que-preocupa-a-cientificos-pueden-alterar-clima-local",
+      "source": "Xataka",
+      "date": "2027-01-01T16:02:47.000Z"
+    },
+    {
+      "id": 3,
+      "title": "Del. Michael Feggans unveils 2027 artificial intelligence and cybersecurity legislative agenda",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSy1kVTVoTUxDT2k5bk56RTlaR3hVbzlxMzI4UHlqbXdfQ1VLWTNzd1pmN2NSbm90VFB1ZnJidnoxVnFubmxDYWFmWUpSaUtNeWxTY0ltd0NHUXpYQXUxRHU1OU9Ra1FiWWpxQWRlNU9kNHBwdy1ROVd1bDQxd1pwYWl2bTdNTFktMUZzMUctbjNXVmtpdDNVSjNBMkNFWWFDVkJ0T3RQWF9rc3IxZFZlZUhOQzhhbzlSUXhaTdIBwgFBVV95cUxOeFpvdGdIb2tXNWc2ZzNCY05qaHhpbXhaNExmSmJveTZZbzl6UEJCcTViMXd4WGpoNnZnLXJUV3BhaWJRVk5JV1Itb3M0V1R2NkdnX1Q5OURRalZkckIyZGhVeTd2cUxiWlEyX1VlLXVqZ2lYc3l4MXlYS1F4NnRhTWg1a01QUjliaUJjUTVTZjdhRmM0U2ZWN3NJdjdGd183cHBQU3VFcjc4R1JWTDdTbmlfbTFjeS1lMHZKM1FVUklsZw?oc=5",
+      "source": "Google News · IA · via WAVY.com",
+      "date": "2027-01-01T15:59:48.000Z"
+    },
+    {
+      "id": 4,
+      "title": "My Instagram, locally: backing up 10,000 posts and making them searchable (vibecoded, of course)",
+      "url": "https://dev.to/dvddpl/my-instagram-locally-backing-up-10000-posts-and-making-them-searchable-vibecoded-of-course-2jbc",
+      "source": "dev.to · IA · via Davide de Paolis",
+      "date": "2027-01-01T15:02:13.000Z"
+    },
+    {
+      "id": 5,
+      "title": "New year, new entries to the public domain.",
+      "url": "https://bsky.app/profile/theverge.com/post/3n62ff4ll7z2t",
+      "source": "The Verge en Bluesky · via The Verge",
+      "date": "2027-01-01T14:20:05.000Z"
+    },
+    {
+      "id": 6,
+      "title": "Disney rings in the new year with full trailer for Ahsoka S2",
+      "url": "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/",
+      "source": "Ars Technica",
+      "date": "2027-01-01T14:11:07.000Z"
+    },
+    {
+      "id": 7,
+      "title": "Some US data center developers are offering cash payments and \"rebates\" to residents to back their projects, as well as hiring \"local liaisons\" to persuade them (Zehra Munir/Financial Times)",
+      "url": "https://www.techmeme.com/270101/p7#a270101p7",
+      "source": "Techmeme",
+      "date": "2027-01-01T14:01:22.000Z"
+    },
+    {
+      "id": 8,
+      "title": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
+      "url": "https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein",
+      "source": "The Verge",
+      "date": "2027-01-01T14:00:00.000Z"
+    },
+    {
+      "id": 9,
+      "title": "Meet the new tech laws of 2027",
+      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "source": "The Verge AI",
+      "date": "2027-01-01T13:00:00.000Z"
+    },
+    {
+      "id": 10,
+      "title": "localhost has automatic subdomains",
+      "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+      "source": "Hacker News",
+      "date": "2027-01-01T12:46:10.000Z"
+    },
+    {
+      "id": 11,
+      "title": "Hackers targeted Anthropic in Christmas AI breach that exposed Google code",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1HU1dkb0FtSUdOZ2c0WEZpQWxOT21lSmJrR1llUzhROTVRdGllVWVQbExkMjAzZW9MTE1rNF9tYVVHeUcwUGx4Z29aQU8xQmEwMWo0Qmt4bFRpZG9QTWpVRkJ4alhUazQwXzZuWHZUcXhDcUo5MXR2RHpQM0o?oc=5",
+      "source": "Anthropic · via Mashable",
+      "date": "2027-01-01T12:07:02.000Z"
+    },
+    {
+      "id": 12,
+      "title": "Hyte Y50 Review: A PC Case With Endless Aura",
+      "url": "https://www.wired.com/review/hyte-y50/",
+      "source": "Wired",
+      "date": "2027-01-01T12:00:00.000Z"
+    },
+    {
+      "id": 13,
+      "title": "LeTourneau University president discusses ethics of AI development at Anthropic summit",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOX2lwaXpXSDFnY1N4RUE5WTNvc1RIV2dLLUZmUW53azROSnZTRE9sTEtTalF1djhTVDhPSlpkUEZVOFctSlVaSm16RTg5QlJRdTFuZFJwZlZfVTdjTnFrZGJZWXRhOXRGdGZYSzh1NmF5d0o3d3ZPMnJKVHdXWHktQ1hCV3l4ZHBFajN5Z0pZUE5OR09zdnhpbXA1MmJQMFJoTXY1dlhaYWcyTkhWbTlXX0pTc0lFZW9KVHZuOU9IX20?oc=5",
+      "source": "Google News · Eventos tech · via Longview News-Journal",
+      "date": "2027-01-01T11:47:17.000Z"
+    },
+    {
+      "id": 14,
+      "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+      "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+      "source": "CNBC Tech",
+      "date": "2027-01-01T11:00:01.000Z"
+    },
+    {
+      "id": 15,
+      "title": "Until breathing feels good",
+      "url": "https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/",
+      "source": "MIT Technology Review",
+      "date": "2027-01-01T10:00:00.000Z"
+    },
+    {
+      "id": 16,
+      "title": "Anthropic Ranks Ahead of Microsoft and OpenAI as AI Partner for Tech Chiefs",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWWtWVElCemx5MXhwOXhBLWQyWUV5TEJvVmwyanF1bjlPd2FIcFF0b083LVJ3QVpOMlZwelczOURUdXVzVUpsUjdXbEVoeWl2eTEwMlJneUJIbk8xV3ZLejFnSk9fYVl3bS1kNXdXemYtWEZsZjAxMldpelpGaDlsX1hTRUotV1ZRelhnM0RDc1N6TFlsbnZ2c1BsemlEZVFlWDJPRnpOOHg2d01t?oc=5",
+      "source": "Microsoft AI · via upday News",
+      "date": "2027-01-01T09:19:47.000Z"
+    },
+    {
+      "id": 17,
+      "title": "The rise of the alt AI accelerators",
+      "url": "https://www.theregister.com/hpc/2027/01/01/the-rise-of-the-alt-ai-accelerators/5313280",
+      "source": "The Register",
+      "date": "2027-01-01T09:14:00.000Z"
+    },
+    {
+      "id": 18,
+      "title": "&#8216;INK. El escándalo es noticia&#8217; (★★★½☆): Danny Boyle retrata sin piedad el periodismo de clickbait",
+      "url": "https://hipertextual.com/cine-television/ink-el-escandalo-es-noticia-critica/",
+      "source": "Hipertextual",
+      "date": "2027-01-01T09:00:00.000Z"
+    },
+    {
+      "id": 19,
+      "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
+      "url": "https://arxiv.org/abs/2612.49216",
+      "source": "arXiv cs.AI",
+      "date": "2027-01-01T05:00:00.000Z"
+    },
+    {
+      "id": 20,
+      "title": "Do Structured Rationale Prompts Improve Probability Estimates? A Retrospective Metaculus Study",
+      "url": "https://arxiv.org/abs/2612.49225",
+      "source": "arXiv cs.CL",
+      "date": "2027-01-01T05:00:00.000Z"
+    },
+    {
+      "id": 21,
+      "title": "Can you buy xAI stock? Not separately: Grok's maker is part of SpaceX, which trades as SPCX",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUEV0czJtWS1hZzBOeGtMYlRycVNzcVFkY0RsM0FaUVNLbV9Ib1czNG9MeEt4dVA5cG9iVWFmS2ExaVh4dk9FV3NkbHFhbXlRX2RoYkRMTVk1bDVYQlpxSnAxZVp2c3FPcEtXRzdGYm5Kc01EMHVseU9TNl9hLUFPbTVMOVVtX18yS2tFRnFaRzRtb29LMGRB?oc=5",
+      "source": "xAI · via Nacionale",
+      "date": "2027-01-01T03:31:00.000Z"
+    },
+    {
+      "id": 22,
+      "title": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
+      "url": "https://latent.space/p/ainews-grok-5/",
+      "source": "Latent Space",
+      "date": "2027-01-01T02:03:22.000Z"
+    },
+    {
+      "id": 23,
+      "title": "Quoting Ben Collins",
+      "url": "https://simonwillison.net/2027/Jan/1/ben-collins/",
+      "source": "Simon Willison",
+      "date": "2027-01-01T01:39:12.000Z"
+    },
+    {
+      "id": 24,
+      "title": "El gobierno asegura participación en startup de inteligencia artificial antes de 2027",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRkRENFNYYWp0ZU0tRFQtYlVhbG5Dblo2amdSWWRBb0R6T3poV29tRllEZ1BDc1gzcU5Qd1RhNVZoOVFyLTU1bDBZaFBGcTJKSVJfQy1PUDF0ckRTMDdBTTR2Rm5KSFFrckNfNVRtbGZVNU53TGY2QUJWY1lOUndMTWtsSkQ1MXM4UTBtWU1uZXZDbUFOSDRWVHh6dVFycUFsSGFmNjFKVjBhcnIyeTRSbVRDS3psNlZZcFdHZUdsaDkwa3dfVWtWUC1sel90b2RU0gHWAUFVX3lxTE9HUWgzaWpOcGtORkpqTjdhcmZ6UHhWcU5oWFJ3ck5SODBFaHVJQzd0TE1PN0Y3TWx3QmdCRzV6U1ltM2lJMjVQTmhlamFPb3c4VGRyRGYxMFpxMzByeVdVTlY2Q05zYmxzby1nNzZsYnBuLXpxVGYwQzBiTk95YzRfRGo1akg5UVhQNG5kU2h0YjBxWHJkM1EtYTFBakxvZEEwMUdXZzg3aWJtT2x3U0d4MlNsSEdESkVjVUY2RlJlSkZhcDE5cHVtYWh2WWFMMnd4RGE0Mmc?oc=5",
+      "source": "Google News · Tecnología (ES) · via Cadena 3 Argentina",
+      "date": "2027-01-01T01:19:01.000Z"
+    },
+    {
+      "id": 25,
+      "title": "a16z Investor Outlook for 2027: AI Agents Will Become Your “Middle Managers”",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNjRSa1VESnFueWtDRjd6VjdUZGo2QS1lYkVLbFlRQzlaWHJFb29PUjMta3dBV05aUjlMYk1FT3lxYlMtSmVodk5ZMFg2aFNSekg0dUNmRU1tMmJBcVYwZDkzdlV5RllXdG01SFF6VFJ3RU1jT19VMkdhU0MyaGJLbVdEWXczZ0dEaFJidF9sdTZ0dEg2VDEwdmNrUE5GcDNVMXdKUFF0RjFhNVdiVHg2WElwaGZ2Q1NTLTBydEM5aHZYRG1PajVPaVVsUQ?oc=5",
+      "source": "a16z · via WEEX",
+      "date": "2027-01-01T01:14:17.000Z"
+    },
+    {
+      "id": 26,
+      "title": "The government squeezes in one more startup stake before 2027",
+      "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
+      "source": "TechCrunch",
+      "date": "2027-01-01T00:27:13.000Z"
+    },
+    {
+      "id": 27,
+      "title": "Intruder Breached Mistral AI’s Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWV8xQVp2NER3V0NuV3ZNUmNwZU5teXB3bmc4VEFHcGRxaTV4QmR2M2ZmaEdYNzZKZ0pSejVBNFcyYlBudFYxUlY3aFI5NkM4Y3ZoamwzUmJQdTVvdERnbGFDZk1oenM4SVFuZlAwekdhZG9qc3M4ZUxkajB5Sk9RQkRZUEtqcDQzbnVLN1BzdEZUbWo3dTh1X3c0bXM1R2oxQ3ZqMGstejhYRGlRUDkwWEZFVWNiYTJWY0Nwd3hXcXk5cklac1oxY053?oc=5",
+      "source": "Mistral AI · via DataBreaches.Net",
+      "date": "2026-12-31T21:00:07.000Z"
+    },
+    {
+      "id": 28,
+      "title": "Xiaomi-Robotics-2",
+      "url": "https://www.producthunt.com/products/xiaomi",
+      "source": "Product Hunt",
+      "date": "2026-12-31T20:38:58.000Z"
+    },
+    {
+      "id": 29,
+      "title": "Nearly 190 new unicorns were minted in 2026 — here they are",
+      "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
+      "source": "TechCrunch Startups",
+      "date": "2026-12-31T16:00:00.000Z"
+    },
+    {
+      "id": 30,
+      "title": "Video interview: Why AMD partners with Cohere",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQODA2V0RJazdVell6VjJFSUhVaFhoSk5KTWZnY1Z0UEE5VkJaNDhCOGIwa0YwVi1xeFIwZ29fSzFlUTNSbC1oNGhxUGFKVnRqUXNhSWkyUlJMZE5Gbkx6YUhDaV9udnd2VEtWYS01d0o5ZTN5VTZxVHhLeUNabVh0ZUk3T1c?oc=5",
+      "source": "Cohere · via CMS Critic",
+      "date": "2026-12-31T13:16:55.000Z"
+    },
+    {
+      "id": 31,
+      "title": "Anthropic frena una tentativa de ciberataque apenas días después del robo de código que sufrió la IA de Google",
+      "url": "https://elpais.com/tecnologia/2026-12-31/anthropic-frena-una-tentativa-de-ciberataque-apenas-dias-despues-del-robo-de-codigo-que-sufrio-la-ia-de-google.html",
+      "source": "El País Tecnología",
+      "date": "2026-12-31T12:00:56.000Z"
+    },
+    {
+      "id": 32,
+      "title": "Keeping children entertained is hard work but Perplexity has proven very helpful",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeVJnSG9KUkNOcjZJMF92Z1pINlhVVkdZTmJqN2NWRElTcGZyVm5WWk5qSXpkTnVFaXJFbm5IU016djl3SGtjd3QtdkZHMnpkRmMtUHItZTVqX0U5YkplcEFCRzBjd0hNU2J1eDZneWlhU2R2R2JvNjJYNlVNM1ZqX3VPNjdlNjhxVUxJTUVwbmViZ0ZSeXRiZC1IaXc2czlyb0s5RVNFcTZvbnJlYTM3TUU5OUMwemNyMlhQbg?oc=5",
+      "source": "Perplexity · via Tom's Guide",
+      "date": "2026-12-31T08:30:00.000Z"
+    },
+    {
+      "id": 33,
+      "title": "The funding records broken by European startups in 2026",
+      "url": "https://sifted.eu/articles/the-funding-records-broken-by-european-startups-in-2026/",
+      "source": "Sifted",
+      "date": "2026-12-31T05:00:52.000Z"
+    }
+  ],
+  "stats": {
+    "posts": 205,
+    "sourcesOk": 63,
+    "sourcesFailed": 0
+  },
+  "generator": "headlines"
+}

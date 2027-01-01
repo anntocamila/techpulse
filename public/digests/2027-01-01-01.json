@@ -1,0 +1,503 @@
+{
+  "id": "2027-01-01-01",
+  "generatedAt": "2027-01-01T01:03:25.166Z",
+  "periodStart": "2026-12-30T01:03:25.166Z",
+  "periodEnd": "2027-01-01T01:03:25.166Z",
+  "title": "Titulares del 1 de enero",
+  "subtitle": "216 titulares de las últimas 48 horas, agrupados por categoría y sin resumen editorial.",
+  "sections": [
+    {
+      "topic": "IA",
+      "emoji": "🤖",
+      "category": "ai",
+      "summary": "Titulares recientes de ia. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "TelegramMessenger/TinyASR",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "text": "‘Oh well — back to watching AI work’",
+          "sources": [
+            2
+          ]
+        },
+        {
+          "text": "2026’s biggest power play",
+          "sources": [
+            24
+          ]
+        },
+        {
+          "text": "How Copenhagen charts a path forward for clean shipping",
+          "sources": [
+            26
+          ]
+        },
+        {
+          "text": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
+          "sources": [
+            30
+          ]
+        },
+        {
+          "text": "Dory2.0 4B: A Looped Language Model That Teaches Itself",
+          "sources": [
+            31
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Labs IA",
+      "emoji": "🧪",
+      "category": "labs",
+      "summary": "Titulares recientes de labs ia. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "Hackers targeted Anthropic in Christmas AI breach that exposed Google code",
+          "sources": [
+            5
+          ]
+        },
+        {
+          "text": "Intruder Breached Mistral AI’s Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+          "sources": [
+            10
+          ]
+        },
+        {
+          "text": "Microsoft Copilot December 31 chat migration deadline",
+          "sources": [
+            20
+          ]
+        },
+        {
+          "text": "Canada AI Investment: $1.6B Cohere Stake, $700M Regional",
+          "sources": [
+            22
+          ]
+        },
+        {
+          "text": "Keeping children entertained is hard work but Perplexity has proven very helpful",
+          "sources": [
+            27
+          ]
+        },
+        {
+          "text": "Meta Llama API Technical Deep Dive: From Preview to Ecosystem Evolution",
+          "sources": [
+            28
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Startups",
+      "emoji": "🚀",
+      "category": "startups",
+      "summary": "Titulares recientes de startups. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "Nearly 190 new unicorns were minted in 2026 — here they are",
+          "sources": [
+            18
+          ]
+        },
+        {
+          "text": "The funding records broken by European startups in 2026",
+          "sources": [
+            29
+          ]
+        },
+        {
+          "text": "Unsloth Creative Studio",
+          "sources": [
+            32
+          ]
+        },
+        {
+          "text": "Billion-Dollar Startup Acquisitions Surge As AI And Biotech Fuel M&#038;A Boom",
+          "sources": [
+            33
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Negocios",
+      "emoji": "💼",
+      "category": "business",
+      "summary": "Titulares recientes de negocios. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "The government squeezes in one more startup stake before 2027",
+          "sources": [
+            3
+          ]
+        },
+        {
+          "text": "La inteligencia artificial alienta otro año de inversión de récord en startups y un mercado que ya opera a dos velocidades",
+          "sources": [
+            14
+          ]
+        },
+        {
+          "text": "España produce cada vez más electricidad renovable, pero un estudio advierte de lo que puede pasar cuando llega una tarde sin sol ni viento",
+          "sources": [
+            16
+          ]
+        },
+        {
+          "text": "Hassett says cyber risks have dropped even as NSA urges faster security upgrades",
+          "sources": [
+            17
+          ]
+        },
+        {
+          "text": "Anthropic frena una tentativa de ciberataque apenas días después del robo de código que sufrió la IA de Google",
+          "sources": [
+            23
+          ]
+        },
+        {
+          "text": "Las costumbres más disparatadas de fin de año que te sorprenderán",
+          "sources": [
+            25
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Eventos",
+      "emoji": "📅",
+      "category": "events",
+      "summary": "Titulares recientes de eventos. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "Idaho Welcomes Back Conference Play With 28-Point Win Over Utah Tech",
+          "sources": [
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Tech",
+      "emoji": "💻",
+      "category": "tech",
+      "summary": "Titulares recientes de tech. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "How Google Labs, the experimental unit behind Gemini Notebook, Flow, and household AI agent CC, uses small teams and quick pivots to seek its next AI hit (Bloomberg)",
+          "sources": [
+            6
+          ]
+        },
+        {
+          "text": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+          "sources": [
+            9
+          ]
+        },
+        {
+          "text": "Are Googlebooks powerful enough to replace your daily laptop?",
+          "sources": [
+            11
+          ]
+        },
+        {
+          "text": "No needle needed! Play your records with an iPhone camera and GPT instead",
+          "sources": [
+            12
+          ]
+        },
+        {
+          "text": "What made California storms bad enough to postpone the Rose Parade",
+          "sources": [
+            15
+          ]
+        },
+        {
+          "text": "Amazon&#039;s “indigenous breads,” thought to be a fungus, were actually bread",
+          "sources": [
+            21
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Comunidad",
+      "emoji": "💬",
+      "category": "community",
+      "summary": "Titulares recientes de comunidad. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "unkernel",
+          "sources": [
+            7
+          ]
+        },
+        {
+          "text": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
+          "sources": [
+            8
+          ]
+        },
+        {
+          "text": "This is no ordinary storm system.",
+          "sources": [
+            13
+          ]
+        },
+        {
+          "text": "Reflecting on 2026: The Adventures of Blink",
+          "sources": [
+            19
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "TelegramMessenger/TinyASR",
+      "url": "https://huggingface.co/TelegramMessenger/TinyASR",
+      "source": "Hugging Face · Modelos",
+      "date": "2027-01-01T01:03:26.028Z"
+    },
+    {
+      "id": 2,
+      "title": "‘Oh well — back to watching AI work’",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdWtoMXlrZjd4RHQ5cWVzeHR3VzVGQ2VCT2pvQnNPZ1FSQUd3dWQzWEpKLV81S3A3ekVsWnFoa3JIWExVNVpiWVRNdVVRaFZUM1RDVWNUMjdHbWhUM2hQQ2p4eXBIWXVWSExEZDhZMktkVVRrallwR1BFamhnNFFFN2xuX3p4bm5zVlF0cTB1cEtrd1Q0RC1kUTV3ZFM?oc=5",
+      "source": "Google News · IA · via The Washington Post",
+      "date": "2027-01-01T00:42:07.000Z"
+    },
+    {
+      "id": 3,
+      "title": "The government squeezes in one more startup stake before 2027",
+      "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
+      "source": "TechCrunch",
+      "date": "2027-01-01T00:27:13.000Z"
+    },
+    {
+      "id": 4,
+      "title": "Idaho Welcomes Back Conference Play With 28-Point Win Over Utah Tech",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbkNBZlRBVTdQOEkwTjRiem83dkg4dGo5T2R5U3VIQVhfRkgxMnkzdzhnWmp6OThXQWpzSUVvUHZUWVRmV0o2NzZoZTlmcVo3THFrYldkeU1tWVFkS3RkUUpHanpONENuTW5VUDFZUXZDeFhDU3VHRnZ2dHFhM2M1YlJBUC1FNHBpZ2tMWHJQVmt3SnhlbHgxQUpRMnFnU0hIQVczUGZWUHFGaFk0Q3d3TG1FeFJGUEFZZkd0QnM3Q3NsUzRvMGFURQ?oc=5",
+      "source": "Google News · Eventos tech · via University of Idaho Athletics",
+      "date": "2027-01-01T00:10:21.000Z"
+    },
+    {
+      "id": 5,
+      "title": "Hackers targeted Anthropic in Christmas AI breach that exposed Google code",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1HU1dkb0FtSUdOZ2c0WEZpQWxOT21lSmJrR1llUzhROTVRdGllVWVQbExkMjAzZW9MTE1rNF9tYVVHeUcwUGx4Z29aQU8xQmEwMWo0Qmt4bFRpZG9QTWpVRkJ4alhUazQwXzZuWHZUcXhDcUo5MXR2RHpQM0o?oc=5",
+      "source": "Anthropic · via Mashable",
+      "date": "2026-12-31T23:59:33.000Z"
+    },
+    {
+      "id": 6,
+      "title": "How Google Labs, the experimental unit behind Gemini Notebook, Flow, and household AI agent CC, uses small teams and quick pivots to seek its next AI hit (Bloomberg)",
+      "url": "https://www.techmeme.com/261231/p24#a261231p24",
+      "source": "Techmeme",
+      "date": "2026-12-31T23:50:01.000Z"
+    },
+    {
+      "id": 7,
+      "title": "unkernel",
+      "url": "https://simonwillison.net/2026/Dec/31/unkernel/",
+      "source": "Simon Willison",
+      "date": "2026-12-31T23:47:39.000Z"
+    },
+    {
+      "id": 8,
+      "title": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
+      "url": "https://latent.space/p/2026-recap/",
+      "source": "Latent Space",
+      "date": "2026-12-31T21:37:40.000Z"
+    },
+    {
+      "id": 9,
+      "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+      "url": "https://twitter.com/thdxr/status/2138493207973376212",
+      "source": "Hacker News",
+      "date": "2026-12-31T21:12:35.000Z"
+    },
+    {
+      "id": 10,
+      "title": "Intruder Breached Mistral AI’s Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWV8xQVp2NER3V0NuV3ZNUmNwZU5teXB3bmc4VEFHcGRxaTV4QmR2M2ZmaEdYNzZKZ0pSejVBNFcyYlBudFYxUlY3aFI5NkM4Y3ZoamwzUmJQdTVvdERnbGFDZk1oenM4SVFuZlAwekdhZG9qc3M4ZUxkajB5Sk9RQkRZUEtqcDQzbnVLN1BzdEZUbWo3dTh1X3c0bXM1R2oxQ3ZqMGstejhYRGlRUDkwWEZFVWNiYTJWY0Nwd3hXcXk5cklac1oxY053?oc=5",
+      "source": "Mistral AI · via DataBreaches.Net",
+      "date": "2026-12-31T21:00:07.000Z"
+    },
+    {
+      "id": 11,
+      "title": "Are Googlebooks powerful enough to replace your daily laptop?",
+      "url": "https://www.engadget.com/2356529/are-googlebooks-powerful-enough-replace-daily-laptop/",
+      "source": "Engadget",
+      "date": "2026-12-31T21:00:00.000Z"
+    },
+    {
+      "id": 12,
+      "title": "No needle needed! Play your records with an iPhone camera and GPT instead",
+      "url": "https://www.theregister.com/offbeat/2026/12/31/no-needle-needed-play-your-records-with-an-iphone-camera-and-gpt-instead/5318770",
+      "source": "The Register",
+      "date": "2026-12-31T19:42:50.000Z"
+    },
+    {
+      "id": 13,
+      "title": "This is no ordinary storm system.",
+      "url": "https://bsky.app/profile/theverge.com/post/3n5ygamv44h2k",
+      "source": "The Verge en Bluesky · via The Verge",
+      "date": "2026-12-31T19:30:09.000Z"
+    },
+    {
+      "id": 14,
+      "title": "La inteligencia artificial alienta otro año de inversión de récord en startups y un mercado que ya opera a dos velocidades",
+      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNc2Z1R1FZZTd3ZkVIakNqSGtWckFGcFBkRlBsS3hXX2NhcW5XMXo4RlZsSHFoakdkLUV5bUozSWVvOFhsNWREbjFPMFQyemNpSkVpVkN3VDUyeWFsd1ZZXzhGaUt6VGllWXRwQjhWVDdwdTVKWHB5WFh0Z0owQVdDbGZaQ21NX3JHUEx6Q3ZzaDctdWNBakN0SXZfbFlIVFVnemNqajN1cXhwbWdjdTRjZ3lKcU9pVG1EdU8xX2NzZXg4SzhBQTZ1QUdOTHR3YXZfcThmT0tkV3VnSHgwSkw3R0xQdDNmdmFURllJc1F6OWFlMHJEdlFVX0F0Y3htV1pRSWFRRjJKTGF3QklzV2g4ZzlXTVVNVjVsaVBxa2ZhONIBpAJBVV95cUxNRWx4Z2xRLVl3RDRSeTFVMkpUTUFCX2NjZ2RlajlqWDlPZnBYcmUyTzR5YzAtM1cwdDc4c1JreC1RUlJ2a1lqcEhieUEySzhSTjJpS0NPaXNtUEdtUzgxMGwwVjJLZDdzSVh2WFYtVkN3ZW5taDQwVkNZNDdscWxDclJwb01CWjlkVjZJcWJKd2p4U1RELTBadXJGNV8yVjhzdWFaUWZLVFlSUTlKb19rcnBXNFROOW9JS0NHOWJiVUJSVUh2dzJia1YyRTRqOXpGc1ZkN2VXeVhQWlZzYzZTY1pxUGs5aXZ5U2t1UFpXdmlKa2g5cnMzdnp2dmk1ekg2ZmEwVWtjVXI4Si1RTkotR3ZsTXYzTnNwZU5DbER2bl9ZTkty?oc=5",
+      "source": "Google News · Tecnología (ES) · via El Español",
+      "date": "2026-12-31T19:30:00.000Z"
+    },
+    {
+      "id": 15,
+      "title": "What made California storms bad enough to postpone the Rose Parade",
+      "url": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
+      "source": "The Verge",
+      "date": "2026-12-31T19:24:54.000Z"
+    },
+    {
+      "id": 16,
+      "title": "España produce cada vez más electricidad renovable, pero un estudio advierte de lo que puede pasar cuando llega una tarde sin sol ni viento",
+      "url": "https://www.xataka.com/energia/espana-produce-cada-vez-electricidad-renovable-estudio-advierte-que-puede-pasar-cuando-llega-tarde-sol-viento",
+      "source": "Xataka",
+      "date": "2026-12-31T19:00:49.000Z"
+    },
+    {
+      "id": 17,
+      "title": "Hassett says cyber risks have dropped even as NSA urges faster security upgrades",
+      "url": "https://www.cnbc.com/2026/12/31/-us-ai-post-quantum-cryptography-upgrade-guidance.html",
+      "source": "CNBC Tech",
+      "date": "2026-12-31T17:37:44.000Z"
+    },
+    {
+      "id": 18,
+      "title": "Nearly 190 new unicorns were minted in 2026 — here they are",
+      "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
+      "source": "TechCrunch Startups",
+      "date": "2026-12-31T16:00:00.000Z"
+    },
+    {
+      "id": 19,
+      "title": "Reflecting on 2026: The Adventures of Blink",
+      "url": "https://dev.to/linkbenjamin/reflecting-on-2026-the-adventures-of-blink-1fgn",
+      "source": "dev.to · IA · via Ben Link",
+      "date": "2026-12-31T15:15:28.000Z"
+    },
+    {
+      "id": 20,
+      "title": "Microsoft Copilot December 31 chat migration deadline",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNc0dQeFBxc0hXSVh3N3dqYVNwSmY0allNdEVsdGItX1hCSWZJTjFfXzFsT3p6VTF6VHUzV1RLMEpIUE9SbzYxY19EMlVYcUliNm9xNlpsZkZONjQtUmhSXzM2a2hiR3lIWWFmcjhVRmVhcm44R2VZYW1PMi02VnBlc1JqNk5zRGUyQXRTSGhR?oc=5",
+      "source": "Microsoft AI · via Startup Fortune",
+      "date": "2026-12-31T14:46:20.000Z"
+    },
+    {
+      "id": 21,
+      "title": "Amazon&#039;s “indigenous breads,” thought to be a fungus, were actually bread",
+      "url": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
+      "source": "Ars Technica",
+      "date": "2026-12-31T13:00:55.000Z"
+    },
+    {
+      "id": 22,
+      "title": "Canada AI Investment: $1.6B Cohere Stake, $700M Regional",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeS1UUWxpbGRuUkNaZWs1STIxbTAtRkMtRGRtWWszRjFrSXB0M2ZDdlE3QzZmUHBWUTJyZmt5WjVNdjBWTm1IY2ZmRnVXSDQxMWRScDVJVlNBZG0yM0tEMWtkbEJKRVplNGFwUVV1M3c3RUJqR0c1Mmpaa0NFbk95OC1VMzBSUWdSOTgwRms3SzFrX1FJSWJ3?oc=5",
+      "source": "Cohere · via shattered.io",
+      "date": "2026-12-31T12:49:47.000Z"
+    },
+    {
+      "id": 23,
+      "title": "Anthropic frena una tentativa de ciberataque apenas días después del robo de código que sufrió la IA de Google",
+      "url": "https://elpais.com/tecnologia/2026-12-31/anthropic-frena-una-tentativa-de-ciberataque-apenas-dias-despues-del-robo-de-codigo-que-sufrio-la-ia-de-google.html",
+      "source": "El País Tecnología",
+      "date": "2026-12-31T12:00:56.000Z"
+    },
+    {
+      "id": 24,
+      "title": "2026’s biggest power play",
+      "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "source": "The Verge AI",
+      "date": "2026-12-31T12:00:00.000Z"
+    },
+    {
+      "id": 25,
+      "title": "Las costumbres más disparatadas de fin de año que te sorprenderán",
+      "url": "https://hipertextual.com/cultura/las-costumbres-mas-disparatadas-de-fin-de-ano-que-te-sorprenderan/",
+      "source": "Hipertextual",
+      "date": "2026-12-31T11:00:00.000Z"
+    },
+    {
+      "id": 26,
+      "title": "How Copenhagen charts a path forward for clean shipping",
+      "url": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/",
+      "source": "MIT Technology Review",
+      "date": "2026-12-31T10:00:00.000Z"
+    },
+    {
+      "id": 27,
+      "title": "Keeping children entertained is hard work but Perplexity has proven very helpful",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeVJnSG9KUkNOcjZJMF92Z1pINlhVVkdZTmJqN2NWRElTcGZyVm5WWk5qSXpkTnVFaXJFbm5IU016djl3SGtjd3QtdkZHMnpkRmMtUHItZTVqX0U5YkplcEFCRzBjd0hNU2J1eDZneWlhU2R2R2JvNjJYNlVNM1ZqX3VPNjdlNjhxVUxJTUVwbmViZ0ZSeXRiZC1IaXc2czlyb0s5RVNFcTZvbnJlYTM3TUU5OUMwemNyMlhQbg?oc=5",
+      "source": "Perplexity · via Tom's Guide",
+      "date": "2026-12-31T08:30:00.000Z"
+    },
+    {
+      "id": 28,
+      "title": "Meta Llama API Technical Deep Dive: From Preview to Ecosystem Evolution",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5CaUtUbXZvdlpDN3JyS2N3Z180N1dFS3BaeUdTTlpnQk1zTHVpTElvOUJfOXpPcGJsQk5GQkhuNVlsUzAxM19JazE3THZHemV1TlpHeUV4VQ?oc=5",
+      "source": "Meta AI · via Baidu AI Cloud",
+      "date": "2026-12-31T07:37:37.000Z"
+    },
+    {
+      "id": 29,
+      "title": "The funding records broken by European startups in 2026",
+      "url": "https://sifted.eu/articles/the-funding-records-broken-by-european-startups-in-2026/",
+      "source": "Sifted",
+      "date": "2026-12-31T05:00:52.000Z"
+    },
+    {
+      "id": 30,
+      "title": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
+      "url": "https://arxiv.org/abs/2612.47202",
+      "source": "arXiv cs.AI",
+      "date": "2026-12-31T05:00:00.000Z"
+    },
+    {
+      "id": 31,
+      "title": "Dory2.0 4B: A Looped Language Model That Teaches Itself",
+      "url": "https://arxiv.org/abs/2612.47240",
+      "source": "arXiv cs.CL",
+      "date": "2026-12-31T05:00:00.000Z"
+    },
+    {
+      "id": 32,
+      "title": "Unsloth Creative Studio",
+      "url": "https://www.producthunt.com/products/unsloth",
+      "source": "Product Hunt",
+      "date": "2026-12-31T04:02:02.000Z"
+    },
+    {
+      "id": 33,
+      "title": "Billion-Dollar Startup Acquisitions Surge As AI And Biotech Fuel M&#038;A Boom",
+      "url": "https://news.crunchbase.com/venture/billion-dollar-startup-acquisitions-surge-as-ai-biotech-boom-2026-data/",
+      "source": "Crunchbase News",
+      "date": "2026-12-30T12:00:35.000Z"
+    }
+  ],
+  "stats": {
+    "posts": 216,
+    "sourcesOk": 61,
+    "sourcesFailed": 2
+  },
+  "generator": "headlines"
+}

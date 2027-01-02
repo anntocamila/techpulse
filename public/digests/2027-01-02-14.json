@@ -1,0 +1,477 @@
+{
+  "id": "2027-01-02-14",
+  "generatedAt": "2027-01-02T14:58:41.342Z",
+  "periodStart": "2026-12-31T14:58:41.342Z",
+  "periodEnd": "2027-01-02T14:58:41.342Z",
+  "title": "Titulares del 2 de enero",
+  "subtitle": "171 titulares de las últimas 48 horas, agrupados por categoría y sin resumen editorial.",
+  "sections": [
+    {
+      "topic": "IA",
+      "emoji": "🤖",
+      "category": "ai",
+      "summary": "Titulares recientes de ia. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "TelegramMessenger/TinyASR",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "text": "Black Box: The Chatbots | What I Saw at the Double Six Ranch | Episode 6",
+          "sources": [
+            6
+          ]
+        },
+        {
+          "text": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
+          "sources": [
+            19
+          ]
+        },
+        {
+          "text": "Plaud says a hacker may have accessed your private recordings and conversations",
+          "sources": [
+            25
+          ]
+        },
+        {
+          "text": "Until breathing feels good",
+          "sources": [
+            28
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Labs IA",
+      "emoji": "🧪",
+      "category": "labs",
+      "summary": "Titulares recientes de labs ia. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "Why Anthropic wants AI regulation — and how California's plan could help its $2 trillion stock: Chart of the Day",
+          "sources": [
+            5
+          ]
+        },
+        {
+          "text": "Is Microsoft Copilot Free? Free vs. Paid Microsoft 365 and Work Plans",
+          "sources": [
+            9
+          ]
+        },
+        {
+          "text": "Reply Announces a Partnership With Mistral AI to Develop Sovereign and Enterprise-grade Artificial Intelligence Solutions",
+          "sources": [
+            15
+          ]
+        },
+        {
+          "text": "Key facts: Meta reportedly aids age checks; AI reset after Llama 4; LeCun cites limits",
+          "sources": [
+            16
+          ]
+        },
+        {
+          "text": "Grok Pricing Jan 2027: Subscription Plans $8 to $200",
+          "sources": [
+            20
+          ]
+        },
+        {
+          "text": "Perplexity AI Predicts Solana Rebound to $125: SOL Outlook",
+          "sources": [
+            27
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Startups",
+      "emoji": "🚀",
+      "category": "startups",
+      "summary": "Titulares recientes de startups. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "iClare Mail",
+          "sources": [
+            22
+          ]
+        },
+        {
+          "text": "a16z Investor Outlook for 2027: AI Agents Will Become Your “Middle Managers”",
+          "sources": [
+            30
+          ]
+        },
+        {
+          "text": "Nearly 190 new unicorns were minted in 2026 — here they are",
+          "sources": [
+            31
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Negocios",
+      "emoji": "💼",
+      "category": "business",
+      "summary": "Titulares recientes de negocios. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "Las lluvias torrenciales abren un almendral en Granada que deja al descubierto una necrópolis de la época romana",
+          "sources": [
+            3
+          ]
+        },
+        {
+          "text": "If AI is about to break encryption, here are 3 things you can do to protect yourself",
+          "sources": [
+            12
+          ]
+        },
+        {
+          "text": "Cinco premisas locas de películas que fueron un éxito",
+          "sources": [
+            14
+          ]
+        },
+        {
+          "text": "Domain experts: How industry experience can help you land your dream AI job",
+          "sources": [
+            18
+          ]
+        },
+        {
+          "text": "Lo más leído en Tecnología en 2026 y qué desastres podría traer el 2027",
+          "sources": [
+            21
+          ]
+        },
+        {
+          "text": "Cierres de proyectos de IA en 2027: por qué las startups y los gigantes tecnológicos abandonan sus servicios",
+          "sources": [
+            23
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Eventos",
+      "emoji": "📅",
+      "category": "events",
+      "summary": "Titulares recientes de eventos. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "Vikrant University to host international conference on digital transformation and AI on January 29–30",
+          "sources": [
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Tech",
+      "emoji": "💻",
+      "category": "tech",
+      "summary": "Titulares recientes de tech. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "Everything we know so far about Sony's PlayStation 6",
+          "sources": [
+            2
+          ]
+        },
+        {
+          "text": "6 Best Gaming Monitors We Wholeheartedly Recommend Right Now",
+          "sources": [
+            7
+          ]
+        },
+        {
+          "text": "A look at the 183 US startups that became unicorns in 2026, mostly focused on AI, including Jeff Dean's Discovery Loop, valued at ~$10B after a $1.2B seed (Jagmeet Singh/TechCrunch)",
+          "sources": [
+            8
+          ]
+        },
+        {
+          "text": "As AI cranks up datacenter voltage, solid-state transformers take the strain",
+          "sources": [
+            11
+          ]
+        },
+        {
+          "text": "Blood language: More sweat and tears than proper benchmarking",
+          "sources": [
+            17
+          ]
+        },
+        {
+          "text": "Exotic quantum vortexes can be modeled with soap bubbles",
+          "sources": [
+            26
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Comunidad",
+      "emoji": "💬",
+      "category": "community",
+      "summary": "Titulares recientes de comunidad. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "Stop Treating Developers Like Prompt-Typing Machines",
+          "sources": [
+            4
+          ]
+        },
+        {
+          "text": "No more trivial problems",
+          "sources": [
+            13
+          ]
+        },
+        {
+          "text": "The company doesn’t say how many were affected.",
+          "sources": [
+            24
+          ]
+        },
+        {
+          "text": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
+          "sources": [
+            29
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "TelegramMessenger/TinyASR",
+      "url": "https://huggingface.co/TelegramMessenger/TinyASR",
+      "source": "Hugging Face · Modelos",
+      "date": "2027-01-02T14:58:42.108Z"
+    },
+    {
+      "id": 2,
+      "title": "Everything we know so far about Sony's PlayStation 6",
+      "url": "https://www.engadget.com/2357683/everything-we-know-so-far-sony-playstation-6/",
+      "source": "Engadget",
+      "date": "2027-01-02T14:45:00.000Z"
+    },
+    {
+      "id": 3,
+      "title": "Las lluvias torrenciales abren un almendral en Granada que deja al descubierto una necrópolis de la época romana",
+      "url": "https://www.xataka.com/magnet/lluvias-torrenciales-abren-almendral-granada-que-deja-al-descubierto-necropolis-epoca-romana",
+      "source": "Xataka",
+      "date": "2027-01-02T14:30:49.000Z"
+    },
+    {
+      "id": 4,
+      "title": "Stop Treating Developers Like Prompt-Typing Machines",
+      "url": "https://dev.to/united-nations/stop-treating-developers-like-prompt-typing-machines-4fjb",
+      "source": "dev.to · IA · via Rizwan Rahim Chowdhury",
+      "date": "2027-01-02T14:15:20.000Z"
+    },
+    {
+      "id": 5,
+      "title": "Why Anthropic wants AI regulation — and how California's plan could help its $2 trillion stock: Chart of the Day",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQUVVTUm5DY0FXWWlqX3NBM1JYSFZoWjZIVUFIbmJEVnk3M042bmJVTllTb2hVYXBCTmtlc1JJdXNtWXVHVU1kY3FkMXVZbnk4Q1BvZncwZU14RjR0alV2b1JXUlZ1M3JaamhmSHd6OW1NSWlpUTVWZV9ZLUZ1dVR3WFVLcW41bVk4NW53cDN4WXg3ajhEQ0tKWWdhcUlxeGhSaUNJRTV4akVnRmFVTkVVdGZrdklJblF4M1FGYVZ5MVN4N0kwMEVodk9oMUFXcU1ybVp5Q1hZSUZZV2lUNmVDNnFRaHNHRzlaSDF1RTVmQjNXMWhmREFUUg?oc=5",
+      "source": "Anthropic · via Yahoo Finance",
+      "date": "2027-01-02T14:00:00.000Z"
+    },
+    {
+      "id": 6,
+      "title": "Black Box: The Chatbots | What I Saw at the Double Six Ranch | Episode 6",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbmNWZ2NRTGlORU13ejlwdk9BM2dIeTk2QTRieVRTTE55YS1seTlaaUhxaUNGWXUzUFlDQWtOenJFdjhZNWxYTmN1MVJrVlFaQkhZWDV1TTRiOE14TnMxUEd4NmFsRmJRQ0k5VlZJODMxUnd5S2pPQUJiaHlMbmVxMUhiVW52LXhBaHNOSDA1MGxvVU9fZS0xWFFlbWVGamFDUF9UdEhRUTEzX0lxSy12U3doMzRkSTVmTXI4ZmtINjJPQQ?oc=5",
+      "source": "Google News · IA · via The Guardian",
+      "date": "2027-01-02T14:00:00.000Z"
+    },
+    {
+      "id": 7,
+      "title": "6 Best Gaming Monitors We Wholeheartedly Recommend Right Now",
+      "url": "https://www.wired.com/story/best-gaming-monitors/",
+      "source": "Wired",
+      "date": "2027-01-02T12:00:00.000Z"
+    },
+    {
+      "id": 8,
+      "title": "A look at the 183 US startups that became unicorns in 2026, mostly focused on AI, including Jeff Dean's Discovery Loop, valued at ~$10B after a $1.2B seed (Jagmeet Singh/TechCrunch)",
+      "url": "https://www.techmeme.com/270102/p5#a270102p5",
+      "source": "Techmeme",
+      "date": "2027-01-02T11:31:15.000Z"
+    },
+    {
+      "id": 9,
+      "title": "Is Microsoft Copilot Free? Free vs. Paid Microsoft 365 and Work Plans",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQ3FtYWN6bFRlcGd4bV82Q1k5Ymk4QWVlMXl3S1NCUk83XzRJQkNOM1NEVVZTWXhKN3JrbUxJb05jczUtS3BQcWxmTVd6VW5hUWx6dG1Ud0dUOVVzUnpQdkw4bjZrSGRGdzJMVFdpalJoTEhadVYydThzb040UG1KRWpQNG5LbndkOUR0WTM5RnZZbFFSNmpCR05rdjk1LXFfM0ZMS0t2VkM?oc=5",
+      "source": "Microsoft AI · via Windows Forum",
+      "date": "2027-01-02T11:12:04.000Z"
+    },
+    {
+      "id": 10,
+      "title": "Vikrant University to host international conference on digital transformation and AI on January 29–30",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMmlDMzlxX25kdlVpcWtFU01idzc2NjRwRXpJZTN4T2N2NktraWNJSTE0cXdhLTZ4MTVnX0dnM1U0cnIyNEZ6ZGZkcmszdDFNUHN2ZE1IbEYwRmZhYXVTMlFWSU43Y2tDNVhPMzY1dENvREh3cmFXTXlzVF9RVTdHZTJadU5Rb01PQVZxejkwZHdzaEtWWHhaZ3dXaWNmajQxZmxQeFBaUFNuazlpbU0tRFFpcUpjRi1KMllKY2ZjTTdxa3c?oc=5",
+      "source": "Google News · Eventos tech · via Education21",
+      "date": "2027-01-02T10:36:36.000Z"
+    },
+    {
+      "id": 11,
+      "title": "As AI cranks up datacenter voltage, solid-state transformers take the strain",
+      "url": "https://www.theregister.com/on-prem/2027/01/02/as-ai-cranks-up-datacenter-voltage-solid-state-transformers-take-the-strain/5317741",
+      "source": "The Register",
+      "date": "2027-01-02T10:15:00.000Z"
+    },
+    {
+      "id": 12,
+      "title": "If AI is about to break encryption, here are 3 things you can do to protect yourself",
+      "url": "https://www.fastcompany.com/91655599/ai-is-about-to-break-encryption-here-are-3-things-you-can-do-to-protect-yourself-update-browser-apps-cloud-storage-quantum?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
+      "source": "Fast Company Tech",
+      "date": "2027-01-02T10:00:00.000Z"
+    },
+    {
+      "id": 13,
+      "title": "No more trivial problems",
+      "url": "https://simonwillison.net/2027/Jan/2/trivial/",
+      "source": "Simon Willison",
+      "date": "2027-01-02T09:01:52.000Z"
+    },
+    {
+      "id": 14,
+      "title": "Cinco premisas locas de películas que fueron un éxito",
+      "url": "https://hipertextual.com/cine-television/cinco-premisas-locas-de-peliculas-que-fueron-un-exito/",
+      "source": "Hipertextual",
+      "date": "2027-01-02T09:00:00.000Z"
+    },
+    {
+      "id": 15,
+      "title": "Reply Announces a Partnership With Mistral AI to Develop Sovereign and Enterprise-grade Artificial Intelligence Solutions",
+      "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxPNG41MElCOTBWaHFFMjA4TE1TeHQtcFZERkNxTnZMNE5BSVFpZi1kNk9CV0dOdjBDX0hmTW1lTmhmclUtajl3aXAtNmJ1Z3RCYmtKaEhHLXFNOEJoS3VhZ3JxMGJZa2RBTGE5TjdzNGNTU3dMTHppVEVHdHVuRmFEOWMzankzZW1SUWtnRWNMZ09ydndZZF9vMnQ5Y3owVTA1aXpwaXNSa1dOVnptbWZBYm84Y25nbWUxVDNaU1lMSFJxTzV0cEZpb3htNlgxNS1ZYTBwdXQ5SFRZNi1PM2hnVV9lQ2JQNmdUVFhJZGk1WXJtMmVCbTFTc0FsMlNoV05PcFpwdXhoWFVqb3Z1dGJmeHR3QVpuZEU3dk9LN1k2aXl5aThCQmVxbDhpMEs3M2FEUGJfUEpOcVd0MEYyVzY1NFNfRFk?oc=5",
+      "source": "Mistral AI · via The Daily Tribune News",
+      "date": "2027-01-02T08:08:48.000Z"
+    },
+    {
+      "id": 16,
+      "title": "Key facts: Meta reportedly aids age checks; AI reset after Llama 4; LeCun cites limits",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQU2YwTDJUUHd4U3RDZlBVVVFiRkowV1BWYUxtT3NyX3JqWnBuR1VVTUd4MUY4X0tsVC1iamgtMkRFOTltaVZXX29xdFZkR0lTbzRRSmszMVFkanhnZFJqVkhDanBJelktNlEzQ1A5ZzRZNDg5dDltb2EzWnE3MXdGQjhDVk9XcDF4UDhlcmpYb00tYlZyU3NaUGhGMktUdnM3azhvalB4V0dBc1dmR1dPWHo3TTk2MGktUWF3d0NlTnpZeHRodGNyRTk3eXBwSDhRNUR2RzZ6ZUJfVmQ2V3c?oc=5",
+      "source": "Meta AI · via TradingView",
+      "date": "2027-01-02T08:00:00.000Z"
+    },
+    {
+      "id": 17,
+      "title": "Blood language: More sweat and tears than proper benchmarking",
+      "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+      "source": "Hacker News",
+      "date": "2027-01-02T05:49:21.000Z"
+    },
+    {
+      "id": 18,
+      "title": "Domain experts: How industry experience can help you land your dream AI job",
+      "url": "https://www.cnbc.com/2027/01/02/ai-jobs-industry-experience-domain-experts.html",
+      "source": "CNBC Tech",
+      "date": "2027-01-02T05:01:01.000Z"
+    },
+    {
+      "id": 19,
+      "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
+      "url": "https://arxiv.org/abs/2612.49216",
+      "source": "arXiv cs.AI",
+      "date": "2027-01-02T05:00:00.000Z"
+    },
+    {
+      "id": 20,
+      "title": "Grok Pricing Jan 2027: Subscription Plans $8 to $200",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFAtSjJZQ1VBbFFmVzJUSmhaZDFld1lKS0ZLYmpHYzQtaXpORHJIRG9yWTlyTWlaMUY2bXpiUk9yUUh6SXRLMDVNLQ?oc=5",
+      "source": "xAI · via Fello AI",
+      "date": "2027-01-02T04:35:02.000Z"
+    },
+    {
+      "id": 21,
+      "title": "Lo más leído en Tecnología en 2026 y qué desastres podría traer el 2027",
+      "url": "https://elpais.com/tecnologia/2027-01-02/lo-mas-leido-en-tecnologia-en-2026-y-que-desastres-podria-traer-el-2027.html",
+      "source": "El País Tecnología",
+      "date": "2027-01-02T04:30:01.000Z"
+    },
+    {
+      "id": 22,
+      "title": "iClare Mail",
+      "url": "https://www.producthunt.com/products/iclare-mail",
+      "source": "Product Hunt",
+      "date": "2027-01-02T03:11:47.000Z"
+    },
+    {
+      "id": 23,
+      "title": "Cierres de proyectos de IA en 2027: por qué las startups y los gigantes tecnológicos abandonan sus servicios",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZE5MNVhiZ2M4LS05TGtBeDdCVE04LXRHcjlJNl9fZmoyc0p2aXgtQWRvcjFiR1FOeW8zS3JwWTN2S2ZVZUdfd1piLTV5b0RMTnQtaWdlRGsxWlZNQTlsdFp6MEVOZllqVExqNzNKVGZ3NHJEdGZ0TVRuOXNHeDJncGNMeDNLeFNBVHE4U29QM3c5TENwQ3A3V1pwUkZqT29BOGptRjJzNVA4Tk94UzhtLUk0dW1rOWYwWGJqNEZn?oc=5",
+      "source": "Google News · Tecnología (ES) · via KarloBag.eu",
+      "date": "2027-01-02T00:12:12.000Z"
+    },
+    {
+      "id": 24,
+      "title": "The company doesn’t say how many were affected.",
+      "url": "https://bsky.app/profile/theverge.com/post/3n634uakp6s2r",
+      "source": "The Verge en Bluesky · via The Verge",
+      "date": "2027-01-01T21:20:09.000Z"
+    },
+    {
+      "id": 25,
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "source": "The Verge AI",
+      "date": "2027-01-01T21:08:31.000Z"
+    },
+    {
+      "id": 26,
+      "title": "Exotic quantum vortexes can be modeled with soap bubbles",
+      "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+      "source": "Ars Technica",
+      "date": "2027-01-01T19:01:50.000Z"
+    },
+    {
+      "id": 27,
+      "title": "Perplexity AI Predicts Solana Rebound to $125: SOL Outlook",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1lMEVLRzduX1NLZHlnUEY4V0NaTHpoVmpFcEdFVHI0Q0RKVHgyUk5oX3RXZTBOdExLZ185NXZoTW5hdUtvYXM1TWgyUlowa3h3Mm1ySUZ6QUJEX3J3SWxROHZzOWF5YTMzQUcybmN4dktVYy1pRlBxVUsxZ3hGUm8?oc=5",
+      "source": "Perplexity · via Cryptonews",
+      "date": "2027-01-01T16:18:18.000Z"
+    },
+    {
+      "id": 28,
+      "title": "Until breathing feels good",
+      "url": "https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/",
+      "source": "MIT Technology Review",
+      "date": "2027-01-01T10:00:00.000Z"
+    },
+    {
+      "id": 29,
+      "title": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
+      "url": "https://latent.space/p/ainews-grok-5/",
+      "source": "Latent Space",
+      "date": "2027-01-01T02:03:22.000Z"
+    },
+    {
+      "id": 30,
+      "title": "a16z Investor Outlook for 2027: AI Agents Will Become Your “Middle Managers”",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNjRSa1VESnFueWtDRjd6VjdUZGo2QS1lYkVLbFlRQzlaWHJFb29PUjMta3dBV05aUjlMYk1FT3lxYlMtSmVodk5ZMFg2aFNSekg0dUNmRU1tMmJBcVYwZDkzdlV5RllXdG01SFF6VFJ3RU1jT19VMkdhU0MyaGJLbVdEWXczZ0dEaFJidF9sdTZ0dEg2VDEwdmNrUE5GcDNVMXdKUFF0RjFhNVdiVHg2WElwaGZ2Q1NTLTBydEM5aHZYRG1PajVPaVVsUQ?oc=5",
+      "source": "a16z · via WEEX",
+      "date": "2027-01-01T01:14:17.000Z"
+    },
+    {
+      "id": 31,
+      "title": "Nearly 190 new unicorns were minted in 2026 — here they are",
+      "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
+      "source": "TechCrunch Startups",
+      "date": "2026-12-31T16:00:00.000Z"
+    }
+  ],
+  "stats": {
+    "posts": 171,
+    "sourcesOk": 62,
+    "sourcesFailed": 1
+  },
+  "generator": "headlines"
+}

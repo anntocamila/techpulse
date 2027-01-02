@@ -1,0 +1,503 @@
+{
+  "id": "2027-01-02-01",
+  "generatedAt": "2027-01-02T01:00:28.326Z",
+  "periodStart": "2026-12-31T01:00:28.326Z",
+  "periodEnd": "2027-01-02T01:00:28.326Z",
+  "title": "Titulares del 2 de enero",
+  "subtitle": "197 titulares de las últimas 48 horas, agrupados por categoría y sin resumen editorial.",
+  "sections": [
+    {
+      "topic": "IA",
+      "emoji": "🤖",
+      "category": "ai",
+      "summary": "Titulares recientes de ia. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "TelegramMessenger/TinyASR",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "text": "New artificial intelligence laws go into effect",
+          "sources": [
+            3
+          ]
+        },
+        {
+          "text": "Plaud says a hacker may have accessed your private recordings and conversations",
+          "sources": [
+            12
+          ]
+        },
+        {
+          "text": "Until breathing feels good",
+          "sources": [
+            23
+          ]
+        },
+        {
+          "text": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
+          "sources": [
+            25
+          ]
+        },
+        {
+          "text": "Do Structured Rationale Prompts Improve Probability Estimates? A Retrospective Metaculus Study",
+          "sources": [
+            26
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Labs IA",
+      "emoji": "🧪",
+      "category": "labs",
+      "summary": "Titulares recientes de labs ia. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "Anthropic Hides Device Scanner In Claude Desktop",
+          "sources": [
+            6
+          ]
+        },
+        {
+          "text": "New York puts Anthropic, Google, Meta, Microsoft, OpenAI and SpaceX on 72-hour incident clock: Here's wha",
+          "sources": [
+            10
+          ]
+        },
+        {
+          "text": "Grok Spicy Mode in 2027: Still Live? How to Enable It",
+          "sources": [
+            11
+          ]
+        },
+        {
+          "text": "Run LLM Locally: 12 Steps, 75 Min Fit Check",
+          "sources": [
+            15
+          ]
+        },
+        {
+          "text": "Perplexity AI Predicts a Wild Rebound to $125 for Solana: Could This Happen?",
+          "sources": [
+            21
+          ]
+        },
+        {
+          "text": "Video interview: Why AMD partners with Cohere",
+          "sources": [
+            32
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Startups",
+      "emoji": "🚀",
+      "category": "startups",
+      "summary": "Titulares recientes de startups. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "a16z Investor Outlook for 2027: AI Agents Will Become Your “Middle Managers”",
+          "sources": [
+            29
+          ]
+        },
+        {
+          "text": "VM Bridge",
+          "sources": [
+            30
+          ]
+        },
+        {
+          "text": "Nearly 190 new unicorns were minted in 2026 — here they are",
+          "sources": [
+            31
+          ]
+        },
+        {
+          "text": "The funding records broken by European startups in 2026",
+          "sources": [
+            33
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Negocios",
+      "emoji": "💼",
+      "category": "business",
+      "summary": "Titulares recientes de negocios. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "Cierres de proyectos de IA en 2027: por qué las startups y los gigantes tecnológicos abandonan sus servicios",
+          "sources": [
+            4
+          ]
+        },
+        {
+          "text": "Five ways climate tech will grow in 2027",
+          "sources": [
+            7
+          ]
+        },
+        {
+          "text": "\"Hice la mejor tipografía del mundo\": Vincent Connare creó Comic Sans y décadas después no se arrepiente de nada",
+          "sources": [
+            13
+          ]
+        },
+        {
+          "text": "How to regain control of your feed if you’re sticking with social media",
+          "sources": [
+            17
+          ]
+        },
+        {
+          "text": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+          "sources": [
+            18
+          ]
+        },
+        {
+          "text": "&#8216;INK. El escándalo es noticia&#8217; (★★★½☆): Danny Boyle retrata sin piedad el periodismo de clickbait",
+          "sources": [
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Eventos",
+      "emoji": "📅",
+      "category": "events",
+      "summary": "Titulares recientes de eventos. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "Manhasset High School junior presents AI research at international conference",
+          "sources": [
+            22
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Tech",
+      "emoji": "💻",
+      "category": "tech",
+      "summary": "Titulares recientes de tech. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "China's draft AI bill includes measures to prevent extreme risks, including AI models escaping human control and launching autonomous cyber-attacks (The Guardian)",
+          "sources": [
+            5
+          ]
+        },
+        {
+          "text": "Anthropic says some Claude user data was 'unintentionally' sent to a fraud detection vendor",
+          "sources": [
+            8
+          ]
+        },
+        {
+          "text": "Exotic quantum vortexes can be modeled with soap bubbles",
+          "sources": [
+            14
+          ]
+        },
+        {
+          "text": "Google raises Pixel 11 prices by up to $350",
+          "sources": [
+            16
+          ]
+        },
+        {
+          "text": "TRELLIS.3",
+          "sources": [
+            19
+          ]
+        },
+        {
+          "text": "Meet Blood, an agent-first programming language coders actually enjoy",
+          "sources": [
+            20
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Comunidad",
+      "emoji": "💬",
+      "category": "community",
+      "summary": "Titulares recientes de comunidad. Esta edición no tiene resumen editorial: falta configurar ANTHROPIC_API_KEY en el repositorio.",
+      "items": [
+        {
+          "text": "O que realmente faz a reflexão de prompts funcionar no Google Cloud (não é o modelo maior)",
+          "sources": [
+            2
+          ]
+        },
+        {
+          "text": "The company doesn’t say how many were affected.",
+          "sources": [
+            9
+          ]
+        },
+        {
+          "text": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
+          "sources": [
+            27
+          ]
+        },
+        {
+          "text": "Quoting Ben Collins",
+          "sources": [
+            28
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "TelegramMessenger/TinyASR",
+      "url": "https://huggingface.co/TelegramMessenger/TinyASR",
+      "source": "Hugging Face · Modelos",
+      "date": "2027-01-02T01:00:29.218Z"
+    },
+    {
+      "id": 2,
+      "title": "O que realmente faz a reflexão de prompts funcionar no Google Cloud (não é o modelo maior)",
+      "url": "https://dev.to/gde/o-que-realmente-faz-a-reflexao-de-prompts-funcionar-no-google-cloud-nao-e-o-modelo-maior-2oll",
+      "source": "dev.to · IA · via Ícaro Marcelino",
+      "date": "2027-01-02T00:40:25.000Z"
+    },
+    {
+      "id": 3,
+      "title": "New artificial intelligence laws go into effect",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPS1lWYy1qZHZzRVVxS3FDbUY0X0tvNHFVdkNqNmV4VDA3LTlRX3BaQU9TS0VlU0ZCNEFfcGhuZ0pWV1hYcGEzZE1Ldnhma0pkYzBLb1QwVjdfTXZFeWQwTFhBY2tVdVBaTWhlUGJ3bmNSeThNWktxQnBmOHRXbXFfbE5ONGNPeWZQU0k0Tg?oc=5",
+      "source": "Google News · IA · via Yahoo",
+      "date": "2027-01-02T00:29:00.000Z"
+    },
+    {
+      "id": 4,
+      "title": "Cierres de proyectos de IA en 2027: por qué las startups y los gigantes tecnológicos abandonan sus servicios",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZE5MNVhiZ2M4LS05TGtBeDdCVE04LXRHcjlJNl9fZmoyc0p2aXgtQWRvcjFiR1FOeW8zS3JwWTN2S2ZVZUdfd1piLTV5b0RMTnQtaWdlRGsxWlZNQTlsdFp6MEVOZllqVExqNzNKVGZ3NHJEdGZ0TVRuOXNHeDJncGNMeDNLeFNBVHE4U29QM3c5TENwQ3A3V1pwUkZqT29BOGptRjJzNVA4Tk94UzhtLUk0dW1rOWYwWGJqNEZn?oc=5",
+      "source": "Google News · Tecnología (ES) · via KarloBag.eu",
+      "date": "2027-01-02T00:12:12.000Z"
+    },
+    {
+      "id": 5,
+      "title": "China's draft AI bill includes measures to prevent extreme risks, including AI models escaping human control and launching autonomous cyber-attacks (The Guardian)",
+      "url": "https://www.techmeme.com/270101/p15#a270101p15",
+      "source": "Techmeme",
+      "date": "2027-01-01T23:50:02.000Z"
+    },
+    {
+      "id": 6,
+      "title": "Anthropic Hides Device Scanner In Claude Desktop",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdDZKRGJKSnVqTlgzSVZGQTJNamI5TW4wamZocDl0dUxBb3RtTUxHMDdlRHBCY3FnZmlnWlpYX1VTSEN1ejMxNkxRcWgyTFU0YktJaDlrRFlUZGwyYTcwVnMyOVFaYVdjaTQ1WmRoNWJTMGdiZUdXMUNTRXRTNWx2al9ONW9mQWtpQ3ZLLS1uMnRmaVdFQ29MUjAzU1NnYlE5c1E?oc=5",
+      "source": "Anthropic · via Forbes",
+      "date": "2027-01-01T23:30:42.000Z"
+    },
+    {
+      "id": 7,
+      "title": "Five ways climate tech will grow in 2027",
+      "url": "https://www.fastcompany.com/91661934/five-ways-climate-tech-will-change-in-2027?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
+      "source": "Fast Company Tech",
+      "date": "2027-01-01T23:00:00.000Z"
+    },
+    {
+      "id": 8,
+      "title": "Anthropic says some Claude user data was 'unintentionally' sent to a fraud detection vendor",
+      "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/",
+      "source": "Engadget",
+      "date": "2027-01-01T22:36:00.000Z"
+    },
+    {
+      "id": 9,
+      "title": "The company doesn’t say how many were affected.",
+      "url": "https://bsky.app/profile/theverge.com/post/3n634uakp6s2r",
+      "source": "The Verge en Bluesky · via The Verge",
+      "date": "2027-01-01T21:20:09.000Z"
+    },
+    {
+      "id": 10,
+      "title": "New York puts Anthropic, Google, Meta, Microsoft, OpenAI and SpaceX on 72-hour incident clock: Here's wha",
+      "url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxOU1lILXNZX1c3R3ctRE80U0M0d0hXTHdBY3JzbVFmNGc0Umk4ZGpOWVV2VllyYjNCa3JKR0dVdzBnbk50SFF3RXRidXJWUW9uRGtmVUpnMkZPSVlibzBJU3JxM0dmZTFTT3dKckhGdWQzcl96T2ppZ3J3S1c5bjd2MklLMUhMNHdzQTJRSXRrZXplNV9VTW1fcDlZUGNCNmxwRmItcW5ZZG0tcEdwVFVsaW5OX1RudDhsd3NnRTVzZXd4R3VzejBueHRVSGVCalM0SjRXT2pCMWgydlFadWItaWxJMTlqYVJaR2UzR1lveVByYjdWZ2wySVdOV2xTbC04eW1IQldYcGhaNFgtbFVJdkpnYS1QMnFHa0JVZjR4c0JOY2RtLXM5YUpwa2xaNW1TWGItdE1IVlZwM0cxMUJ6c1FsblZ0aTI4MkZCV0hsUk0tQ3ZNeDlr0gHcAkFVX3lxTE9oS2F5NGgzTkNNUXpuaE02bFp1OFE4RzRBQVplNXl3Mmd6U1A5aGVpQkFxdVZBdk43cXBab1JMX2ROMEpBS1JHbFptUldLa0dZMEZ2OExiQ3RhMmVzNE9QM0IzdTluMHZpVHZ2b3lUWGU2Rmllc1EzalFUanJaMDlubG81VlVMc1dMVS14U0lNYl9BUUVOdFpOR3E1aVFBaW9CSFBDSG9lZVU3VU1JSURCQkxHZTdjX00wd3pXZk1OQ2ZVUVN5QURDdEtOMXFmT2VYaHNqWWhTbWRvSTYwVkh0bWR1NHRoeFd4SVUtcndKeWlKUjRxRkQ5TW15ZEtHYW9xS0J1c1FUaHBIc0ZEajJRTWVFb05HMEhOWXpzNlNlekk4TDh5TnZIZFRlb05jYjRqdjUtRnFkLUVoSnh6aFpPdVVNbHkxSlc0aVlFbEY5MFZ2S2FTZmlYWFlqYQ?oc=5",
+      "source": "Microsoft AI · via The Times of India",
+      "date": "2027-01-01T21:20:00.000Z"
+    },
+    {
+      "id": 11,
+      "title": "Grok Spicy Mode in 2027: Still Live? How to Enable It",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBhamhyd3FhYnJiREJ4OHlXSnBoVjFKeGNfNTlnaGZCQ1N1dEtoTWtFM1V0N1ZlMVJlOFVUbXE3NUpEc0FJRkNVX3lYbk5kZmU4cU0tTW94VQ?oc=5",
+      "source": "xAI · via Fello AI",
+      "date": "2027-01-01T21:18:23.000Z"
+    },
+    {
+      "id": 12,
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "source": "The Verge AI",
+      "date": "2027-01-01T21:08:31.000Z"
+    },
+    {
+      "id": 13,
+      "title": "\"Hice la mejor tipografía del mundo\": Vincent Connare creó Comic Sans y décadas después no se arrepiente de nada",
+      "url": "https://www.xataka.com/historia-tecnologica/hice-mejor-tipografia-mundo-vincent-connare-creo-comic-sans-decadas-despues-no-se-arrepiente-nada",
+      "source": "Xataka",
+      "date": "2027-01-01T20:00:47.000Z"
+    },
+    {
+      "id": 14,
+      "title": "Exotic quantum vortexes can be modeled with soap bubbles",
+      "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+      "source": "Ars Technica",
+      "date": "2027-01-01T19:01:50.000Z"
+    },
+    {
+      "id": 15,
+      "title": "Run LLM Locally: 12 Steps, 75 Min Fit Check",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMlh4ZUFiV3JyZXc0TGxWakdid0dGaTQ1MXltVWkxZk9VWUdfSGMxaGFjc3lkN0taS2poSG51V0JFVGtKcW1Pa0tvLTZETDNFbWNpVDYtMlNWczN2TDJ3SW5HZFFCeDlIVmdjcE5uQk1PNXpfX3JmOXVaZmptWXQwWnMxbjlIVmZMbUQ5ZUpPMA?oc=5",
+      "source": "Mistral AI · via shattered.io",
+      "date": "2027-01-01T18:37:50.000Z"
+    },
+    {
+      "id": 16,
+      "title": "Google raises Pixel 11 prices by up to $350",
+      "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+      "source": "The Verge",
+      "date": "2027-01-01T18:03:32.000Z"
+    },
+    {
+      "id": 17,
+      "title": "How to regain control of your feed if you’re sticking with social media",
+      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "source": "TechCrunch",
+      "date": "2027-01-01T18:00:00.000Z"
+    },
+    {
+      "id": 18,
+      "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+      "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+      "source": "CNBC Tech",
+      "date": "2027-01-01T17:22:10.000Z"
+    },
+    {
+      "id": 19,
+      "title": "TRELLIS.3",
+      "url": "https://microsoft.github.io/TRELLIS.3/",
+      "source": "Hacker News",
+      "date": "2027-01-01T17:06:58.000Z"
+    },
+    {
+      "id": 20,
+      "title": "Meet Blood, an agent-first programming language coders actually enjoy",
+      "url": "https://www.theregister.com/devops/2027/01/01/meet-blood-an-agent-first-programming-language-coders-actually-enjoy/5318776",
+      "source": "The Register",
+      "date": "2027-01-01T16:30:00.000Z"
+    },
+    {
+      "id": 21,
+      "title": "Perplexity AI Predicts a Wild Rebound to $125 for Solana: Could This Happen?",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1lMEVLRzduX1NLZHlnUEY4V0NaTHpoVmpFcEdFVHI0Q0RKVHgyUk5oX3RXZTBOdExLZ185NXZoTW5hdUtvYXM1TWgyUlowa3h3Mm1ySUZ6QUJEX3J3SWxROHZzOWF5YTMzQUcybmN4dktVYy1pRlBxVUsxZ3hGUm8?oc=5",
+      "source": "Perplexity · via Cryptonews",
+      "date": "2027-01-01T16:18:18.000Z"
+    },
+    {
+      "id": 22,
+      "title": "Manhasset High School junior presents AI research at international conference",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOM0JVS25CVmdzVWVWLXpTcl9kbFBnYVZFUzRkWkFTaENBdW9pNktFM1V3WFlhaGQ5cXpXZnJna2cxZi1FMzh1d2l1c1p3VU1yb24zMmVLbmtUME5nM0ltTENicjZsZXlhMjNqRzZQRnltbTg0amhDbVpYSnRHZTJVTHJYSlo?oc=5",
+      "source": "Google News · Eventos tech · via LI Press",
+      "date": "2027-01-01T15:02:03.000Z"
+    },
+    {
+      "id": 23,
+      "title": "Until breathing feels good",
+      "url": "https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/",
+      "source": "MIT Technology Review",
+      "date": "2027-01-01T10:00:00.000Z"
+    },
+    {
+      "id": 24,
+      "title": "&#8216;INK. El escándalo es noticia&#8217; (★★★½☆): Danny Boyle retrata sin piedad el periodismo de clickbait",
+      "url": "https://hipertextual.com/cine-television/ink-el-escandalo-es-noticia-critica/",
+      "source": "Hipertextual",
+      "date": "2027-01-01T09:00:00.000Z"
+    },
+    {
+      "id": 25,
+      "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
+      "url": "https://arxiv.org/abs/2612.49216",
+      "source": "arXiv cs.AI",
+      "date": "2027-01-01T05:00:00.000Z"
+    },
+    {
+      "id": 26,
+      "title": "Do Structured Rationale Prompts Improve Probability Estimates? A Retrospective Metaculus Study",
+      "url": "https://arxiv.org/abs/2612.49225",
+      "source": "arXiv cs.CL",
+      "date": "2027-01-01T05:00:00.000Z"
+    },
+    {
+      "id": 27,
+      "title": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
+      "url": "https://latent.space/p/ainews-grok-5/",
+      "source": "Latent Space",
+      "date": "2027-01-01T02:03:22.000Z"
+    },
+    {
+      "id": 28,
+      "title": "Quoting Ben Collins",
+      "url": "https://simonwillison.net/2027/Jan/1/ben-collins/",
+      "source": "Simon Willison",
+      "date": "2027-01-01T01:39:12.000Z"
+    },
+    {
+      "id": 29,
+      "title": "a16z Investor Outlook for 2027: AI Agents Will Become Your “Middle Managers”",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNjRSa1VESnFueWtDRjd6VjdUZGo2QS1lYkVLbFlRQzlaWHJFb29PUjMta3dBV05aUjlMYk1FT3lxYlMtSmVodk5ZMFg2aFNSekg0dUNmRU1tMmJBcVYwZDkzdlV5RllXdG01SFF6VFJ3RU1jT19VMkdhU0MyaGJLbVdEWXczZ0dEaFJidF9sdTZ0dEg2VDEwdmNrUE5GcDNVMXdKUFF0RjFhNVdiVHg2WElwaGZ2Q1NTLTBydEM5aHZYRG1PajVPaVVsUQ?oc=5",
+      "source": "a16z · via WEEX",
+      "date": "2027-01-01T01:14:17.000Z"
+    },
+    {
+      "id": 30,
+      "title": "VM Bridge",
+      "url": "https://www.producthunt.com/products/vm-bridge",
+      "source": "Product Hunt",
+      "date": "2026-12-31T22:59:05.000Z"
+    },
+    {
+      "id": 31,
+      "title": "Nearly 190 new unicorns were minted in 2026 — here they are",
+      "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
+      "source": "TechCrunch Startups",
+      "date": "2026-12-31T16:00:00.000Z"
+    },
+    {
+      "id": 32,
+      "title": "Video interview: Why AMD partners with Cohere",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQODA2V0RJazdVell6VjJFSUhVaFhoSk5KTWZnY1Z0UEE5VkJaNDhCOGIwa0YwVi1xeFIwZ29fSzFlUTNSbC1oNGhxUGFKVnRqUXNhSWkyUlJMZE5Gbkx6YUhDaV9udnd2VEtWYS01d0o5ZTN5VTZxVHhLeUNabVh0ZUk3T1c?oc=5",
+      "source": "Cohere · via CMS Critic",
+      "date": "2026-12-31T13:16:55.000Z"
+    },
+    {
+      "id": 33,
+      "title": "The funding records broken by European startups in 2026",
+      "url": "https://sifted.eu/articles/the-funding-records-broken-by-european-startups-in-2026/",
+      "source": "Sifted",
+      "date": "2026-12-31T05:00:52.000Z"
+    }
+  ],
+  "stats": {
+    "posts": 197,
+    "sourcesOk": 62,
+    "sourcesFailed": 1
+  },
+  "generator": "headlines"
+}

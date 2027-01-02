@@ -1,5 +1,11 @@
 [
   {
+    "id": "2027-01-02-01",
+    "generatedAt": "2027-01-02T01:00:28.326Z",
+    "title": "Titulares del 2 de enero",
+    "generator": "headlines"
+  },
+  {
     "id": "2027-01-01-16",
     "generatedAt": "2027-01-01T16:15:26.048Z",
     "title": "Titulares del 1 de enero",
@@ -351,12 +357,6 @@
     "id": "2026-11-27-02",
     "generatedAt": "2026-11-27T02:34:20.820Z",
     "title": "Titulares del 27 de noviembre",
-    "generator": "headlines"
-  },
-  {
-    "id": "2026-11-26-17",
-    "generatedAt": "2026-11-26T17:59:55.420Z",
-    "title": "Titulares del 26 de noviembre",
     "generator": "headlines"
   }
 ]
